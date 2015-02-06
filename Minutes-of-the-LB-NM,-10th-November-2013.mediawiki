@@ -1,0 +1,52 @@
+Minutes of the LB NM, held on 10th November 2013, 12:00 CET:
+
+Present: NB (chair), AH, MV, KP, SS. Apologies from NP, HS. Minutes by NB.
+
+Meeting started at 11:00 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at 10th of October 2013 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+There were no open actions from the last meeting.
+
+
+'''3. Report on development of core semantics'''
+
+No progress.
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''#18''' [https://sourceforge.net/p/overture/language-board/18/ Sporadic thread definitions]
+
+The basic functionality of this RM in the current prototype was accepted. MV accepted an action to prepare LRM updates for this before the next meeting in December. There was a brief discussion about whether sporadic should be available in VDM++ as well as VDM-RT. MV has an action to discuss with KP - while also trying to understand the difference between the *periodic* statement between the two dialects. For now, sporadic is assumed to be RT only.
+
+'''#21''' [https://sourceforge.net/p/overture/language-board/20/ Antagonist STOP operation for periodic threads]
+
+There was some discussion about the precise semantics of the stop command with respect to the blocking of the caller. It was decided that (unlike the prototype) the caller should block until all the threads affected have swapped in, died and swapped out. MV took an action to draft the LRM updates, and NB will amend the prototype to follow the updated semantics.
+
+'''#19''' [https://sourceforge.net/p/overture/language-board/19/ Extend duration and cycles (allow intervals + probabilities)]
+
+The semantics of the duration/cycles statements in 1.2.5/2.0.0 appear to allow the time expression to see state and call operations (ie. like any other statement), so this may allow the variable durations requested in this RM to be achieved by calling (say) MATH`rand or some other operation. MV and KP accepted a joint action to try this experimentally and advise of the outcome.
+
+
+In general, it was noted that the LB has been poor in recording the outcome of decisions on RMs recently and in particular had not notified the submitters officially of the outcome. One suggestion was for the minutes to include an outcome section. Another was for the Tracker to be updated in all cases with the rationale for decisions made. The latter was accepted as a minimum (for recording purposes), but also the LB ought to write to Submitters personally as a matter of courtesy, whatever the outcome. NB and MV accepted an action to review the Tracker, update the RM descriptions as appropriate and notify the submitters. But in future, this should be business-as-usual for the LB.
+
+'''5. Other Business'''
+
+None. 
+
+'''6. Open actions'''
+
+* 10/11.1 MV to prepare LRM updates for the periodic and stop/stoplist statements
+* 10/11.2 MV to discuss the semantics of "periodic" in VDM++/RT with KP with a view to deciding whether to have "sporadic" in both dialects.
+* 10/11.3 MV and KP to investigate the use of duration/cycles with operations to give probabilistic timings.
+* 10/11.4 NB and MV to review the Tracker status of RMs and notify submitters officially of the outcomes, where this has not been done.
+
+
+Meeting closed 12:00 CET - one hour.
