@@ -1,0 +1,89 @@
+Minutes of the LB NM, held on 18th December 2011, 14:00 CET:
+
+Present: NP, NB, SW, MV. Minutes by NB. Meeting started at 14:03 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 20/11 were reviewed and accepted.
+
+
+'''1a. LB Membership and Constitution for 2012
+
+The LB welcomed MV to the board for 2012 and as an observer at this meeting. A brief discussion was held regarding who to approach as the seventh member of the LB for 2012, in the absence of volunteers from Core. All agreed to email NP confidentially with suggestions regarding who might be approached.
+
+After a brief discussion, NP was elected as the LB Convener for 2012, and SW agreed to take over the Secretary role from NB.
+
+
+'''2. Status of open actions'''
+
+21/08.1 (NB to progress with MV on RM 3220324 Sporadic thread definitions) is still ongoing.
+
+21/08.3 (NB to discuss the correct formulation of RM 3338259 More descriptive time expressions with Augusto) is still ongoing.
+
+21/08.5 (NB to review the updates the Overture Community Process (Execution description) reflecting the outcome of the discussions in 21/08.4) is complete. A small change was suggested and accepted. NP will update the process.
+
+09/10.1 (HS to draft changes to the LRM to reflect the changes in 3220437 (Extend duration and cycles)) is complete.
+
+09/10.2 (NB to progress with MV on RM 3317792 Antagonist STOP operation for periodic threads) is still ongoing.
+
+
+'''3. Report on development of core semantics'''
+
+There has been no progress on the core semantics work since the last LB NM.
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''3220324''' Sporadic thread definitions
+
+This RM remains in the Discussion phase for now. The originator (MV) will be an LB member in 2012, and we look forward to progress on this RM as a result.
+
+'''3338259''' More descriptive time expressions
+
+This remains in the Discussion phase. NB will continue to discuss with the originator (Augusto).
+
+'''3317792''' Antagonist STOP operation for periodic threads
+
+This RM remains in the Discussion phase, waiting input from MV regarding the need for (and semantics of) a "wait" statement to complement the new stop facility.
+
+'''3438621''' Append narrow expression
+
+'''3438625''' Append map pattern
+
+These two RMs remain in the Consideration phase until we get more information from Dr.K (via SS). NB will contact SS to progress this, but it was agreed that if there were no surprises in the reply, these two RMs could move to the Discussion phase without further delay - ie. without waiting for the next LB NM.
+
+
+'''5. Other Business'''
+
+Two items were raised by NP:
+
+The LB NM dates for 2012 need to be decided. NP took an action to propose dates. The current six-week cycle was proposed, as this worked well in 2011.
+
+NP pointed out that a Core action item on NB was completed, but not discussed at the Core NM - regarding the LB's opinion on whether the VDM libraries should be considered as in-scope for the LB and LRM. There was a brief discussion after which it became clear that there was not unanimous agreement. It was decided to put the matter on the agenda for the first meeting of 2012 and that MV would put forward his arguments in favour of the LB owning the libraries before that meeting.
+
+No other business was identified.
+
+
+Meeting closed 14:52 CET (49m)
+
+
+'''Open Actions:'''
+
+21/08.1 NB to progress with MV on RM 3220324 Sporadic thread definitions
+
+21/08.3 NB to discuss the correct formulation of RM 3338259 More descriptive time expressions with Augusto 
+
+09/10.2 NB to progress with MV on RM 3317792 Antagonist STOP operation for periodic threads.
+
+20/11.1 NP to discuss the progression of Execution phase RMs with the RM owners and the Overture Release Manager.
+
+18/12.1 NP to update the Community Process with the outcome of action 21/08.5.
+
+18/12.2 NP to contact potential seventh members of the LB for 2012.
+
+18/12.3 NB to contact SS regarding Dr.K's elaboration of the semantics of RMs 3438621 and 3438625.
+
+18/12.4 MV to send a note to the LB supporting the case for the LB to own the VDM libraries.
+
+18/12.5 NP to propose LB NM dates for 2012 at roughly six-week intervals.
