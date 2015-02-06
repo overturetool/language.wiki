@@ -1,0 +1,106 @@
+The VDM Language Board holds regular closed net meetings to discuss and progress open Requests for Modification (RMs) and other language related issues. The board meets roughly every six weeks. The status of all RMs can be found [https://github.com/overturetool/language/issues here].
+
+== Language Board Members ==
+*Nick Battle 
+*Anne Haxthausen
+*Sako Hiroshi
+*Peter Jørgensen (Secretary)
+*Kenneth Pierce (Convener)
+*Shin Sahara
+*Marcel Verhoef
+
+== Meeting Dates for 2015 (proposal) ==
+*January 25, 11:00 CEST
+*Marts 8, 11:00 CEST
+*April 19, 11:00 CEST
+*May 31, 11:00 CEST
+*July 12, 11:00 CEST
+*August 23, 11:00 CEST
+*October 4, 11:00 CEST
+*November 15, 11:00 CEST
+
+== Standing Agenda ==
+#Review minutes of previous meeting
+#Status of open actions
+#Status of open RMs and issues raised
+#Discussion points
+##How should the LB interact with the core?
+#AOB
+#Open actions
+
+== Meeting Minutes ==
+[[Minutes of the LB NM, 25th January 2015]]
+
+[[Minutes of the LB NM, 30th November 2014]]
+
+[[Minutes of the LB NM, 26th October 2014]]
+
+[[Minutes of the LB NM, 14th September 2014]]
+
+[[Minutes of the LB NM, 3rd August 2014]]
+
+[[Minutes of the LB NM, 29th June 2014]]
+
+[[Minutes of the LB NM, 11th May 2014]]
+
+[[Minutes of the LB NM, 30th March 2014]]
+
+[[Minutes of the LB NM, 16th February 2014]]
+
+[[Minutes of the LB NM, 15th December 2013]]
+
+[[Minutes of the LB NM, 10th November 2013]]
+
+[[Minutes of the LB NM, 13th October 2013]]
+
+[[Minutes of the LB NM, 8th September 2013]]
+
+[[Minutes of the LB NM, 5th May 2013]]
+
+[[Minutes of the LB NM, 17th March 2013]]
+
+[[Minutes of the LB NM, 27th January 2013]]
+
+[[Minutes of the LB NM, 16th December 2012]]
+
+[[Minutes of the LB NM, 11th November 2012]]
+
+[[Minutes of the LB NM, 14th October 2012]]
+
+[[Minutes of the LB NM, 9th September 2012]]
+
+[[Minutes of the LB NM, 6th May 2012]]
+
+[[Minutes of the LB NM, 18th March 2012]]
+
+[[Minutes of the LB NM, 29th January 2012]]
+
+[[Minutes of the LB NM, 18th December 2011]]
+
+[[Minutes of the LB NM, 20th November 2011]]
+
+[[Minutes of the LB NM, 9th October 2011]]
+
+[[Minutes of the LB NM, 21st August 2011]]
+
+[[Minutes of the LB NM, 3rd July 2011]]
+
+[[Minutes of the LB NM, 8th May 2011]]
+
+[[Minutes of the LB NM, 13th March 2011]]
+
+[[Minutes of the LB NM, 6th February 2011]]
+
+[[Minutes of the LB NM, 18th December 2010]]
+
+[[Minutes of the LB NM, 14th November 2010]]
+
+[[Minutes of the LB NM, 10th July 2010]]
+
+[[Minutes of the LB NM, 16th May 2010]]
+
+[[Minutes of the LB NM, 7th March 2010]]
+
+[[Minutes of the LB NM, 6th December 2009]]
+
+[[Minutes of the LB NM, 1st November 2009]]
