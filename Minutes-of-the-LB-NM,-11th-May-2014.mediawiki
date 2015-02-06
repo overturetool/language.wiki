@@ -1,0 +1,37 @@
+Minutes of the LB NM, held on 11th March 2014, 11:00 CET:
+
+Present: AH, KP (chair), MV, PJ, SS. Minutes by PJ.
+
+Meeting started at 11:00 CET.
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 30th of March 2014 were reviewed and accepted.
+
+'''2. Status of open actions'''
+
+No open items.
+
+'''3. Discussion of open RMs and issues raised'''
+
+'''#20''' [https://sourceforge.net/p/overture/language-board/20/ Antagonist STOP operation for periodic threads]
+
+The LRM has been updated and reviewed (see item 10/11.1) and the language feature is implemented in Overture 2.0.4 and therefore this RM is considered complete although this feature is not available in VDMTools. The differences between Overture and VDMTools are listed on [[Differences between Overture and VDMTools]].
+
+'''#25''' [https://sourceforge.net/p/overture/language-board/25/ Append object pattern]
+
+NB has tried out the object pattern implementation in VDMTools 9.0.4 in order to find answers to some of the questions raised by the LB in relation to this RM, but still there are details that need to be clarified. The RM remains in CONSIDERATION.
+
+'''#26''' [https://sourceforge.net/p/overture/language-board/26/ Remove periodic/​sporadic from VDM++ dialect]
+
+This RM was proposed during the last meeting based on the outcome of the discussion for RM #18. All members at the meeting have agreed to approve this RM unmodified and therefore it is moved to the discussion phase where it shall be made publicly available for discussion.
+
+'''4. Other Business'''
+
+None. 
+
+'''5. Open actions'''
+
+* 11/5.1 PJ to make RM #26 public via the core mailing list so a discussion can be started (see [[Community Process]]).
+
+Meeting closed 11:47 CET - forty-seven minutes.
