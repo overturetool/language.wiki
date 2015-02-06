@@ -1,0 +1,61 @@
+Minutes of the LB NM, held on 16th February 2014, 11:00 CET:
+
+Present: KP (chair), NB, MV, PJ, SS. Apologies from AH and HS. Minutes by PJ.
+
+Meeting started at 11:00 CET.
+
+As it was this year's first NM a Convener and a Secretary needed to be elected. KP took NP's place and was elected Convener. PJ remains Secretary.
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 15th of December 2013 were reviewed and accepted.
+
+'''2. Status of open actions'''
+
+* 10/11.1 MV to prepare LRM updates for the periodic and stop/stoplist statements.
+
+MV is currently updating the LRM for RM #16, #17, #18 and #20 and hopes to have a first draft available later this week. MV and NB will work on ironing out the details. Action remains open.
+
+* 10/11.2 MV to discuss the semantics of "periodic" in VDM++/RT with KP with a view to deciding whether to have "sporadic" in both dialects.
+
+No progress. Action remains open.
+
+* 10/11.3 MV and KP to investigate the use of duration/cycles with operations to give probabilistic timings.
+
+MV is working on this by preparing a VDM-RT model of his Radio Navigation case study and extending it with the probability features, using operation calls in the duration statements. As it looks now, this will work, which might imply that at the next NM we should be able to REJECT RM #19 (Extend duration and cycles (allow intervals + probabilities)) as this is now possible through other means. MV will send the project to KP as soon as he has it. MV also plans to submit a paper on his work for the Overture workshop. Action remains open.
+
+* 10/11.4 NB and MV to review the Tracker status of RMs and notify submitters officially of the outcomes, where this has not been done.
+
+MV has send out notifications for RM #16 (Expressions in periodic thread definitions) and RM #24 (Additional print statements in IO library	in VDM-RT). SS has send out notifications for RM #22 (Append narrow expression) and RM #23 (Append map pattern). MV will send out the response to RM #17 (Values in duration /​ cycles statements). Action remains open.
+
+'''3. Discussion of open RMs and issues raised'''
+
+'''#18''' [https://sourceforge.net/p/overture/language-board/18/ Sporadic thread definitions]
+
+No progress (see item 10/11.2).
+
+'''#19''' [https://sourceforge.net/p/overture/language-board/19/ Extend duration and cycles (allow intervals + probabilities)]
+
+Progress according to item 10/11.3.
+
+'''#20''' [https://sourceforge.net/p/overture/language-board/20/ Antagonist STOP operation for periodic threads]
+
+Only the updates to the LRM needs to be done. Progress according to item 10/11.1
+
+'''#25''' [https://sourceforge.net/p/overture/language-board/25/ Append object pattern]
+
+SS will put Dr. K's response to the queries on the tracker so the response is available for further discussion.
+
+'''4. Other Business'''
+
+None. 
+
+'''5. Open actions'''
+
+* 10/11.1 MV to prepare LRM updates for the periodic and stop/stoplist statements
+* 10/11.2 MV to discuss the semantics of "periodic" in VDM++/RT with KP with a view to deciding whether to have "sporadic" in both dialects.
+* 10/11.3 MV and KP to investigate the use of duration/cycles with operations to give probabilistic timings.
+* 10/11.4 NB and MV to review the Tracker status of RMs and notify submitters officially of the outcomes, where this has not been done.
+* 01/02.1 PJ to write down in the Overture Community Process/LB process how we communicate the result of RMs back to the submitters. The OCP should mention that the LB will respond formally on each RM submitted. The LB process should describe HOW we do that and the minutes of the meeting when we do it.
+
+Meeting closed 12:07 CET - one hour.
