@@ -1,0 +1,43 @@
+Minutes of the LB NM, held on 29th June 2014, 11:00 CET:
+
+Present: KP (chair), MV, SS, HS, NB. Apologies AH, PJ. Minutes by NB.
+
+Meeting started at 11:08 CET.
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 11th May 2014 were reviewed and accepted.
+
+'''2. Status of open actions'''
+
+PJ completed action 11/5.1, to open the discussion of RM#26 on the Core list.
+
+'''3. Discussion of open RMs and issues raised'''
+
+'''#20''' [https://sourceforge.net/p/overture/language-board/20/ Antagonist STOP operation for periodic threads]
+
+This is now complete.
+
+'''#25''' [https://sourceforge.net/p/overture/language-board/25/ Append object pattern]
+
+Shin translated some responses from Dr.K since the last meeting. These clarified some queries we had regarding the detailed operation of object patterns, but there is still some concern about his comment that object patterns cannot or should not be used in a multi-threaded environment to avoid the issue with state data being changed while it is matched in the pattern. In discussion with PGL, the issue broadened slightly to note that object patterns provide a way for VDM++ functions to access object state (and so break referential transparency).
+
+The RM still needs more Consideration, and we decided to leave it in that state until the next LB NM, by which time we want to decide whether to progress or reject it. NB agreed to update the SF Tracker with the latest discussions (which were by email on the LB list).
+
+'''#26''' [https://sourceforge.net/p/overture/language-board/26/ Remove periodic/​sporadic from VDM++ dialect]
+
+This was accepted by everyone except HS (no response), and so will move to the Execution state. SS pointed out that VDMTools only ever had periodic threads in "VICE" and so this change actually brings the two tools closer together. MV agreed to update the LRM. NB will look at the code change.
+
+'''4. Discussion Points'''
+
+There was a brief discussion, following from #26 above, regarding the relationship between Overture/LB and VDMTools/SCSK. SCSK have no representation on the LB, which is unsatisfactory. It is possible that Tomohiro Oda can help us to communicate with the Japanese, but he is not an employee of SCSK.
+
+'''5. Other Business'''
+
+MV raised the suggestion that we move the LB Tracker from SourceForge to GitHub as we did earlier with the bug tracker. Action created for MV to do this, after discussions with Joey.
+
+'''6. Open actions'''
+
+29/6.1 - MV to investigate the movement of the RM Tracker from SF to GitHub, in discussion with Joey.
+
+Meeting closed 12:00 CET - 52 minutes.
