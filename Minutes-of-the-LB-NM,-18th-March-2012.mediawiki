@@ -1,0 +1,74 @@
+Minutes of the LB NM, held on 18th March 2012, 13:00 CET:
+
+Present: NB, SW, SS, HS, AH. Apologies received from NP and MV. Minutes by SW. 
+
+Meeting started at 13:07 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 29/1 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+20/11.1: (NP to discuss the progression of Execution phase RMs with the RM owners and the Overture Release Manager) Done - When an RM enters Execution Phase, then Joey will/should asses the impact, i.e. what resources are needed to implement, and then plan when it will be done. The LB will then update the LRM. The LB should also indicate a priority for the RM.
+
+18/12.2: (NP to contact potential seventh members of the LB for 2012) Done - Anne Haxthausen was added as the 7th member.
+
+18/12.3: (SS to contact Dr.K regarding elaboration of the semantics of RMs 3438621 and 3438625) Remains open - Dr.K has been too busy to respond.
+
+18/12.4: (MV to send a note to the LB supporting the case for the LB to own the VDM libraries) Remains open - MV not present at the NM to provide information on this action.
+
+29/01.1: (MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 [concerning RM 3220324, 3338259 and 3317792]) Remains open - MV not present at the NM to provide information on this action.
+
+29/01.2: (All: distribute Skype ID to LB members) Done.
+
+29/01.3: (SW: Create Skype group for future NMs) Done.
+
+
+'''3. Report on development of core semantics'''
+
+There has been no progress on the core semantics work since the last LB NM.
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''3220324''' Sporadic thread definitions
+
+Left in Discussion phase - missing progress report from MV 
+
+'''3338259''' More descriptive time expressions
+
+Left in Discussion phase - missing progress report from MV 
+
+'''3317792''' Antagonist STOP operation for periodic threads
+
+Left in Discussion phase - missing progress report from MV 
+
+'''3438621''' Append narrow expression
+
+Left in Consideration phase
+
+'''3438625''' Append map pattern
+
+Moved to Discussion
+
+
+'''5. Other Business'''
+
+No other business was identified.
+
+
+Meeting closed 13:48 CET (41m)
+
+
+'''Open Actions:'''
+
+18/12.3: SS to contact Dr.K regarding elaboration of the semantics of RM 3438621
+
+18/12.4: MV to send a note to the LB supporting the case for the LB to own the VDM libraries
+
+29/01.1: MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792)
+
+18/03.1: SW: Ask PGL about expected progress on the core semantics
