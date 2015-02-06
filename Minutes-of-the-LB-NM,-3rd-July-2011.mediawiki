@@ -1,0 +1,71 @@
+Minutes of the LB NM, held on 3rd July 2011, 13:00 CET:
+
+Present: NP, NB, SW, HS. Apologies received from SS. Minutes by NB. Meeting started at 13:12 CET.
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 08/05 were reviewed and accepted. There were two actions numbered 08/05.1, but one is now closed.
+
+'''2. Status of open actions'''
+
+18/12.2 is now closed (All to discuss better solutions for section 4, "Operation pre/postcondition semantics"). The RMs relating to the VDM++ OO Issues will be withdrawn, pending input from the group looking at the Core language semantics. The hope is that either this group, or an external group led by someone identified from actions 08/05.1 or 08/05.2, will be able to progress to the point where a complete RM can be submitted to the LB to define the OO semantics of VDM++. The LB appreciates that this is a very large task and will take a long time. The Core group (currently PGL/AH/EE) will be asked whether they agree with this approach; if agreed, then the LB will request status updates in time for each LB NM, so that the issue is not lost.
+
+08/05.1 is complete (NB to release the four recent RMs for community discussion).
+
+08/05.1* is ongoing (NP to assess the participants list from FM2011 for possible candidates to help supervise the VDM semantic work). The participants list has been requested, but not yet received.  *Note this action was mis-numbered in the minutes, but the other 08/05.1 is now closed.
+
+08/05.2 is complete (All to consider our own personal networks for other candidates for help with the semantics work). Several names were suggested as possibilities. The view was that the LB should approach the Core semantics group (see 12/12.2 above) and mention these people, to see whether they think external help is needed.
+
+
+'''3. Discussion of open RMs'''
+
+3139889 Static Initialization<br/>
+3139890 Object Construction<br/>
+3139892 Inheritance, Overloading, Overriding and Binding<br/>
+
+As discussed above, the three open OO Issues RMs will be withdrawn.
+
+3220182 Expressions in periodic thread definitions
+
+This RM was discussed in Limerick, and MV added a good summary of the conclusion of the discussion to the RM itself. This RM will now proceed to the Deliberation phase until the next LB NM (21st Aug).
+
+3220223 Values in duration / cycles statements
+
+Based on the discussion of 3220182, this RM has also reached the end of its Discussion period and enters Deliberation until the next LB NM.
+
+3220437 Extend duration and cycles
+
+HS made the point that the proposed functionality could be obtained, in the light of 3220223 above, simply by calling a function of two parameters that returns a time value with a Gaussian (or chosen) distribution. If this is acceptable, the RM can be withdrawn. A comment has been made on the RM, so this will remain in Discussion for now.
+
+3220324 Sporadic thread definitions
+
+There was a request from the LB (HS and NB) about the precise nature of the probability function for random future events, if there is no upper bound on the interval with sporadic threads. A comment has been added to the RM, which will remain in Discussion for now.
+
+3338259 More descriptive time expressions
+
+After discussion with the RM initiator, the original proposal for this RM will be changed. The new proposal will address the problem that CPU/BUS declarations have speeds in well defined units (eg. Hz) but that duration and cycles, and implicitly BUS transmissions, do not. The modified RM will propose a solution to define the time units for duration/cycles, and the "size" of data when transmitted over a BUS. This will allow a system to be time-unit consistent. Given this modification, the RM is advanceable to Consideration.
+
+3317792 Antagonist STOP operation for periodic threads
+
+This RM compliments the detailed discussion of starting periodics in 3220182, and is advanceable to Consideration. The LB note that the RM is still in flux, but that the changes look sensible.
+
+
+As all the open RMs relate to VDM-RT matters, it seemed simplest to nominate a single owner for them in the LB; NB was volunteered.
+
+
+'''4. The semantics plan/discussion document'''
+
+The progress of this now rests with the LB's interaction with the group looking at the Core semantics, and an action is in place for this.
+
+
+'''5. Other Business'''
+
+No other business was identified.
+
+
+Meeting closed 14:08 CET (56m)
+
+
+'''Open Actions:'''
+
+03/07.1  SW to discuss with PGL/AH/EE their plans for progressing the Core semantic work and whether they think the detailed work would benefit from external supervisors. The LB would also like to request the group's input to our regular LB meetings, perhaps in the form of a status update.
