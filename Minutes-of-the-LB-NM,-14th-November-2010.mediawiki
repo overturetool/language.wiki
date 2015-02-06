@@ -1,0 +1,75 @@
+Minutes of the LB NM, held on 14th November 2010, 13:00 CET:
+
+Present: NP, NB, SS, HS. Minutes by NB. Apologies received from JF.
+
+
+1. Minutes of previous meeting
+
+       Minutes of 10/07 were reviewed. There were no concerns raised.
+
+2. Status of open actions
+
+       03/10.1 remains open. NP will discuss with KL to progress.
+       03/10.3 is complete.
+       10/07.1 is complete.
+
+3. Status of open RMs
+
+       RM 3011828, "Include the non-deterministic statement inside traces"
+       now has an experimental implementation in VDMJ. This was accepted by
+       the LB as the way forward, and so the RM is moved to the "Execution"
+       state.
+
+       RM 2791065, "The introduction of the reverse sequence operator" is
+       now Completed as VDMTools has also implemented it.
+
+       No new RMs have been received.
+
+4. Evaluation of our September workshop/way forward
+
+       The LB noted that one outcome of the September workshop, regarding
+       OO semantics, was to have a pragmatic short term solution based on
+       NB's proposals, plus a longer term solution based on EE's paper.
+
+       An action was created on all LB members to review the proposals in
+       NB's paper, with the intention of creating a new RM to cover them and
+       track progress in the LB process.
+
+       The longer term solution needs a lot more work before this can be
+       turned into an LB proposal, though we note that Erik and Peter have
+       made a start.
+
+       Progress against both short and long term solutions should be tracked
+       by the core community rather than the LB. Action on NP to suggest a
+       standing agenda item for the Core NMs about this.
+
+       The workshop proceedings are have been prepared. They are now in the
+       Newcastle TR process.
+
+5. Election of 2011 LB.
+
+       The LB will stand down and be re-elected before the first meeting of
+       2011, though we will try to find a date for one more meeting before
+       then. We thought that two-monthly meetings have been a bit too
+       infrequent.
+
+       The re-election process is defined in the OCP, and is carried out in
+       the wider core community. This will be discussed at the next core NM
+       (28/11).
+
+
+Meeting closed 14:00 CET (1 hour)
+
+
+Open Actions:
+
+       03/10.1 is extended on JF/NP to move the homogenized catalogue
+       of VDM sources to the new Overture site.
+
+       14/11.1 all LB members to review the OO Issue proposals made by
+       NB with the aim of producing an RM to capture them. Due 28th Nov.
+
+       14/11.2 NP to suggest standing agenda item for core NM regarding
+       the progress of long/short track OO Issues solutions.
+
+      14/11.3 NP to arrange another LB NM before the end of 2010.
