@@ -1,0 +1,39 @@
+Minutes of the LB NM, held on 7th March 2010, 13:00 CET:
+
+All five LB members were present: NP, JF, SS, HS, NB. Minutes by NB.
+
+1. Minutes of previous meeting (if they exist)
+
+Minutes of 7/12/09 were discussed. NB pointed out that the changes discussed at the last NM were incorporated into draft 0.2 of the OO issues proposal. There were no other concerns with the minutes.
+
+2. Status of open actions (if any)
+
+There were no actions from the last meeting, other than implicitly for NB to update the OO proposal (done).
+
+3. Aim of the LB (including definition of deliverables)
+
+NP and JF raised the point that the LB really ought to be the guardian of a VDM language definition, as well as processing RMs. The LB agreed, and an action was taken for NP/JF to collate all the source documents that contribute to the existing "definition" of VDM, both formal and informal, including test suites, semantics and any other supporting material.
+
+4. Modus operandi of the LB, including strategy on how to reach decisions
+
+NP suggested, and the LB agreed that most of the discussion should be conducted by email, and took an action to find out whether the archive is visible. It was agreed that an initial response to a new RM should be expected from all LB members within one week of submission (holidays permitting). A "sponsor" from within the LB will then be selected to manage the progression of each issue through the OCP process. While the definition of the language itself is not settled (see 3 above) new RMs must be categorized as being simple enough to progress anyway, or too complex and needing to wait for the language definition to settle. Action on NP to write up this short "LB process"
+
+5. Status of unresolved RMs/actions to be taken to resolve these
+
+The three outstanding issues were discussed.  The LB had not had a chance to absorb Erik Ernst's email from last Friday.  The OO issues proposal will be searched for simpler changes that do not have to wait for the language definition to settle - action on NB.
+
+The record invariant function proposal was broadly accepted, with a suggestion from JF to change the syntax of the invariant definition to make it a simple function over the field names, rather than a pattern-derived function. This issue will be moved to the Discussion phase.
+
+The runtime exception issue prompted some debate, SS and HS in favour, NB against, NP and JF concerned that this is really a tools issue rather than an LB matter. This remains in discussion. SS agreed to produce a more detailed proposal and NB to produce a more detailed rebuttal.
+
+Meeting closed at 14:40 CET (1h40m).
+
+Actions
+
+03/10.1  NP/JF to have prepared a survey of sources on VDM semantics by the next LB
+
+03/10.2  NP to verify that the LB email list archive is visible to members.
+
+03/10.3  NP to write up the LB process for handling RMs in the light of an uncertain language definition.
+
+03/10.4  NB for each OO sub-issue propose either 1) that it can be dealt with now, 2) that it needs advice from external advisors (Erik/Peter), or 3) that it is too fundamental to deal with without better view on language semantics.
