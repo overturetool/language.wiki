@@ -1,0 +1,52 @@
+Minutes of the LB NM, held on 13th October 2013, 12:00 CET:
+
+Present: NP and PJ. Minutes by PJ.
+
+Meeting started at 12:00 CET. It was a short meeting due to only two members being present.
+
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at 8th of September 2013 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+27/01.1: (NP: Update LB Tracker with accurate status for all open RMs.)
+
+NP did this. Action closed.
+
+
+'''3. Report on development of core semantics'''
+
+No progress.
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''#18''' Sporadic thread definitions
+
+The RM is in the execution phase and NB has a VDMJ based prototype available - see https://sourceforge.net/p/overture/language-board/18/
+
+'''#19''' Extend duration and cycles (allow intervals + probabilities)
+
+It was pointed out at the last NM that this RM needs to be readdressed if we should continue with it. Currently, the RM is in the discussion phase - see https://sourceforge.net/p/overture/language-board/19/
+
+'''#21''' Antagonist STOP operation for periodic threads
+
+The RM is in the execution phase and NB has a VDMJ based prototype available- see https://sourceforge.net/p/overture/language-board/20/
+
+
+'''5. Other Business'''
+
+1. PJ has submitted the final version of the LB paper to the 11th Overture workshop.
+
+2. Ken Pierce has volunteered to become an LB member. In anticipation of his election in December he has been invited to participate in the remaining meetings this year as an "observer". For this reason he has also been added to the LB mailing list.
+ 
+
+Meeting closed 12:15 CET.
+
+
+'''6. Open actions'''
+
+None.
