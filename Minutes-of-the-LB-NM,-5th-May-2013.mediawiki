@@ -1,0 +1,86 @@
+Minutes of the LB NM, held on 5th May 2013, 12:00 CET:
+
+Present: AH, HS, NB, NP, PJ and SS. Minutes by PJ.
+
+Meeting started at 12:08 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 17/3 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+09/09.2: (MV: Review LRM patch made by NB with regards to implementation of RMs 3220223 and 3220182.)
+
+No progress. Action was discussed and review considered sufficiently trivial for the action to be closed.
+
+29/01.1: (MV: Give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792).)
+
+No progress. PJ will summarize the three RMs in an email so the necessary decisions can be made at the next meeting. These RMs will form a main agenda item at the next NM.
+
+11/11.2: (PJ: Monitor progress of Joey describing the practical stuff wrt the LRM update on the Wiki.)
+
+PJ took over from Joey and wrote the steps that must be taken in order to update the LRM. The steps are available at [[Community Process]] and [[VDM Language]]. Action closed.
+
+27/01.1: (NP: Update LB Tracker with accurate status for all open RMs.)
+
+No progress. NP will get it done. Action remains open.
+
+17/03.1: (NP: Approach Joey about COMPASS and semantic issues of VDM++.)
+
+NP thought that he had sent an email to Joey about this, but did not get any response. NP will try to find the email and send Joey a reminder (otherwise new e-mail). Action remains open.
+
+17/03.2: (NP: Coordinate the work concerning the paper summarizing the recent language changes made over the past few years.)
+
+The Overture workshop in Turku has been canceled and this year's workshop will be in Aarhus instead. However, no official dates for hosting of the event, submission of papers etc. have been announced. Otherwise, there has been no progress for this action, thus it remains open.
+
+17/03.3: (NB: Review of LRM update concerning the narrow expression.)
+
+NB made the review and added a few changes to the wording for the narrow expression. Action closed.
+
+
+'''3. Report on development of core semantics'''
+
+The Development Board have a need to clarify the OO semantic issues of VDM++ as pointed out by NB's workshop paper "Object Oriented Issues in VDM++". For CML (COMPASS Modelling Language) - combining VDM++ and CSP - to be well-defined some of the semantics issues of VDM++ need to be clarified. There has been no progress since the last NM.
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''3220324''' Sporadic thread definitions
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3338259''' More descriptive time expressions
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3317792''' Antagonist STOP operation for periodic threads
+
+Left in discussion phase - see open action 29/01.1.
+
+'''Atomic statement semantic issues'''
+
+Prior to this meeting NB raised several points concerning the semantic issues of the atomic statement. In a mail discussion these have been agreed upon and NB will do the necessary LRM updates. 
+
+
+'''5. Other Business'''
+
+No member had anything to say for this agenda item.
+ 
+
+Meeting closed 12:33 CET.
+
+
+'''6. Open actions'''
+
+27/01.1: NP: Update LB Tracker with accurate status for all open RMs.
+
+17/03.1: NP: Approach Joey about COMPASS and semantic issues of VDM++.
+
+17/03.2: NP: Coordinate the work concerning the paper summarizing the recent language changes made over the past few years.
+
+05/05.1: PJ: Send out email summarizing RM 3220324, 3338259 and 3317792 (see 29/01.1) so the necessary decisions can be made at the next meeting.
+
+05/05.2 NB: Update the LRM to include the proposed semantics of the atomic statement.
