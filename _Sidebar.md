@@ -1,8 +1,8 @@
 **[[Language Board Wiki |Home]]**
 
+* [[Home]]
 * [[Community]]
 * [[Community Process]]
-* [[Home]]
 * [[Language Board]]
 * [[Language Board NetMeeting Minutes]]
 * [[Language Board Overview]]
