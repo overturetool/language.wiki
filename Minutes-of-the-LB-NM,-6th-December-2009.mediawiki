@@ -1,0 +1,29 @@
+Minutes of the LB NM, held on 6th December 2009, 13:00 CET:
+
+Four LB members were present: PGL, SS, HS, NB. Minutes by NB. Discussion was focussed on the 0.1 draft of a proposal by NB addressing various object oriented issues in VDM++ (see attached).
+
+The first issue was regarding whether the "new" expression could be used from a function context - since it is in effect an operation call, which can modify the values of static variables in the constructed class. The view was that this should be prohibited, but Sako will talk to FeliCa on Tuesday and ask whether such a change would cause problems.
+
+There was some concern about whether it would be practical to search a dependency graph for cycles if the initialization ordering constraints are only concerned with dependencies. The hope is that it would be possible in practice, given that the dependency graph should not have extremely long chains.
+
+Non-deterministic statements "|| (s1, s2, s3...)" will be prohibited during initialization, for the same reason that threads are prohibited (non-deterministic ordering otherwise).
+
+The suppression of default implicit constructors when you write any explicit ones was accepted (ie. you can't call "new X()" if there are any constructors declared, other than one with no parameters).
+
+More explanation about covariance and contravariance with overrides needs to be added.
+
+We need to examine the solution that Eiffel adopted to the inheritance of pre and postconditions (ie. a disjunction of the super/subclass preconditions and a conjunction of the postconditions). This is within the proposal for strong behavioural subtyping (preconditions are weaker, and postconditions are stronger in overridden members), but is a more convenient default, and is worth considering.
+
+There was some discussion about whether we need a "super" keyword, like Java, or whether the existing explicit scoping syntax is sufficient (eg. obj.S`op()). This will be further discussed offline by email.
+
+It might be helpful for the GUI overview of a class to (optionally) display the inherited members. This might clarify problems when an intended override actually produces an overload because of parameter types.
+
+We discussed whether the overloading produced by polymorphic functions (in their nature) was equivalent to the regular overloading of members with distinguished parameter types. We decided that polymorphism was useful for large groups of overloads of a given shape (eg. with "set of @T" parameters), but explicit overloading was a more natural way to overload members with very different parameters (eg. find(int), find(int, char), find(seq of char), find...).
+
+We need to clean up the description of the difference between variable hiding, and function/operation overriding.
+
+There was a concern about whether a "diamond" inheritance hierarchy should include one copy of common superclasses or one per subclass that needs it (ie. like C++ virtual inheritance or not). This will be discussed further by email.
+
+In AOB there was some discussion about the imminent step-down of the Language Board, but I'll send a separate note about this.
+
+The next LB NM will be on Saturday 23rd January at 13:00 CET. (The next core NM is Sunday 3rd January, 13:00 CET).
