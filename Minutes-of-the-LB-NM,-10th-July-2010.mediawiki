@@ -1,0 +1,71 @@
+Minutes of the LB NM, held on 10th July 2010, 13:00 CET:
+
+Present: NP, NB, SS. Minutes by NB.
+
+Apologies were received from Sako. His wife is in hospital, and the LB send
+their best wishes for a swift recovery.
+
+
+1. Minutes of the previous meeting (16/5/10).
+
+       Minutes of 16/5 were discussed. There were no concerns raised.
+
+2. Status of open actions.
+
+       03/10.1 is extended on JF/NP. The homogenized catalogue
+       of VDM sources has been produced, but we need to make sure it is
+       located safely on the new Overture site.
+
+       03/10.3 is similarly extended on NP to add the LB Process to the
+       new site.
+
+       16/05.1 is closed.
+
+3. Status of unresolved RMs
+
+       Issue 3011828 (non-deterministic statement in traces) has been out
+       for community discussion since the last LB NM. The discussion period
+       is now over, with comments received from Marcel. The LB agreed that
+       Marcel had a good point, and there is an action to discuss this with
+       the originator (PGL).
+
+       The LB agreed that the "OO Issues" RM should be rejected, according to
+       process, as it has been identified as "fundamental" and should be
+       re-submitted when there is a clearer semantics for the changes. This
+       can be discussed at the September workshop.
+
+4. Discussion on advances in semantics for VDM-10
+
+       It was agreed that the September workshop is a great opportunity to
+       progress things, but that the LB needs to "own" a clear list of areas
+       where semantics need to be defined, which will be wider in scope than
+       the workshop.
+
+       This was seen as an ongoing project of the LB: to define the steps we
+       need to take to achieve greater language formalization.
+
+5. Status of the workshop in September
+
+       Nico updated us on the status of this. There was one presentation
+       proposed to the committee before the deadline. Further
+       presentations were solicited from Erik Ernst and NB on OO issues,
+       and MV and KL on RT. OO issues will be covered in the morning; RT
+       issues in the afternoon.
+
+       We briefly discussed the best way to cut down the existing OO Issues
+       document to a shorter paper for presentation.
+
+
+Meeting closed at 14:21 CET (1h21m)
+
+
+Open Actions:
+
+       03/10.1 is extended on JF/NP to move the homogenized catalogue
+       of VDM sources to the new Overture site.
+
+       03/10.3 is extended on NP to move the LB process to the new Overture
+       site.
+
+       10/07.1 NB will discuss Marcel's suggestions for non-deterministic
+       trace statements with PGL.
