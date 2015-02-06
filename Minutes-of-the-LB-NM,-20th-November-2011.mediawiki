@@ -1,0 +1,77 @@
+Minutes of the LB NM, held on 20th November 2011, 13:00 CET:
+
+Present: NP, NB, SS. Minutes by NB. Apologies received from SW, HS. Meeting started at 13:01 CET.
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 9/10 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+21/08.1 (NB to progress with MV on RM 3220324 Sporadic thread definitions) is ongoing. MV was on holiday.
+
+21/08.3 (NB to discuss the correct formulation of RM 3338259 More descriptive time expressions with Augusto) is ongoing. NB has been in contact with Augusto and there has been some progress, but the RM still needs more discussion.
+
+21/08.5 (NB to review the updates the Overture Community Process (Execution description) reflecting the outcome of the discussions in 21/08.4) is ongoing.
+
+09/10.1 (HS to draft changes to the LRM to reflect the changes in 3220437 (Extend duration and cycles)) is ongoing. NB will discuss progress with HS.
+
+09/10.2 (NB to progress with MV on RM 3317792 Antagonist STOP operation for periodic threads) is ongoing while MV is on holiday.
+
+
+'''3. Report on development of core semantics'''
+
+There has been no progress on the core semantics work since the last LB NM.
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+3220324 Sporadic thread definitions
+
+This RM remains in the Discussion phase for now. The owner (NB) will progress with the originator (MV).
+
+3338259 More descriptive time expressions
+
+This remains in the Community discussion phase. NB will discuss with the originator (Augusto) to encourage more Community discussion. The discussion is moving towards the adoption of the same data size/timing as VDMTools, and the nature of the data sizing has been clarified (in particular, it does not place constraints on the data passed, it is only an estimate for BUS calculation purposes). The has been little discussion on the abstract time granularity aspect of the RM.
+
+3317792 Antagonist STOP operation for periodic threads
+
+This RM will remain in the Community discussion phase, waiting input from MV regarding the need for (and semantics of) a "wait" statement to complement the new stop facility.
+
+Two new RMs were introduced shortly before the NM, both by SS:
+
+3438621 Append narrow expression
+
+3438625 Append map pattern
+
+Both refer to features already added to VDMTools by SCSK. Both were accepted as advancable by the LB and will be moved to the Consideration phase. SS is seeking clarification from Dr. K (SCSK) regarding the detailed semantics of the features.
+
+Three RMs are currently in the Execution phase, awaiting implementation and the update of the LRM. NP will discuss these with the RM owners and the Release Manager (Joey Coleman) to coordinate their incorporation (or not) in the next Overture release. SS indicated the SCSK was currently suspending work on VDM-RT (in favour of VDM++) due to lack of resources, so it may be difficult to get new RT features implemented in all tools.
+
+
+'''5. Other Business'''
+
+There was a brief discussion about the re-election of the LB for 2012. The LB is due to stand down at the end of 2011 to be re-formed for the first meeting of 2012. This will be raised with the Core group for discussion at next weekend's NM. The last LB NM will be on Dec 18th.
+
+The view was expressed that the LB would benefit from a slightly larger membership (perhaps 7 people), though to do so would require a modification to the Overture Community Process (limits the LB to 5). The attendees indicated their willingness to sit on the LB next year, though NB expressed a preference to pass on the Secretary role to someone else.
+
+No other business was identified.
+
+
+Meeting closed 13:45 CET (44m)
+
+
+'''Open Actions:'''
+
+21/08.1 NB to progress with MV on RM 3220324 Sporadic thread definitions
+
+21/08.3 NB to discuss the correct formulation of RM 3338259 More descriptive time expressions with Augusto 
+
+21/08.5 NB to review the updates the Overture Community Process (Execution description) reflecting the outcome of the discussions in 21/08.4.
+
+09/10.1 NB to discuss draft changes to the LRM with HS to reflect the changes in 3220437 (Extend duration and cycles).
+
+09/10.2 NB to progress with MV on RM 3317792 Antagonist STOP operation for periodic threads.
+
+20/11.1 NP to discuss the progression of Execution phase RMs with the RM owners and the Overture Release Manager.
