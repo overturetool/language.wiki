@@ -1,0 +1,78 @@
+Minutes of the LB NM, held on 9th September 2012, 13:00 CET:
+
+Present: NB, SW, NP, AH and MV. Apologies received from HS, and SS. Minutes by SW. 
+
+Meeting started at 13:00 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 6/5 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+18/12.3: (SS to contact Dr.K regarding elaboration of the semantics of RM 3438621) Open Action 09/09.1 created - NP to contact SS to move further with this.
+
+18/12.4: (MV to send a note to the LB supporting the case for the LB to own the VDM libraries) Still open. No progress. MV expects to close this before next NM.
+
+29/01.1: (MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792)) Still open. Some progress has been made (NB has implemented RMs 3220223 and 3220182 in VMDJ and Overture which allow MV to experiment) - MV expects progress before next NM.
+
+06/05.1: (All: give Joey input on prefered implementation order of the RMs in execution phase) Closed. MV and NB provided input on this to Joey. This has resulted in RMs 3220223 and 3220182 are now available in both Overture and DESTECS.
+
+
+'''3. Report on development of core semantics'''
+
+There has been no progress on the core semantics work since the last LB NM.
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''3220324''' Sporadic thread definitions
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3338259''' More descriptive time expressions
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3317792''' Antagonist STOP operation for periodic threads
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3438621''' Append narrow expression
+
+Left in consideration phase - see open action 18/12.3 and 09/09.1.
+
+'''3438625''' Append map pattern
+
+Has been executed in VDMJ - LRM updates still needed.
+
+
+'''5. Other Business'''
+
+NP suggested that the topic of the next Overture Workshop could be on semantic issues (like the one in London). This will be proposed to core. MV and AH will consider being organizers of the workshop, provided the semantics work has progressed before then.
+
+SW proposed to remove the 7-digit numbers on RMs. The old numbers will be kept to reference old minutes of meetings, but only the short ones will be used in the future.
+
+It was decided that the owner of an RM is responsible for LRM updates once the RM has been implemented.
+
+
+Meeting closed 13:44 CET (44m)
+
+
+'''Open Actions:'''
+
+18/12.3: SS to contact Dr.K regarding elaboration of the semantics of RM 3438621 - Still open - see action 09/09.1
+
+18/12.4: MV to send a note to the LB supporting the case for the LB to own the VDM libraries
+
+29/01.1: MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792)
+
+09/09.1: NP contact SS concerning Open Action 18/12.3, as well as LRM updates to the implemented RMs where SS is the owner.
+
+09/09.2: NB and MV update LRM with regards to implementation of RMs 3220223 and 3220182
+
+09/09.3: SS update LRM for RM 3438625
+
+09/09.4: AH contact PGL and Erik Ernst to discuss work on core semantics
