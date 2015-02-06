@@ -1,0 +1,63 @@
+Minutes of the LB NM, held on 30th March 2014, 11:00 CET:
+
+Present: AH, KP (chair), HS, NB, MV, PJ, SS. Minutes by PJ.
+
+Meeting started at 11:00 CET.
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 16th of Februrary 2014 were reviewed and accepted.
+
+'''2. Status of open actions'''
+
+* 10/11.1 MV to prepare LRM updates for the periodic and stop/stoplist statements.
+
+Closed. MV has prepared the LRM updates and taken NB's feedback into account.
+
+* 10/11.2 MV to discuss the semantics of "periodic" in VDM++/RT with KP with a view to deciding whether to have "sporadic" in both dialects.
+
+Closed. Based on the discussion it was agreed that the periodic and sporadic keywords are candidates for removal in VDM++ as time has no meaning in this dialect. The suggestion was to treat this as a new RM.
+
+* 10/11.3 MV and KP to investigate the use of duration/cycles with operations to give probabilistic timings.
+
+Closed. MV did investigate this using a modified version of the Car Radio Navigation case study. He has shown that use of operations can be used to give probabilistic timings for the duration/cycles statements.
+
+* 10/11.4 NB and MV to review the Tracker status of RMs and notify submitters officially of the outcomes, where this has not been done.
+
+Closed. This has been done.
+
+* 01/02.1 PJ to write down in the Overture Community Process/LB process how we communicate the result of RMs back to the submitters. The OCP should mention that the LB will respond formally on each RM submitted. The LB process should describe HOW we do that and the minutes of the meeting when we do it.
+
+Closed. Descriptions have been added to the [[Community Process]] page and an “Action” to the [[Language Board Process]] page describing how we communicate the final RM verdict back to the originator.
+
+'''3. Discussion of open RMs and issues raised'''
+
+'''#18''' [https://sourceforge.net/p/overture/language-board/18/ Sporadic thread definitions]
+
+The LRM is now updated and since there is a new RM (see RM #26) concerning removal of the periodic and sporadic keywords this RM is ACCEPTED and CLOSED.
+
+'''#19''' [https://sourceforge.net/p/overture/language-board/19/ Extend duration and cycles (allow intervals + probabilities)]
+
+Based the findings from item 10/11.3 this RM is REJECTED.
+
+'''#20''' [https://sourceforge.net/p/overture/language-board/20/ Antagonist STOP operation for periodic threads]
+
+The LRM has been updated and reviewed (see item 10/11.1) and the language feature is implemented in Overture 2.0.4. Currently, the implementation status in VDMTools (as it also affects VDM++) is unclear and therefore this RM remains in EXECUTION. The LB hopes to find a member to represent SCSK so these uncertainties can be cleared. Also, KP has put up a page intended to list the differences between Overture and VDMTools (see [[Differences between Overture and VDMTools]]). The discussion of how to find a SCSK representative and how to keep track of the tool differences (wiki page, appendix in user documentation etc.) will continue at the next LB NM.
+
+'''#25''' [https://sourceforge.net/p/overture/language-board/25/ Append object pattern]
+
+The LB still needs details on this RM to get clarified. However, VDMTools has an implementation of the object pattern available in version 9.0.4 which will help the LB get some of their questions answered. The RM remains in CONSIDERATION.
+
+'''#26''' [https://sourceforge.net/p/overture/language-board/26/ Remove periodic/​sporadic from VDM++ dialect]
+
+This RM was proposed during the meeting based on the outcome of the discussion for RM #18.
+
+'''4. Other Business'''
+
+None. 
+
+'''5. Open actions'''
+
+No open actions.
+
+Meeting closed 12:05 CET - one hour and five minutes.
