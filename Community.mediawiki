@@ -7,10 +7,9 @@ The Overture Community primarily consists of users and developers of the Overtur
 
 Community members can become more involved in the Overture Initiative in a number of ways:
 
-* Join the Overture [http://overturetool.org/community/contact/ contact]
+* Contact Overture [http://overturetool.org/community/contact/ contact]
 * Join in the regular [[NetMeetings]]
 * Attend one of the [[Workshops]]
-* Ask a question on [http://stackoverflow.com/questions/tagged/vdm%2b%2b Stack Overflow]
 * Submit bug reports to GitHub: https://github.com/overturetool/overture/issues
 * Submit requests for modification of the languages (RMs) to the [[Language Board]]
 * Contribute code or plug-ins to the Overture tool with the help of [https://github.com/overturetool/overture/wiki/Development-Board Development Board]
