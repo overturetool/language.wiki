@@ -1,0 +1,67 @@
+Minutes of the LB NM, held on 9th October 2011, 13:00 CET:
+
+Present: NP, NB, SW, SS, HS. Minutes by NB. Meeting started at 13:01 CET.
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 21/08 were reviewed and accepted, though a small typo was noted in action 21/08, which should refer to the outcome of action 21/08.4 rather than 21/08.1.
+
+'''2. Status of open actions'''
+
+21/08.1 (NB to progress with MV on RM 3220324 Sporadic thread definitions) is ongoing. NB has been in contact with MV over the matter, but there is no progress to report.
+
+21/08.2 (HS to progress with MV on RM 3220437 Extend duration and cycles) is complete. The RM concerned will move to Execution after a brief Deliberation at the meeting.
+
+21/08.3 (NB to discuss the correct formulation of RM 3338259 More descriptive time expressions with Augusto) is ongoing. NB has been in contact with Augusto and there has been some progress, but the RM still needs more discussion.
+
+21/08.4 (NP to discuss the coordination of Overture tool releases with Language Manual updates from the Language Board) is closed. A new release manager has been appointed and the LB will coordinate updates to the LRM with the manager.
+
+21/08.5 (NP to update the Overture Community Process (Execution description) to reflect the outcome of the discussions in 21/08.1) is passed to NB to review the proposed changes.
+
+'''3. Report on development of core semantics'''
+
+There has been no progress on the core semantics work since the last LB NM.
+
+'''4. Discussion of open RMs and issues raised'''
+
+Most of the discussion here occurred under agenda item 2 above. This is a summary of the outcome:
+
+3220324 Sporadic thread definitions
+
+This RM remains in the Discussion phase for now. The owner (NB) will progress with the originator (MV).
+
+3220437 Extend duration and cycles
+
+This will now move to the Execution phase. HS will prepare a patch to the LRM to document the change, the release of which will be coordinated with the Overture release manager.
+
+3338259 More descriptive time expressions
+
+This remains in the Community discussion phase. NB will discuss with the originator (Augusto) to encourage more Community discussion.
+
+3317792 Antagonist STOP operation for periodic threads
+
+This RM will remain in the Community discussion phase, waiting input from MV regarding the need for (and semantics of) a "wait" statement to complement the new stop facility.
+
+'''4. Adjustments to the LRM'''
+
+This was mainly discussion under agenda item 2, regarding actions 21/08.4 and 21/08.5. The outcome is that a new release manager role has been created for the Overture toolset, and the LB (either NP or NB) will coordinate changes to the LRM (individual changes made by the RM owners on the LB) with the release manager as RMs are implemented and released in the tool itself. 
+
+'''5. Other Business'''
+
+No other business was identified.
+
+
+Meeting closed 13:52 CET (51m)
+
+
+'''Open Actions:'''
+
+21/08.1 NB to progress with MV on RM 3220324 Sporadic thread definitions
+
+21/08.3 NB to discuss the correct formulation of RM 3338259 More descriptive time expressions with Augusto 
+
+21/08.5 NB to review the updates the Overture Community Process (Execution description) reflecting the outcome of the discussions in 21/08.4.
+
+09/10.1 HS to draft changes to the LRM to reflect the changes in 3220437 (Extend duration and cycles).
+
+09/10.2 NB to progress with MV on RM 3317792 Antagonist STOP operation for periodic threads.
