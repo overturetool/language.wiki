@@ -1,0 +1,43 @@
+Minutes of the LB NM, held on 3rd August 2014, 11:00 CET:
+
+Present: KP (chair), MV, SS, HS, PJ, Tomohiro Oda (TO). Apologies AH, NB. Minutes by PJ.
+
+Meeting started at 11:05 CET.
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 29th July 2014 were reviewed and accepted.
+
+'''2. Status of open actions'''
+
+MV completed action 29/6.1 "MV to investigate the movement of the RM Tracker from SF to GitHub, in discussion with Joey". Thanks to Joey for helping out with this!
+
+'''3. Discussion of open RMs and issues raised'''
+
+'''#25''' [https://sourceforge.net/p/overture/language-board/25/ Append object pattern]
+
+With the assistance of TO the Language Board has managed to clear up things for this RM. The proposal is that the object pattern will be limited to non-functional expressions only. The RM was accepted by all the members (except for AH - no response) so it proceeds to commity discussion.
+
+'''#26''' [https://sourceforge.net/p/overture/language-board/26/ Remove periodic/​sporadic from VDM++ dialect]
+
+Nick has implemented this now - thanks! - so the RM is just waiting on the LRM updates (MV) before it can be completed. The LRM updates should be done by the next NM.
+
+'''#27''' [https://sourceforge.net/p/overture/language-board/26/ "Pure" operations called in functions]
+
+It was decided to move the RM to the consideration phase and let LB members join the discussion on GitHub so we can have more input on this RM for the next NM. For now, the RM is assigned to NB.
+
+'''4. Discussion Points'''
+
+KP suggested to add an item to the standing agenda of the next LB NM to discuss how the LB interacts with the core. For example, do we want to keep discussing RMs via the mailing or should we do that on GitHub instead?
+
+'''5. Other Business'''
+
+None.
+
+'''6. Open actions'''
+
+3/6.1 - PJ to initiate the discussion of RM #25 Append object pattern via the core mailing list
+
+3/6.2 - KP to clean up the Community Process / Language Board Process (getting rid of outdated stuff etc.)
+
+Meeting closed 11:59 CET - 54 minutes.
