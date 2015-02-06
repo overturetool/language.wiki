@@ -1,0 +1,59 @@
+Minutes of the LB NM, held on 14th September 2014, 11:00 CET:
+
+Present: NB (chair), AH, PJ, SS, TO. Apologies KP. Minutes by PJ.
+
+Meeting started at 11:04 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 3rd August 2014 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+3/6.1 - PJ to initiate the discussion of RM #25 Append object pattern via the core mailing list
+
+PJ did this shortly after the last LB NM. Action closed.
+
+
+3/6.2 - KP to clean up the Community Process / Language Board Process (getting rid of outdated stuff etc.)
+
+KP will do this after his holiday. Action remains open.
+
+
+'''3. Discussion of open RMs and issues raised'''
+
+'''#25''' [https://sourceforge.net/p/overture/language-board/25/ Append object pattern]
+
+No input was received from the discussion phase. SS will, with the assistance of TO, draft some notes for the LRM for this RM. NB will look at the implementation of it. This RM is moved to the execution phase.
+
+'''#26''' [https://sourceforge.net/p/overture/language-board/26/ Remove periodic/​sporadic from VDM++ dialect]
+
+The RM is just awaiting the LRM updates (MV) before it can be completed. The RM remains in the execution phase.
+
+'''#27''' [https://sourceforge.net/p/overture/language-board/26/ "Pure" operations called in functions]
+
+More input is needed in order to to progress with this RM. The RM remains in the discussion phase.
+
+
+
+'''4. Discussion Points'''
+
+It was discussed whether the LB we wants to keep using the core mailing list to treat RMs or if this should be done using GitHub instead. It was decided to move the discussion to GitHub and then notify the community using the core mailing list when some RM enters the discussion phase. Discussion is expected to take place on Github but in case people provide input for the discussion via the core mailing list it will simply be added to the Github thread.
+
+
+
+'''5. Other Business'''
+
+None.
+
+
+'''6. Open actions'''
+
+3/6.2 - KP to clean up the Community Process / Language Board Process (getting rid of outdated stuff etc.)
+
+14/9.1 - PJ to ask PGL to update the LRM cocerning issue #29 raised at the Language Board repository on GitHub. See [https://sourceforge.net/p/overture/language-board/25/ Documentation of what can be done for polymorphic functions].
+
+
+Meeting closed 11:40 CET - 36 minutes.
