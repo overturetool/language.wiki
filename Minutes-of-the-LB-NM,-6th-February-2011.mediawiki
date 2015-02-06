@@ -1,0 +1,79 @@
+Minutes of the LB NM, held on 6th February 2011, 13:30 CET:
+
+Present: NP, NB, HS. Apologies received from SW, SS. Minutes by NB. The meeting
+started half an hour late due to technical problems.
+
+
+1. Minutes of previous meeting
+
+       Minutes of 18/12 were reviewed. There were no concerns raised.
+
+
+2. Status of open actions
+
+       03/10.1 is closed. The homogenized catalogue of VDM sources is now
+       moved to the new Overture site.
+
+       18/12.1 is closed. The future LB NM dates have been arranged.
+
+       18/12.2 is still open. All to discuss better solutions for section 4,
+       "Operation pre/postcondition semantics".
+
+       18/12.3 is closed. There was a brief email discussion about the
+       "modified dependent variable ordering" issue after an explanation
+       from NB.
+
+       18/12.4 is closed. RMs have been created for sections of the OO Issues
+       document and they have been out for community discussion.
+
+       18/12.5 is still open. All to identify achievable goals for the 2011
+       LB term.
+
+       NP made some suggestions regarding 18/12.5. The first regards updates
+       to (and ownership of) the Language Manual to reflect the RMs that have
+       been processed by the LB. The second regards achieving a more active
+       community participation in discussing RMs. And the third concerned the
+       presentation of OO semantics topics in such a way as to make them
+       suitable for assignments for MSc or PhD students and supervisors. It
+       was broadly agreed that these could be achieved in the 2011 LB term.
+       But the action remains open on all LB members as further ideas may be
+       valuable.
+
+
+3. Discussion of open RMs
+
+       The only open RMs relate to the OO Issues that are currently in the
+       community discussion phase.
+
+       There was very little community discussion on the OO Issues RMs, apart
+       from Marcel's contribution. In particular, 18/12.2 remains open since
+       there was no real movement regarding the semantics of postcondition
+       functions. Marcel's solution to the initialization ordering problem
+       (with looseness) may be a good way forward.
+
+       We agreed to extend the deadline on the community discussion phase from
+       31/01 at least until the next Core NM (Feb 27th), and NB has an action
+       to summarize the current thinking on the various OO issues to try to
+       stimulate more discussion before then.
+
+
+4. Other Business
+
+       We noted that we should not forget Erik Ernst's ideas about the "core"
+       language as a means to simplify OO semantics. Ironically, if we had such
+       a core defined it would help us to sort out the "tactical" changes that
+       we are currently discussing.
+
+
+Meeting closed 14:15 CET (0h44m)
+
+
+Open Actions:
+
+       18/12.2 All to discuss better solutions for section 4, "Operation
+       pre/postcondition semantics".
+
+       18/12.5 All to identify achievable goals for the 2011 LB term.
+
+       06/02.1 NB to send an update to Overture Core summarising the views
+       expressed so far regarding OO Issues.
