@@ -1,0 +1,80 @@
+Minutes of the LB NM, held on 11th November 2012, 14:00 CET:
+
+Present: NB, SW, NP, SS, AH, HS, and MV. Minutes by SW. 
+
+Meeting started at 14:00 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 14/10 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+18/12.4: (MV to send a note to the LB supporting the case for the LB to own the VDM libraries) No progress - remains open - expected to be closed at end of 2012.
+
+09/09.2: (NB and MV update LRM with regards to implementation of RMs 3220223 and 3220182) A patch has been drafted - remains open - expected to be closed at end of 2012.
+
+09/09.3: (SS update LRM for RM 3438625) Done - closed.
+
+29/01.1: (MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792)) No progress - remains open - expected to be closed at end of 2012.
+
+14/10.1: (NP: Send mail for discussion on the semantics of RM 3438621 to all LB members - deadline for feedback 21st October) Discussed at the NM - closed.
+
+14/10.2: (NP: Make a draft process description for updating the LRM) Report form NP: "Interaction with the release manager needs good synchronisation - can be the reprehensibility of the RM owner. Need to document how the LRM is changed (how/where to check it out, etc)" - action closed
+
+
+'''3. Report on development of core semantics'''
+
+There has been no progress on the core semantics work since the last LB NM. 
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''3220324''' Sporadic thread definitions
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3338259''' More descriptive time expressions
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3317792''' Antagonist STOP operation for periodic threads
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3438621''' Append narrow expression
+
+RM accepted by the LB - moved to discussion phase
+
+'''3438625''' Append map pattern
+
+Closed.
+
+
+'''5. Other Business'''
+
+SW will leave the LB at the end of 2012.
+
+All members are asked to consider if they would like to continue for another year.
+
+
+Meeting closed 14:57 CET (57m)
+
+
+'''Open Actions:'''
+
+18/12.4: MV to send a note to the LB supporting the case for the LB to own the VDM libraries
+
+09/09.2: NB and MV update LRM with regards to implementation of RMs 3220223 and 3220182
+
+29/01.1: MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792)) 
+
+11/11.1: SW announce "RM 3438621 - Append narrow expression" is moved to discussion phase, and update tracker. Append tracker summary in announcement.
+
+11/11.2: SW ask Joey to describe the practical stuff wrt the LRM update on the Wiki.
+
+11/11.3: NP: Send mail to Core asking for volunteers for the LB for 2013.
+
+11/11.4: SW: set up Doodle for all LB meetings in 2013 - change time to 11-12am.
