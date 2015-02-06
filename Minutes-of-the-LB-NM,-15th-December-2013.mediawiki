@@ -1,0 +1,26 @@
+Minutes of the LB NM, held on 15th December 2013, 11:00 CET:
+
+Present: HS, NB, PJ and SS. Minutes by PJ.
+
+Meeting started at 11:00 CET.
+
+Due to only few members being present at the NM it was decided not to follow the planned agenda and only discuss the RM proposal for Object Patterns - the ticket for this RM is available on SourceForge at 
+https://sourceforge.net/p/overture/language-board/25/. The rules for field access permissions for the Object Pattern were discussed but no progress was made. It was decided to continue this discussion on SourceForge.
+
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at 10th of November 2013 were reviewed and accepted.
+
+
+'''2. Open actions'''
+
+The open action remain:
+
+* 10/11.1 MV to prepare LRM updates for the periodic and stop/stoplist statements
+* 10/11.2 MV to discuss the semantics of "periodic" in VDM++/RT with KP with a view to deciding whether to have "sporadic" in both dialects.
+* 10/11.3 MV and KP to investigate the use of duration/cycles with operations to give probabilistic timings.
+* 10/11.4 NB and MV to review the Tracker status of RMs and notify submitters officially of the outcomes, where this has not been done.
+
+
+Meeting closed 11:28 CET - 28 minutes.
