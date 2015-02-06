@@ -1,0 +1,79 @@
+Minutes of the LB NM, held on 29th January 2012, 13:00 CET:
+
+Present: NP, NB, SW, MV, SS, HS. Minutes by SW. Meeting started at 13:00 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 18/12 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+21/08.1 (NB to progress with MV on RM 3220324 Sporadic thread definitions) MV now responsible for this action - to be discussed to PGL, ARI and KEL at IHA
+
+21/08.3 (NB to discuss the correct formulation of RM 3338259 More descriptive time expressions with Augusto) MV now responsible for this action - to be discussed to PGL, ARI and KEL at IHA
+
+09/10.2 (NB to progress with MV on RM 3317792 Antagonist STOP operation for periodic threads) MV now responsible for this action - to be discussed to PGL, ARI and KEL at IHA
+
+20/11.1 (NP to discuss the progression of Execution phase RMs with the RM owners and the Overture Release Manager) Continues (need to adjust LRM text, and then when Joey has made a plan for implementation of the RMs we can adjust the LRM in parallel)
+
+18/12.1 (NP to update the Community Process with the outcome of action 21/08.5) Done
+
+18/12.2 (NP to contact potential seventh members of the LB for 2012) Potential new member has been suggested by LB members - NP has contacted potential un-named member - pending reply. Continues.
+
+18/12.3 (NB to contact SS regarding Dr.K's elaboration of the semantics of RMs 3438621 and 3438625) Information on 3438625 pending.  Continues - (SS must ensure progress has been made before next LB NM - information on 3438625 and answer questions on 3438621)
+
+18/12.4 (MV to send a note to the LB supporting the case for the LB to own the VDM libraries) Continues
+
+18/12.5 (NP to propose LB NM dates for 2012 at roughly six-week intervals) Done
+
+
+'''3. Report on development of core semantics'''
+
+There has been no progress on the core semantics work since the last LB NM.
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''3220324''' Sporadic thread definitions
+
+'''3338259''' More descriptive time expressions
+
+'''3317792''' Antagonist STOP operation for periodic threads
+
+MV to discuss with PGL, ARI and KEL at IHA before next NM
+
+'''3438621''' Append narrow expression
+
+'''3438625''' Append map pattern
+
+More information on 3438625 from SS (Dr. K) and answer to NB's questions on 3438621 - responsible: SS
+
+
+'''5. Other Business'''
+
+MV raised the question if the LB NM are to be moved to Skype.
+- All aggreed that this was a good idea. Next NM will be on Skype.
+
+No other business was identified.
+
+
+Meeting closed 13:42 CET (42m)
+
+
+'''Open Actions:'''
+
+20/11.1 NP to discuss the progression of Execution phase RMs with the RM owners and the Overture Release Manager
+
+18/12.2 NP to contact potential seventh members of the LB for 2012
+
+18/12.3 SS to contact Dr.K regarding elaboration of the semantics of RMs 3438621 and 3438625
+
+18/12.4 MV to send a note to the LB supporting the case for the LB to own the VDM libraries
+
+29/01.1: MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792).
+
+29/01.2: All: distribute Skype ID to LB members.
+
+29/01.3: SW: Create Skype group for future NMs
