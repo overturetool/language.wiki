@@ -1,0 +1,10 @@
+[[Language Board|Requests for Modification (RMs)]] submitted for consideration to the [[Language Board]] must contain the following information as a minimum:
+
+# Identification of the Originator.
+# Target of the request, defining the affected components of the language definition.
+# Motivation for the request.
+# Description of the request, including:
+#* description of the modification;
+#* benefits from the modification;
+#* possible side effects. 
+# A test suite for validation of the modification in the executable models (if appropriate).
