@@ -1,18 +1,9 @@
-**[[Developer Documentation |DevDocs-Index]]**
+**[[Language Board Wiki |Home]]**
 
-**Set Up**
-
-1. [[Prerequisites]]
-* [[Checkout and Build Overture]]
-* [[Eclipse Setup]]
-
-**Main**
-
-1. [[AST Guide]]
-* [[Visitor Guide]]
-* [[Test Framework]]
-* [[IO Guide]]
-* [[New Module Tutorial]]
-* [[Eclipse Reference Guide]]
-* [[New IDE Plugin Tutorial]]
-* [[Advanced Visitor Guide]]
+* [[Community]]
+* [[Community Process]]
+* [[Home]]
+* [[Language Board]]
+* [[Language Board NetMeeting Minutes]]
+* [[Language Board Overview]]
+* [[Language Board Process]]
