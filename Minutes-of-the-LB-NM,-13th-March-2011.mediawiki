@@ -1,0 +1,94 @@
+Minutes of the LB NM, held on 13th Match 2011, 13:00 CET:
+
+Present: NP, NB, SW. Apologies received from HS, SS. Minutes by NB.
+
+We wish to express our sympathy to Shin-san and Sako-san for the recent terrible
+events in Japan. Our best wishes go to them, their family and friends.
+
+
+1. Minutes of previous meeting
+
+       Minutes of 06/02 were reviewed. NP added a correction to action
+       03/10.1, pointing out that the catalogue is at vdmportal.org (where
+       it should be), rather than overturetool.org, as the minutes recorded.
+
+       No other issues were raised.
+
+
+2. Status of open actions
+
+       18/12.2 is still open. All to discuss better solutions for section 4,
+       "Operation pre/postcondition semantics". This remains open to remind
+       the LB that the issue remains, while the related OO Issue RMs continue
+       in an extended discussion phase (see below).
+
+       18/12.5 is closed. All to identify achievable goals for the 2011
+       LB term. Suggestions were received from NP and SW. SW's suggestion that
+       the LB should define a process for the creation of experimental builds
+       was thought better handled by the Core (and it was noted that just such
+       experiments were requested by Marcel at the last Core NM). NP suggested
+       that the LB updates the Overture Language Manual to keep it in line with
+       aproved RMs (see actions on NB/SW). NP also suggested that the LB should
+       attempt to stimulate more Core discussion. After some debate, a monthly
+       "newsletter" was suggested to keep the Core up to date with issues - in
+       particular, those which require their input. In addition, SW will make a
+       submission to create a workshop session regarding RM issues for FM11 at
+       Limerick. Lastly, NP's suggestion for defining projects that would be
+       suitable for MSc or PhD students was discussed. The view was that this
+       should also be discussed at Limerick since there would be many potential
+       supervisors present.
+
+       06/02.1 is closed. NB to send an update to Overture Core summarising
+       the views expressed so far regarding OO Issues.
+
+
+3. Discussion of open RMs
+
+       The only open RMs relate to the OO Issues that are currently in the
+       community discussion phase.
+
+       There was some discussion following NB's summary of the status to the
+       Core list, but no consensus is forming and the RMs will remain in the
+       Discussion phase at least until FM11 at Limerick. This was thought
+       preferable to withdrawing the issues (again), as it gives the LB cause
+       to review them regularly.
+
+
+4. The VDM++ Semantics Plan
+
+       This covers the general business of the LB, rather than specific RMs.
+       That is, the LB should facilitate the definition of the semantics of
+       the VDM dialects which do not currently have them (VDM++ and VDM-RT).
+
+       The first step was agreed to be a short discussion document that tries
+       to define the scope of the work. Once that is agreed, then a plan
+       can be created, and projects identified that would be suitable for
+       individual students to undertake.
+
+       NP took an action to produce the discussion document.
+
+
+5. Other Business
+
+       None.
+
+
+Meeting closed 14:22 CET (1h22m)
+
+
+Open Actions:
+
+       18/12.2 All to discuss better solutions for section 4, "Operation
+       pre/postcondition semantics".
+
+       13/03.1 NB to review the current Overture 1.0.0 Language Manual to see
+       which of the Completed RMs are already represented.
+
+       13/03.2 SW to talk to PGL about the LB formally maintaining the Language
+       Manual.
+
+       13/03.3 SW to make a submission to FM11 to include a workshop session to
+       allow us to discuss the open RMs.
+
+       13/03.4 NP to produce a discussion/scope document regarding the VDM++
+       Semantics Plan.
