@@ -1,0 +1,72 @@
+Minutes of the LB NM, held on 18th December 2010, 14:00 CET:
+
+Present: NP, NB, SS, HS, SW. Minutes by NB.
+
+
+1. Minutes of previous meeting
+
+       Minutes of 14/11 were reviewed. There were no concerns raised.
+
+       We agreed to try to arrange meetings at 6 weekly intervals in
+       2011 (action NP)
+
+2. Status of open actions
+
+       03/10.1 remains open. NP will discuss with KL to progress.
+       14/11.1 is closed (by being discussed at this meeting)
+       14/11.2 is complete.
+       14/11.3 is complete.
+
+3. Discussion of OO Issues
+
+       NB was invited to identify problem areas with the current OO
+       proposals, and identified section 4 of the issues document -
+       operation pre/postcondition semantics. After a brief discussion,
+       an action was taken for the whole LB to consider this area and
+       discuss by email.
+
+       We discussed SW's point (raised in email) about preventing circular
+       definitions in class constructors. We concluded that this was not
+       a Language issue as such, but that tools are free to identify and
+       prevent such things if they can identify them by static analysis.
+
+       There was broad agreement to the proposals in sections 2 and 3,
+       though the issue raised in NB's workshop paper regarding the ordering
+       of initializers that affect the value of dependent variables was
+       briefly discussed, without conclusion. Action on NB to clarify a
+       potential solution to this, and present to the LB by email.
+
+       The LB felt there was enough agreement on sections 2 and 3 to
+       accept these as RM's (the "tactical" changes, discussed at the last
+       workshop), and put them out for Community review. Action on NB to
+       create official RM numbers for these (referencing the document).
+
+4.      Other Business
+
+       NP requested that everyone in the LB think about achievable goals
+       for the 2011 LB term. Action created. NP also indicated (to universal
+       approval) that a bonus would be awarded, should the goals be
+       achieved, though sadly the nature of this bonus was not specified.
+
+
+Meeting closed 15:06 CET (1h6m)
+
+
+Open Actions:
+
+       03/10.1 is extended on NP to move the homogenized catalogue
+       of VDM sources to the new Overture site.
+
+       18/12.1 NP to organise the LB NM dates for 2011 at 6 week intervals.
+
+       18/12.2 All to discuss better solutions for section 4, "Operation
+       pre/postcondition semantics".
+
+       18/12.3 NB to clarify the "modified dependent variable ordering"
+       issue and possible solution.
+
+       18/12.4 NB to create two RMs for sections 2 and 3 of the OO Issues,
+       simply referencing the sections of issue 0.2 of the document. The
+       RMs will immediately go to the community Discussion phase.
+
+       18/12.5 All to identify achievable goals for the 2011 LB term.
