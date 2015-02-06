@@ -1,0 +1,29 @@
+Minutes of the LB NM, held on 1st November 2009, 11:00 CET:
+
+All six LB members were present. Minutes by NB. Five points were discussed:
+
+1. Functions should be implicitly static.
+
+This was agreed, and scheduled as a VDM-10 change. Its status will be moved to Execution.
+
+2. Scope rules for assignments
+
+This was agreed as a bug, and that it should be fixed in current versions of the tools. Its status will be moved to Execution.
+
+3. Adding explicit objref expressions
+
+This will be Withdrawn, as the latest facilities in CT which permit explicit value bindings to be included in a test sequence, allow individual tests to be identified and debugged without the need for extending the VDM syntax.
+
+4. Inheritance of Constructors
+
+The previous LB discussion of this issue has expanded way beyond the original question, to include a number of object-oriented issues in VDM++ which are inter-related.  The LB agreed to Withdraw this issue, along with the one for the semantics of VDM++ pre/post condition functions, and replace them with a single new issue listing all of the object-oriented issues identified. The email attached lists some of the issues:
+
+<<Object oriented issues in VDM++>>
+
+NB volunteered to then attempt to produce a technical proposal covering VDM++ changes to address all the OO issues identified. This will be circulated and discussed using the usual OCP process for the new issue, though the timescale may be longer than usual.
+
+5. Operation pre/post function semantics for VDM++
+
+This issue will be Withdrawn and included in the new OO issue mentioned in item 4.
+
+The next LB NM will be on Sunday 6th December at 13:00 CET. (The next core NM is 22nd November, 13:00 CET).
