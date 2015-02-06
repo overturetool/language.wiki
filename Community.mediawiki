@@ -7,7 +7,7 @@ The Overture Community primarily consists of users and developers of the Overtur
 
 Community members can become more involved in the Overture Initiative in a number of ways:
 
-* Join the Overture [[Mailing_lists|mailing lists]]
+* Join the Overture [http://overturetool.org/community/contact/ contact]
 * Join in the regular [[NetMeetings]]
 * Attend one of the [[Workshops]]
 * Ask a question on [http://stackoverflow.com/questions/tagged/vdm%2b%2b Stack Overflow]
