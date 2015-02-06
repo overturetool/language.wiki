@@ -1,0 +1,77 @@
+Minutes of the LB NM, held on 25th January 2015, 11:00 CET:
+
+Present: KP (chair), HS, MV, NB, PJ, SS (observer) and TO. Apologies from AH. Minutes by PJ.
+
+Meeting started at 11:02.
+
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 30th November 2014 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+3/6.2 - KP to clean up the Community Process / Language Board Process (getting rid of outdated stuff etc.)
+
+KP has taken care of this. Action closed.
+
+KP has created new pages to separate the definitions of the LB from the RM process. Note that the Overture Community Process has been relegated to a definition on the Language Board page. The new pages are available at:
+
+http://wiki.overturetool.org/index.php/Language_Board
+
+http://wiki.overturetool.org/index.php/Workflow_for_Requests_for_Modification
+
+http://wiki.overturetool.org/index.php/Template_for_Requests_for_Modification
+
+
+Additionally a new page has been added that describes what the community is and how members can get involved:
+
+http://wiki.overturetool.org/index.php/Community
+
+
+
+30/11.1 - KP to write a note that summarizes the current work on RM #27.
+
+KP has set up a [http://wiki.overturetool.org/index.php/Summary_of_RM_27_Discussion page] that summarizes the discussion points and findings made for RM #27. This page will be updated as new findings are being made.
+
+
+
+30/11.2 - PJ to send out an email to the core mailing list asking for Language Board nominations.
+
+This has been done. Action closed.
+
+
+
+30/11.3 - PJ to ask PGL to prepare a core meeting schedule for 2015 and bring it to the December 14 (2014) core meeting.
+
+This has been done. Action closed.
+
+
+'''3. Discussion of open RMs and issues raised'''
+
+'''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
+
+In addition to the summary page, KP will look into working up an example to chat to Cliff over to get more input on this RM.
+
+
+'''4. Discussion
+
+The Language Board need to come up with a schedule for this years meetings. PJ will take the responsibility to do this.
+
+
+'''5. Other Business'''
+
+None.
+
+
+'''6. Open actions'''
+
+25/1.1 - PJ to come up with a proposal for the LB meeting schedule for 2015.
+
+25/1.2 - PJ to send out an email to the core mailing list asking the community for feedback on the cleaned up versions of the Community Process / Language Board Process pages (see action 3/6.2).
+
+25/1.3 - KP to send out the summary of RM #27 to the core mailing list and add a reference for the summary in the [https://github.com/overturetool/language/issues/27 Github thread].
+
+
+Meeting closed 11:33 - 31 minutes.
