@@ -1,0 +1,60 @@
+Minutes of the LB NM, held on 26th October 2014, 11:02 CET:
+
+Present: KP (chair), AH, HS, MV, NB, PJ, SS, TO. Minutes by PJ.
+
+Meeting started at 11:04 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 14th September 2014 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+3/6.2 - KP to clean up the Community Process / Language Board Process (getting rid of outdated stuff etc.)
+
+KP started working on this. Upon completion he will email the LB asking for a review. Action remains open.
+
+So far KP has made a (currently unlinked) page called "Language Board" that is intended to gather all information in one place: [http://wiki.overturetool.org/index.php/Language_Board Language Board]. From this page the following subpages will be linked: [http://wiki.overturetool.org/index.php/Workflow_for_Requests_for_Modification Requests for modifications] will describe the process (merging from the OCP and the LB Process pages), again all in one place and in order. Secondly there will be a page called "Community" that describes the ways the community interacts: joining NMs, submitting issues and so on.
+
+
+14/9.1 - PJ to ask PGL to update the LRM cocerning issue #29 raised at the Language Board repository on GitHub. See [https://github.com/overturetool/language/issues/29 Documentation of what can be done for polymorphic functions].
+
+PJ updated the LRM with this description and NB reviewed it so the corresponding Github issue can be closed. Action closed.
+
+
+
+
+'''3. Discussion of open RMs and issues raised'''
+
+'''#25''' [https://github.com/overturetool/language/issues/25/ Append object pattern]
+
+The LRM update is ready and only needs a review. KP will take a look. Otherwise the work is done. RM closed.
+
+'''#26''' [https://github.com/overturetool/language/issues/26/ Remove periodic/​sporadic from VDM++ dialect]
+
+MV did the LRM update and the changes were minor. RM closed.
+
+'''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
+
+The idea is to change the proposal for this RM such that instead of making operations "pure", pre and post functions will be allowed to access instance variables directly. However, since the discussion on Github covers a lot of comments the current shape of the RM will be summarized in order to make it easier for people to participate in the discussion. NB will try to come up with a new RM proposal using the modified Stack example. Since Luis is the originator of this RM the new proposal needs to be presented to him.
+
+'''4. Discussion Points'''
+
+Following up on the LRM issue concerning polymorphic functions (see [https://github.com/overturetool/language/issues/29 Documentation of what can be done for polymorphic functions]), there was a discussion about how LRM issues should be reported. It was agreed that posting of LRM issues should be allowed. In order to distinguish LRM issues from those that are RMs it was decided to introduce two new labels, namely, 'RM' and 'Documentation'.
+
+
+'''5. Other Business'''
+
+None.
+
+
+'''6. Open actions'''
+
+3/6.2 - KP to clean up the Community Process / Language Board Process (getting rid of outdated stuff etc.)
+
+26.10.1 PJ to add the 'RM' and 'Documentation' labels to the Github issues tracker and update the existing Github issues.
+
+
+Meeting closed 11:59 CET - 59 minutes.
