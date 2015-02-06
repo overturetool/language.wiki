@@ -1,0 +1,62 @@
+Minutes of the LB NM, held on 16th May 2010, 13:00 CET:
+
+Present: NP, NB, JF, HS; SS arrived towards the end. Minutes by NB.
+
+
+1. Minutes of the previous meeting (7/3/10).
+
+       Minutes of 7/3 were discussed. There were no concerns raised.
+
+2. Status of open actions.
+
+       03/10.1 is extended on JF/NP to produce a homogenized catalogue
+       of VDM sources from the responses received so far. Hopefully
+       this can be produced next Sunday as the actionees are meeting
+       in Aarhus.
+
+       03/10.2 is closed.
+
+       03/10.3 is extended on NP to add the LB process to the Overture
+       Wiki. It is also attached to this email.
+
+       03/10.4 is closed.
+
+3. Status of unresolved RMs
+
+       There was some more discussion on the Invariant functions for
+       record types issue. JF was concerned with the latest syntax
+       proposal, which is misleading in that it suggests that a value
+       already exists to match against the mk_R pattern. Action on NB
+       to produce a note for the LB only listing the various syntax
+       alternatives that we have to solve this.
+
+       The proposal regarding runtime exception handling in the
+       interpreter was eventually decided to be a tool matter, rather
+       than a language/LB matter, though it was noted that such a tool
+       change would make specifications that used them unportable.
+       There is certainly a knock-on for the semantics of
+       specifications which use this feature, but that will have to be
+       dealt with when the general semantics is addressed. This issue
+       is therefore "Out of scope" and will be rejected by the LB.
+
+4. Status of the workshop in September
+
+       Nico updated us on the status of this. The First Call (for
+       speakers and issues to discuss) is almost complete and will be
+       distributed shortly. We will know more about the shape of the
+       workshop when responses are received.
+
+
+Meeting closed at 14:26 CET (1h26m)
+
+
+Open Actions:
+
+       03/10.1 is extended on JF/NP to produce a homogenized catalogue
+       of VDM sources from the responses received so far.
+
+       03/10.3 is extended on NP to add the LB process to the Overture
+       Wiki.
+
+       16/05.1 NB will send a note to the LB listing the various
+       alternative syntaxes for record invariant definitions.
