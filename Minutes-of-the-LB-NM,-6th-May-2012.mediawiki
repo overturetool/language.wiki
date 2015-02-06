@@ -1,0 +1,78 @@
+Minutes of the LB NM, held on 6th May 2012, 14:00 CET:
+
+Present: NB, SW, NP and MV. Apologies received from HS, AH and SS. Minutes by SW. 
+
+Meeting started at 13:57 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 18/3 were reviewed and accepted.
+
+SW to add comments on RM 3220324 and 3338259.
+
+
+'''2. Status of open actions'''
+
+18/12.3: (SS to contact Dr.K regarding elaboration of the semantics of RM 3438621) Remains open - Dr.K has been too busy to respond.
+
+18/12.4: (MV to send a note to the LB supporting the case for the LB to own the VDM libraries) Remains open - MV has been too busy - progress will be made before next NM.
+
+29/01.1: (MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792)) Remains open - MV has been too busy - progress will be made before next NM.
+
+18/03.1: (SW: Ask PGL about expected progress on the core semantics) Closed - no progress is expected before fall 2012 at the earliest on the core language semantics.
+
+
+'''3. Report on development of core semantics'''
+
+There has been no progress on the core semantics work since the last LB NM.
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''3220324''' Sporadic thread definitions
+
+Left in Discussion phase - see open action 29/01.1. 
+Note: The probability functions need to be defined clearly. Since this can be solved without changing the language, the library call was proposed as a solution.
+
+'''3338259''' More descriptive time expressions
+
+Left in Discussion phase - see open action 29/01.1.
+
+'''3317792''' Antagonist STOP operation for periodic threads
+
+Left in Discussion phase - see open action 29/01.1.
+
+'''3438621''' Append narrow expression
+
+Left in Consideration phase - need input from SS before next NM or this RM will be rejected.
+
+'''3438625''' Append map pattern
+
+Moved to execution phase. Has been added to the Release Planning document, but it remains unscheduled for the usual resourcing reasons. Have already been implemented in VDMJ - still needs a bit more testing.
+
+
+'''5. Other Business'''
+
+The four RMs in execution phase were discussed:
+
+3011828	Include the non-deterministic statement inside traces - implemented in Overture Tool but needs implementation in VDMTools
+3220182	Expressions in periodic thread definitions
+3220223	Values in duration / cycles statements
+3220437	Extend duration and cycles
+
+Comment by NB: "I'm just concerned that DESTECS and COMPASS may be affected if I start mucking with RT (the last three RMs). So I need to be careful"
+
+
+Meeting closed 14:45 CET (48m)
+
+
+'''Open Actions:'''
+
+18/12.3: SS to contact Dr.K regarding elaboration of the semantics of RM 3438621
+
+18/12.4: MV to send a note to the LB supporting the case for the LB to own the VDM libraries
+
+29/01.1: MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792)
+
+06/05.1: All: give Joey input on prefered implementation order of the RMs in execution phase
