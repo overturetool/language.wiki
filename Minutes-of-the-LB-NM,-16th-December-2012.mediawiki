@@ -1,0 +1,70 @@
+Minutes of the LB NM, held on 16th December 2012, 12:00 CET:
+
+Present: NB, SW, NP, SS, AH, HS, and MV. Minutes by SW. 
+
+Meeting started at 12:06 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 11/11 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+18/12.4: (MV to send a note to the LB supporting the case for the LB to own the VDM libraries) Closed - [[Media:managing_vdm_standard_libraries_MV.pdf|"MV's note"]] - NB will ask core for opinions on this.
+
+09/09.2: (NB and MV update LRM with regards to implementation of RMs 3220223 and 3220182) Remains open - no progress. MV expects progress by end of January 2013.
+
+29/01.1: (MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792)) Remains open - no progress. MV expects progress by end of January 2013.
+
+11/11.1: (SW announce "RM 3438621 - Append narrow expression" is moved to discussion phase, and update tracker. Append tracker summary in announcement) Closed - done.
+
+11/11.2: (SW ask Joey to describe the practical stuff wrt the LRM update on the Wiki) Joey have agreed, but no progress on the update. Will monitor progress.
+
+11/11.3: (NP: Send mail to Core asking for volunteers for the LB for 2013) Closed - done. NB will ask core for volunteers.
+
+11/11.4: (SW: set up Doodle for all LB meetings in 2013 - change time to 11-12am) Closed - done.
+
+
+'''3. Report on development of core semantics'''
+
+There has been no progress on the core semantics work since the last LB NM. 
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''3220324''' Sporadic thread definitions
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3338259''' More descriptive time expressions
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3317792''' Antagonist STOP operation for periodic threads
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3438621''' Append narrow expression
+
+Moved to deliberation phase. LB still approve this RM, so it was moved to execution phase.
+NB has made progress in VDMJ - test examples from RM are working.
+
+
+'''5. Other Business'''
+
+None - thanks for a good year.
+
+Meeting closed 12:42 CET (36m)
+
+
+'''Open Actions:'''
+
+09/09.2: NB and MV update LRM with regards to implementation of RMs 3220223 and 3220182
+
+29/01.1: MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792)
+
+11/11.2: SW: Monitor progress of Joey describing the practical stuff wrt the LRM update on the Wiki
+
+16/12.1: SW: Find final schedule for NM for 2013, based on Doodle feedback.
