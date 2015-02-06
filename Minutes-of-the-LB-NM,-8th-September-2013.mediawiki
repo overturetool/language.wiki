@@ -1,0 +1,70 @@
+Minutes of the LB NM, held on 8th September 2013, 12:00 CET:
+
+Present: AH, SS, HS, NB, NP, and MV. Minutes by NP. AH left at 12:44 CET.
+
+Meeting started at 12:05 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at 5 May were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+27/01.1: (NP: Update LB Tracker with accurate status for all open RMs.)
+
+No progress. NP will get it done. Action remains open.
+
+17/03.1: (NP: Approach Joey about COMPASS and semantic issues of VDM++.)
+
+Done, and Joey had replied that he is not actively involved with the production of the the semantics, but he knew that the OO semantics specifically has not yet developed to the point where the COMPASS project has attempted to reconcile it against the behavior of the COMPASS tools. Action closed. As an aside, MV mentioned that another semantics document (on VDM-RT) is available at http://www.destecs.org/images/stories/Project/Deliverables/D34bCoSimulationSemantics.pdf.
+
+17/03.2: (NP: Coordinate the work concerning the paper summarizing the recent language changes made over the past few years.)
+
+Done. Credits mainly go to PJ for the coordination. NP and PJ had presented the workshop in Aarhus on 29 August. Action closed.
+
+17/03.3: (NB: Review of LRM update concerning the narrow expression.)
+
+Done, action closed.
+
+05/05.1: PJ: Send out email summarizing RM 3220324, 3338259 and 3317792 (see 29/01.1) so the necessary decisions can be made at the next meeting.
+
+Done, action closed.
+
+
+'''3. Report on development of core semantics'''
+
+This agenda item was not discussed.
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''#18''' Sporadic thread definitions
+
+The RM was accepted and moved to Execution phase - see https://sourceforge.net/p/overture/language-board/18/
+
+'''#24''' More descriptive time expressions
+
+The RM was rejected - see https://sourceforge.net/p/overture/language-board/21/
+
+'''#21''' Antagonist STOP operation for periodic threads
+
+The RM was accepted (with some simplification by MV applied) and moved to Execution phase - see https://sourceforge.net/p/overture/language-board/20/
+
+'''#24''' Additional print statements in IO library in VDM-RT
+
+The RM was rejected - see https://sourceforge.net/p/overture/language-board/24/
+
+
+'''5. Other Business'''
+
+NP announced that he will not be electable as LB Convenor and also not as LB member at the end of this year.
+ 
+
+Meeting closed 13:13 CET.
+
+
+'''6. Open actions'''
+
+27/01.1: NP: Update LB Tracker with accurate status for all open RMs.
