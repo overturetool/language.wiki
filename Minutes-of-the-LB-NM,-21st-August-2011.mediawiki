@@ -1,0 +1,63 @@
+Minutes of the LB NM, held on 21st August 2011, 13:00 CET:
+
+Present: NP, NB, SS, HS. Apologies received from SW. Minutes by NB. Meeting started at 13:00 CET.
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 03/07 were reviewed and accepted.
+
+'''2. Status of open actions'''
+
+03/07.1 is now closed (SW to discuss with PGL/AH/EE their plans for progressing the Core semantic work and whether they think the detailed work would benefit from external supervisors).
+
+'''3. Discussion of open RMs'''
+
+3220182 Expressions in periodic thread definitions<br/>
+3220223 Values in duration / cycles statements<br/>
+
+These two RMs were accepted, and moved to the Execution phase.
+
+3220324 Sporadic thread definitions
+
+There has been no progress since the last LB NM in clarifying the exact nature of the probability distribution for the execution of sporadic threads. Therefore this RM remains in the Discussion phase for now. The owner (NB) will progress with the originator (MV).
+
+3220437 Extend duration and cycles
+
+There has been more discussion regarding this RM since the last meeting, but we have still not reached a conclusion. HS will take ownership of this RM, and progress with MV with the aim of reaching a resolution by the next meeting (9th October).
+
+3338259 More descriptive time expressions
+
+This RM was accepted and will now move to the Community discussion phase. NB will discuss with the originator (Augusto) to make sure the RM description presented to the community matches the description from last meeting's minutes ("The modified RM will propose a solution to define the time units for duration/cycles, and the "size" of data when transmitted over a BUS.")
+
+3317792 Antagonist STOP operation for periodic threads
+
+This RM was accepted and will now move to the Community discussion phase.
+
+
+A general point was raised by NP, regarding the timing of updates to the Language Manual for RMs which have entered the Execution phase and been implemented in the tools. It was noted that there may be a delay between the RM entering the Execution phase and the feature or change being made in an Overture tool release, and that the Language Manual should obviously reflect the current state of the tools when Overture is released. The updates therefore require coordination between the LB and the Overture release process. Action taken by NP to discuss this with Core (PGL).
+
+
+'''4. Adjustments to the Overture Wiki for the LB'''
+
+A new Wiki page has been created recording past LB minutes, as well as the current LB membership, the remaining meeting dates for 2011 and the standing agenda. The page will be maintained going forwards.
+
+
+'''5. Other Business'''
+
+No other business was identified.
+
+
+Meeting closed 13:59 CET (59m)
+
+
+'''Open Actions:'''
+
+21/08.1 NB to progress with MV on RM 3220324 Sporadic thread definitions
+
+21/08.2 HS to progress with MV on RM 3220437 Extend duration and cycles
+
+21/08.3 NB to discuss the correct formulation of RM 3338259 More descriptive time expressions with Augusto 
+
+21/08.4 NP to discuss the coordination of Overture tool releases with Language Manual updates from the Language Board.
+
+21/08.5 NP to update the Overture Community Process (Execution description) to reflect the outcome of the discussions in 21/08.1.
