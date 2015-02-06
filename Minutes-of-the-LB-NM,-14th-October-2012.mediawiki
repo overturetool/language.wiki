@@ -1,0 +1,78 @@
+Minutes of the LB NM, held on 14th October 2012, 13:00 CET:
+
+Present: NB, SW, NP, and SS. Apologies received from AH, HS, and MV. Minutes by SW. 
+
+Meeting started at 13:06 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+Minutes of 9/9 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+18/12.3: (SS to contact Dr.K regarding elaboration of the semantics of RM 3438621 - Still open - see action 09/09.1) Closed
+
+18/12.4: (MV to send a note to the LB supporting the case for the LB to own the VDM libraries) No progress
+
+29/01.1: (MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792)) No progress
+
+09/09.1: (NP contact SS concerning Open Action 18/12.3, as well as LRM updates to the implemented RMs where SS is the owner.) Closed: SS contacted concerning open action 18/12.3. WRT sencond part, see open action 14/10.2.
+
+09/09.2: (NB and MV update LRM with regards to implementation of RMs 3220223 and 3220182) Remains open. Work has been started, but not finished yet.
+
+09/09.3: (SS update LRM for RM 3438625) Remainds open - no progress yet. NB will help SS patch the LRM when updates have been made.
+
+09/09.4: (AH contact PGL and Erik Ernst to discuss work on core semantics) Closed. Report from AH: I have communicated with PGL. We are still keen on continuing the work, but due to other activities it will at the earliest be in the spring 2013 or maybe later.
+
+
+'''3. Report on development of core semantics'''
+
+There has been no progress on the core semantics work since the last LB NM. Report from AH: I have communicated with PGL. We are still keen on continuing the work, but due to other activities it will at the earliest be in the spring 2013 or maybe later.
+
+
+'''4. Discussion of open RMs and issues raised'''
+
+'''3220324''' Sporadic thread definitions
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3338259''' More descriptive time expressions
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3317792''' Antagonist STOP operation for periodic threads
+
+Left in discussion phase - see open action 29/01.1.
+
+'''3438621''' Append narrow expression
+
+Discussion via mail - see open action 14/10.1.
+
+'''3438625''' Append map pattern
+
+Has been executed in VDMJ - LRM updates still needed.
+
+
+'''5. Other Business'''
+
+None
+
+
+Meeting closed 13:50 CET (44m)
+
+
+'''Open Actions:'''
+
+18/12.4: MV to send a note to the LB supporting the case for the LB to own the VDM libraries.
+
+09/09.2: NB and MV update LRM with regards to implementation of RMs 3220223 and 3220182.
+
+09/09.3: SS update LRM for RM 3438625.
+
+29/01.1: MV give feedback on work on old open actions 21.08.1, 21.08.3 and 09/10.2 (concerning RM 3220324, 3338259 and 3317792).
+
+14/10.1: NP: Send mail for discussion on the semantics of RM 3438621 to all LB members - deadline for feedback 21st October.
+
+14/10.2: NP: Make a draft process description for updating the LRM.
