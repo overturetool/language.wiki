@@ -1,0 +1,54 @@
+Minutes of the LB NM, held on 30th November 2014, 11:02 CET:
+
+Present: KP (chair), AH, HS, MV, NB, PJ, TO. Minutes by PJ.
+
+Meeting started at 11:06 CET.
+
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 26th October 2014 were reviewed and accepted.
+
+
+'''2. Status of open actions'''
+
+3/6.2 - KP to clean up the Community Process / Language Board Process (getting rid of outdated stuff etc.)
+
+No progress. Action remains open.
+
+
+26.10.1 PJ to add the 'RM' and 'Documentation' labels to the Github issues tracker and update the existing Github issues.
+
+This has been done. Action closed.
+
+
+'''3. Discussion of open RMs and issues raised'''
+
+
+'''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
+
+KP will write a note summarising the current work on RM #27. The note should provide an overview of the RM such that experts outside the LB can understand the challenges faced by the LB and provide input for the discussion about the RM.
+
+
+'''4. Discussion
+
+Following this LB NM, PJ will send out an email to the core stating that the members of the LB are stepping down. Those who want to become a member will need to reply to this email stating their desire to do so before the next core NM on December 14, 2014. If more than seven people volunteer, an election process will be started at that core NM.
+
+
+'''5. Other Business'''
+
+None.
+
+
+'''6. Open actions'''
+
+3/6.2 - KP to clean up the Community Process / Language Board Process (getting rid of outdated stuff etc.)
+
+30/11.1 - KP to write a note that summarizes the current work on RM #27.
+
+30/11.2 - PJ to send out an email to the core mailing list asking for Language Board nominations.
+
+30/11.3 - PJ to ask PGL to prepare a core meeting schedule for 2015 and bring it to the December 14 (2014) core meeting.
+
+
+Meeting closed 12:00 CET - 58 minutes.
