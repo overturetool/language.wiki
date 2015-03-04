@@ -53,6 +53,7 @@ The two tools offer some different features
 * VDMTools can read source from LaTeX, RTF or plain text, Overture supports LaTeX, Word (.doc/.docx), ODF (OpenOffice etc) and plain text.
 * Overture can produce coverage reports in Word or LaTeX format, VDMTools only supports LaTeX(?)
 * Overture (VDMJ) provides a Java JUnit test framework.
+* VDMJ has an experimental build that uses arbitrary precision arithmetic.
 
 == What should I do when I discover other issues? ==
 
