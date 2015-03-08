@@ -1,6 +1,6 @@
 Minutes of the LB NM, held on 8th Marts 2015, 11:00 CET:
 
-Present: KP (chair), HS, MV, NB, PJ, SS (observer) and TO. Apologies from MV. Minutes by PJ.
+Present: xx. Apologies from MV. Minutes by PJ.
 
 Meeting started at 11:xx.
 
@@ -14,11 +14,11 @@ The minutes of the meeting held at the 25th January 2015 were reviewed and accep
 
 25/1.1 - PJ to come up with a proposal for the LB meeting schedule for 2015.
 
-TBD.
+The schedule was sent out and accepted by the LB members. Action closed.
 
 25/1.2 - PJ to send out an email to the core mailing list asking the community for feedback on the cleaned up versions of the Community Process / Language Board Process pages (see action 3/6.2).
 
-TBD.
+This is has been done. We have received some feedback from people and KP has responded to this.
 
 25/1.3 - KP to send out the summary of RM #27 to the core mailing list and add a reference for the summary in the [https://github.com/overturetool/language/issues/27 Github thread].
 
