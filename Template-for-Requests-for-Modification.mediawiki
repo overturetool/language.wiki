@@ -8,3 +8,28 @@
 #* benefits from the modification;
 #* possible side effects. 
 # A test suite for validation of the modification in the executable models (if appropriate).
+
+Feel free to paste the (Markdown) code below into the [https://github.com/overturetool/language/issues/new new issue].
+```markdown
+##### Identification of the Originator
+...
+
+##### Target of the request, defining the affected components of the language definition 
+...
+##### Motivation for the request
+...
+
+##### Description of the request
+
+###### description of the modification;
+...
+
+###### benefits from the modification;
+...
+
+###### possible side effects. 
+...
+
+##### A test suite for validation of the modification in the executable models (if appropriate).
+...
+```
