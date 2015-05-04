@@ -102,11 +102,12 @@ An alternative proposal briefly discussed during is to allow pre-conditions to h
 
 ===Enable pre-condition quotation===
 
-A third alternative proposed during RM discussion. VDM-SL allows pre-conditions to be 'quoted' in other contexts, by definig Boolean functions for each pre-condition that can be called elsewhere. Enabling the same in VDM The <code>Stack</code> example could then be realised as follows:
+A third alternative proposed during RM discussion. VDM-SL allows pre-conditions to be 'quoted' in other contexts, by defining Boolean functions for each pre-condition that can be called elsewhere. Enabling the same in VDM The <code>Stack</code> example could then be realised as follows:
 
 <pre>public PopStack: () ==> int
 Pop() == stack.Pop()
 pre stack.pre-Pop()</pre>
 
 * This maintains encapsulation and allows objects to be reasoned about in terms of their declared interfaces.
+* The pre-Pop call is itself a function, and so it would have to be passed the state of the Stack object somehow. The example above does not allow the function pre-Pop to see the stack's state.
 * It is still necessary to explore all consequences of this, and if there are parts of the problem this solution doesn't solve.
