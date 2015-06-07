@@ -22,9 +22,12 @@ KP will email core, and mention it at the core NM later too. Action closed.
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
-In addition to the summary page, KP will look into working up an example to chat to Cliff over to get more input on this RM.
+
+so I'm now more of the opinion that we allow calls to operations in pre-post, generate POs, and raise runtime exceptions if the state is modified
 
 '''#32''' Request for clarification
+
+This RC is executing...
 
 '''4. Discussion'''
 
