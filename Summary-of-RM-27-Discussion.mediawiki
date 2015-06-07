@@ -76,7 +76,7 @@ end UseStack</pre>
 
 ==Proposed Solutions==
 
-===Allow read-only operations to be called in function contexts ===
+===1. Allow read-only operations to be called in function contexts ===
 
 This is the solution proposed in the original RM. This would involve re-enabling the functionality from the original VDM++ definition, but introduce restrictions on the operations that can be called. There has been a lot of discssion around the nature of such restrictions and the implications of such a change. For the purposes of the debate, these operations are called "pure" (the term used in the RM and in [http://www.eecs.ucf.edu/~leavens/JML/jmlrefman/jmlrefman_7.html#SEC60 JML]). Suggestions include:
 
@@ -93,14 +93,21 @@ One important point is that the execution of a pre/postcondition must not affect
 * This solution works with inheritance, since subclasses can overrite pure operations to change their implementation.
 * Should calls to pure operations be allowed in all function contexts (or invariants, or only pre-post conditions)?
 
-===Allow pre-conditions to break encapsulation===
+===2. Allow operations to be called in pre-post contexts ===
+
+This solution is to allow any operation to be called in pre-post condition contexts. In this context, these operation calls wouldn't take time or affect history counters etc. These operations should not modify the state, so runtime exceptions should be raised if they do. Additionally POs should be generated to this affect (that the chain(s) of operations called do not modifying the state). 
+
+* This solution is similar to the one above, but doesn't add new keywords for "pure" operations, and therefore maintains backwards compatability.
+* Proof obligations that capture the non-modification of state may be difficult to formulate. We could delay the PO generation work and press ahead with the other changes first.
+
+===3. Allow pre-conditions to break encapsulation===
 
 An alternative proposal briefly discussed during is to allow pre-conditions to have public access to instance variables in other classes. 
 
 * This breaks encapsulation in a more limited way.
 * This doesn't work with inheritance, since subclasses are not required to use the same internal structure.
 
-===Enable pre-condition quotation===
+===4. Enable pre-condition quotation===
 
 A third alternative proposed during RM discussion. VDM-SL allows pre-conditions to be 'quoted' in other contexts, by defining Boolean functions for each pre-condition that can be called elsewhere. Enabling the same in VDM The <code>Stack</code> example could then be realised as follows:
 
