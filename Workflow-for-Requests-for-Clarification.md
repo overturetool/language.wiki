@@ -3,7 +3,7 @@ The following page describes the process through which Members of the [[Communit
 ## Step 1. Submission (Originator) ##
 
 * The [[Community]] member submitting an RC is called the Originator. 
-* The Originator should submit the RM as an 'issue' to the GitHub tracker: https://github.com/overturetool/language/issues/
+* The Originator should submit the RC as an 'issue' to the GitHub tracker: https://github.com/overturetool/language/issues/
 * The Originator should describe the error or ambiguity found, including section and/or page references to the Language Reference Manual (LRM).
 
 ## Step 2. Discussion (LB) ##
@@ -11,7 +11,7 @@ The following page describes the process through which Members of the [[Communit
 * The LB will discuss the RC at the first LB NM after the RC was submitted.
 * The LB may return one of three verdicts: '''rejected''', '''requires escalation''' and '''approved'''.
 * The Secretary shall communicate the verdict to the Originator, with an explanation where appropriate.
-* Rejection of an RM terminates the process.
+* Rejection of an RC terminates the process.
 * RCs that require changes to the language itself (and tool), rather than simply changes to the RM, should be escalated. These move to Step 4 (Escalation) and trigger the RM process.
 * Approved RCs move to Step 4 (Execution).
 
