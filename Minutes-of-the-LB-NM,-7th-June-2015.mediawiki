@@ -1,18 +1,10 @@
-Present: NB, SS, HS, MV, PJ and TO. Apologies from AH. Minutes by NB.
+Present: KP, NB, SS, HS, MV, PJ and TO. Apologies from AH. Minutes by PJ.
 
 '''1. Minutes of previous meeting'''
 
 The minutes of the meeting held at the 25th January 2015 were reviewed and accepted.
 
 '''2. Status of open actions'''
-
-* 25/1.1 - PJ to come up with a proposal for the LB meeting schedule for 2015.
-
-I did that and there were no major complaints so I consider the schedule as being accepted. Action closed.
-
-* 25/1.2 - PJ to send out an email to the core mailing list asking the community for feedback on the cleaned up versions of the Community Process / Language Board Process pages (see action 3/6.2).
-
-This is also done. We have received some feedback from people and KP has responded to this. Action closed.
 
 * 25/1.3 - KP to send out the summary of RM #27 to the core mailing list and add a reference for the summary in the Github thread.
 
@@ -22,19 +14,28 @@ KP will email core, and mention it at the core NM later too. Action closed.
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
+The LB has discussed a solution to simply allow operation calls in pre-post and generate run-time errors if the state is modified. One of the open questions is to find out what these POs should look like.
 
-so I'm now more of the opinion that we allow calls to operations in pre-post, generate POs, and raise runtime exceptions if the state is modified
+In addition Nick has made a "hack" version as a short term solution to the problem. It simply runs the type check of pre and post conditions with the language version set to classic. Nick will push his work to a branch and we'll then set up a build job for it to make it accessible.
 
 '''#32''' Request for clarification
 
 This RC is executing...
 
+The request for clarification on constructors being declared static has been agreed and the LRM will be updated soon. See [RM #32](https://github.com/overturetool/language/issues/32)
+
+Finally KP is updating the community process to mention Requests for Clarificaiton explicitly so we have a workflow for these.
+
 '''4. Discussion'''
 
+None.
+
 '''5. Other Business'''
+
+None.
 
 '''6. Open actions'''
 
 7/6.1 PJ to update the LRM with a note saying that constructors cannot be declared static. RC #32.
 
-Meeting closed ?? - ?? minutes.
+Meeting closed 12:09 - 59 minutes.
