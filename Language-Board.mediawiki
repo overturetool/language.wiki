@@ -1,9 +1,9 @@
-The Language Board (LB) is a body formed from members of the Overture [[Community]]. The LB governs the management of the VDM language, its definition documents, and standard libraries. The LB is defined as part of the Overture Community Process (OCP). The OCP balances the need to encourage experimentation and sound extension of the language against the imperative for rigour in the definition of its syntax and semantics. Members of the [[Community]] may suggest changes to the VDM language by submitting a ''Request for Modification'' (RM). RMs are considered first by the LB, then opened to the [[Community]] for discussion.
+The Language Board (LB) is a body formed from members of the Overture [[Community]]. The LB governs the management of the VDM language, its definition documents, and standard libraries. The LB is defined as part of the Overture Community Process (OCP). The OCP balances the need to encourage experimentation and sound extension of the language against the imperative for rigour in the definition of its syntax and semantics. Members of the [[Community]] may suggest changes to the VDM language by submitting a ''Request for Modification'' (RM), or may submit a Request for Clarification (RC) to alert the LB to errors or ambiguities in the Language Reference Manual (LRM). RMs are considered first by the LB, then opened to the [[Community]] for discussion. RCs are considered by the LB, but may become RMs if a deeper problem is found.
 
 == Overture Community Process ==
 
 * The OCP governs the management of the VDM language and definition documents.
-* The OCP comprises the definitions of this page, the [[Workflow for Requests for Modification]] and [[Template for Requests for Modification]].
+* The OCP comprises the definitions of this page, the [[Workflow for Requests for Modification]], [[Template for Requests for Modification]] and [[Workflow for Requests for Modification]].
 * Changes to the OCP shall be agreed by simple majority vote open to all [[Community]] members. 
 * For the purposes of voting, [[Community]] must be subscribed to the overture-core mailing list to have a vote.
 
@@ -13,6 +13,12 @@ The Language Board (LB) is a body formed from members of the Overture [[Communit
 * The LB must process all RMs equally and in timely manner.
 * The Originator may withdraw a submitted RM at any time prior to termination of the process by informing the Convener and Secretary.
 * The LB may change the status of an RM to '''rejected''' at any time after submission and terminate the process, giving its reasons to the Originator.
+
+== Requests for Clarification (RCs) ==
+
+* Any member of the [[Community]] may submit a Request for Clarification (RC) by following the [[Workflow for Requests for Clarification]].
+* The LB must process all RMs equally and in timely manner.
+* The Originator may withdraw a submitted RC at any time prior to termination of the process by informing the Convener and Secretary.
 
 == Membership ==
 
