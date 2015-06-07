@@ -18,7 +18,7 @@ The LB has discussed a solution to simply allow operation calls in pre-post and 
 
 In addition Nick has made a "hack" version as a short term solution to the problem. It simply runs the type check of pre and post conditions with the language version set to classic. Nick will push his work to a branch and we'll then set up a build job for it to make it accessible.
 
-'''#32''' Request for clarification
+'''#32''' [https://github.com/overturetool/language/issues/32 Request for Clarification: static constructors]
 
 This RC is executing...
 
