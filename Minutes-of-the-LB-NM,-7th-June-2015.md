@@ -1,8 +1,8 @@
-Present: NB, SS, HS, TO. Apologies from PJ, MV, AH. Minutes by NB.
-
-Due to the lack of a convener, so few people, and no other input on the main RM#27, we decided to abandon the meeting. The update to the status of actions (below) comes from the calling note by PJ.
+Present: NB, SS, HS, MV, PJ and TO. Apologies from AH. Minutes by NB.
 
 ###1. Minutes of previous meeting
+
+The minutes of the meeting held at the 25th January 2015 were reviewed and accepted.
 
 ###2. Status of open actions
 
