@@ -20,10 +20,16 @@ KP will email core, and mention it at the core NM later too. Action closed.
 
 ###3. Discussion of open RMs and issues raised
 
+'''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
+
+In addition to the summary page, KP will look into working up an example to chat to Cliff over to get more input on this RM.
+
 ###4. Discussion
 
 ###5. Other Business
 
 ###6. Open actions
+
+7/6.1 PJ to update the LRM with a note saying that constructors cannot be declared static. RC #32.
 
 Meeting closed ?? - ?? minutes.
