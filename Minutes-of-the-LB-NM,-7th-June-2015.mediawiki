@@ -15,7 +15,7 @@ KP will email core, and mention it at the core NM later too. Action closed.
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
-The LB has discussed a solution that allows operation calls in pre-post and generates POs to check if the state is modified and and run-time errors if the state indeed is modified. One of the open questions is to find out what these POs should look like.
+The LB has discussed a solution that allows operation calls in pre-post and generates POs to check if the state is modified and run-time errors if the state indeed is modified. One of the open questions is to find out what these POs should look like.
 
 In addition Nick has made a version of the tool as a short term solution to the problem. It simply runs the type check of pre and post conditions with the language version set to classic. Nick will push his work to a branch and we'll then set up a build job for it to make it accessible.
 
