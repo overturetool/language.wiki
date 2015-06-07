@@ -20,13 +20,12 @@ In addition Nick has made a "hack" version as a short term solution to the probl
 
 '''#32''' [https://github.com/overturetool/language/issues/32 Request for Clarification: static constructors]
 
-The request for clarification on constructors being declared static has been agreed and the LRM will be updated soon. See [RM #32](https://github.com/overturetool/language/issues/32)
+The request for clarification on constructors being declared static has been agreed and the LRM will be updated soon. The RC is executing.
 
-Finally KP is updating the community process to mention Requests for Clarificaiton explicitly so we have a workflow for these. The RC is executing.
-
+Finally 
 '''4. Discussion'''
 
-None.
+There was a small discussion about how to manage RCs and it was agreed to update the community process to mention Requests for Clarificaiton explicitly. KP will take care of this.
 
 '''5. Other Business'''
 
@@ -34,6 +33,6 @@ None.
 
 '''6. Open actions'''
 
-7/6.1 PJ to update the LRM with a note saying that constructors cannot be declared static. RC #32.
+7/6.1 PJ to update the LRM with a note saying that constructors cannot be declared static. See RC #32.
 
 Meeting closed 12:09 - 59 minutes.
