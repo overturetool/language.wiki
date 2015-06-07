@@ -20,11 +20,9 @@ In addition Nick has made a "hack" version as a short term solution to the probl
 
 '''#32''' [https://github.com/overturetool/language/issues/32 Request for Clarification: static constructors]
 
-This RC is executing...
-
 The request for clarification on constructors being declared static has been agreed and the LRM will be updated soon. See [RM #32](https://github.com/overturetool/language/issues/32)
 
-Finally KP is updating the community process to mention Requests for Clarificaiton explicitly so we have a workflow for these.
+Finally KP is updating the community process to mention Requests for Clarificaiton explicitly so we have a workflow for these. The RC is executing.
 
 '''4. Discussion'''
 
