@@ -5,14 +5,14 @@ The following page describes the process through which Members of the [[Communit
 * Step 5 involves the Originator, LB and tool developers from the [[Community]].
 
 
-== Step 1. Submission (Originator) ==
+## Step 1. Submission (Originator) ##
 
 * The member submitting an RM is called the Originator. 
 * The Originator must format the RM using the [[Template for Requests for Modification]].
 * The Originator should submit the RM as an 'issue' to the GitHub tracker: https://github.com/overturetool/language/issues/
 * For submissions requiring privacy or limited circulation during Initial Consideration, the Originator should contact the Convener prior to discuss these requirements.
 
-== Step 2. Initial Consideration (LB) ==
+## Step 2. Initial Consideration (LB) ##
 
 * After submission, the LB will take the following actions.
 *# Judgement and Classification
@@ -52,7 +52,7 @@ The following page describes the process through which Members of the [[Communit
 * For RMs approved subject to revision, the Originator may revise the RM in accordance suggest changes and pass it back to the Secretary for final approval. The Convener may approve such an RM independently or in consultation with the LB.  
 * Approved RMs move to the next phase (Community Discussion).
 
-== Step 3. Community Discussion (all community members) ==
+## Step 3. Community Discussion (all community members) ##
 
 * Community Discussion is open to all [[Community]] members. 
 * Discussion takes place on the GitHub issue page for the RM.
@@ -66,7 +66,7 @@ The following page describes the process through which Members of the [[Communit
 * The discussion shall then be carried out in a constructive manner by the Overture Community members, terminating at the specified date.
 * The LB may choose extend the deadline for discussion to ensure the RM is considered fully.
 
-== Step 4. Deliberation (LB) ==
+## Step 4. Deliberation (LB) ##
 
 * The LB shall consider the RM, taking into account the content of the Community Discussion phase.
 * The LB may return one of three verdicts: '''rejected''', '''approved subject to revision''' and '''approved''' unmodified.
@@ -75,7 +75,7 @@ The following page describes the process through which Members of the [[Communit
 * For RMs approved subject to revision, the Originator may revise the RM in accordance suggest changes and pass it back to the Secretary for final approval. The Convener may approve such an RM independently or in consultation with the LB.  
 * Approved RMs move to the next phase (Community Discussion).
 
-== Step 5. Execution (Originator, developers, LB) ==
+## Step 5. Execution (Originator, developers, LB) ##
 
 * The LB shall appoint a team (including the Originator) to carry out the RM and validate its successful completion against the measures described in the RM.
 * Once implementation and validation testing have been completed, the LB must update the Language Reference Manual (LRM) to reflect changes made.
