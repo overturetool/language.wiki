@@ -15,7 +15,7 @@ PJ did this. Action closed.
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
-A related bug issue was raised in [https://github.com/overturetool/overture/issues/454 public class instance variables cannot be accessed from expressions]. Discussing if it is OK to make functions atomic, which means that no thread swapping can occur inside functions. NB till try to implement this although it may take some time. What will VDMTools do?
+A related bug issue was raised in [https://github.com/overturetool/overture/issues/454 public class instance variables cannot be accessed from expressions]. Discussing if it is OK to make functions atomic, which means that no thread swapping can occur inside functions. NB till try to implement this although it may take some time. What will VDMTools do? It is unclear whether VDMTools will implement pure operations. RM is executing..
 
 '''#32''' [https://github.com/overturetool/language/issues/32 Request for Clarification: static constructors]
 
@@ -31,6 +31,6 @@ None.
 
 '''6. Open actions'''
 
-12/7.1 TBD.
+No open actions.
 
-Meeting closed ab:cd - ef minutes.
+Meeting closed 11:25 - 25 minutes.
