@@ -15,7 +15,35 @@ PJ did this. Action closed.
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
-A related bug issue was raised in [https://github.com/overturetool/overture/issues/454 public class instance variables cannot be accessed from expressions]. Discussing if it is OK to make functions atomic, which means that no thread swapping can occur inside functions. NB till try to implement this although it may take some time. What will VDMTools do? It is unclear whether VDMTools will implement pure operations. RM is executing..
+A proposed solution to RM #27 has been reached.
+
+The proposed solution is heavily based on solution one from the RM #27 note (https://github.com/overturetool/language/wiki/Summary-of-RM-27-Discussion).
+
+*    Pure operations cannot alter state
+*    Pure operations cannot call normal operations
+*    Explicitly mark operations as pure using the 'pure' keyword to make intention clear
+*    Remove pre and post operation quotation
+*    Type checker checks that state is not modified, where possible
+*    Generate POs enforcing that state is not modified for other situations
+*    Report runtime errors if a pure operation modifies state
+*    Pure operations must terminate
+*    Pure operations do not progress time
+*    Pure operations execute atomically
+*    Pure operations can't be blocked (either by thread swap or false permission predicate)
+*    Pure operations can't have permission predicates (they can't affect history)
+*    Operations overwriting pure operations must themselves be pure
+*    Report runtime errors if a pure operation calls operations and functions that use the Java bridge
+
+The goal is to implement the current proposal for RM #27 in the tool and improve it in later releases:
+
+*    New keyword and runtime errors
+*    Type checking
+*    POs
+*    etc....
+
+A related bug issue was raised in [https://github.com/overturetool/overture/issues/454 public class instance variables cannot be accessed from expressions]. In consequence of the solution to issue 454, functions are now evaluated atomically, which basically means that no thread swapping can occur inside a function. In general the solution to issue 454 seems to be compatible with the proposed solution to RM #27.
+
+It is unclear whether VDMTools will implement support for pure operations. This RM is executing.
 
 '''#32''' [https://github.com/overturetool/language/issues/32 Request for Clarification: static constructors]
 
