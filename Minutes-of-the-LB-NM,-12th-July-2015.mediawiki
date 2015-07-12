@@ -51,7 +51,7 @@ This RM is executing.
 
 '''#32''' [https://github.com/overturetool/language/issues/32 Request for Clarification: static constructors]
 
-The clarification about constructors cannot be declared static has been added to the LRM af of action 7/6.1. The RC is closed.
+The clarification about constructors not allowed to be declared static has been added to the LRM as part of action 7/6.1. The RC is closed.
 
 '''4. Discussion'''
 
