@@ -15,9 +15,8 @@ PJ did this. Action closed.
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
-A proposed solution to RM #27 has been reached.
 
-The proposed solution is heavily based on solution one from the RM #27 note (https://github.com/overturetool/language/wiki/Summary-of-RM-27-Discussion).
+A proposed solution to RM #27 has been reached. The proposed solution is heavily based on solution one from the RM #27 note (https://github.com/overturetool/language/wiki/Summary-of-RM-27-Discussion). The solution proposed is as follows:
 
 *    Pure operations cannot alter state
 *    Pure operations cannot call normal operations
@@ -41,9 +40,13 @@ The goal is to implement the current proposal for RM #27 in the tool and improve
 *    POs
 *    etc....
 
+NB has kindly offered to look into the implementation of the proposed solution.
+
 A related bug issue was raised in [https://github.com/overturetool/overture/issues/454 public class instance variables cannot be accessed from expressions]. In consequence of the solution to issue 454, functions are now evaluated atomically, which basically means that no thread swapping can occur inside a function. In general the solution to issue 454 seems to be compatible with the proposed solution to RM #27.
 
-It is unclear whether VDMTools will implement support for pure operations. This RM is executing.
+It is unclear whether VDMTools will implement support for pure operations.
+
+This RM is executing.
 
 '''#32''' [https://github.com/overturetool/language/issues/32 Request for Clarification: static constructors]
 
@@ -51,7 +54,7 @@ The clarification about constructors cannot be declared static has been added to
 
 '''4. Discussion'''
 
-TBD.
+None.
 
 '''5. Other Business'''
 
