@@ -15,11 +15,11 @@ No actions to address.
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
-Nick has been working on implementing the new "pure operations" feature in VDMJ and Overture and prototype builds have been made available for testing. People have been testing the new feature but until now only minor issues have been reported -- all of which have been fixed.
+Nick has been working hard on implementing the new "pure operations" feature in VDMJ and Overture and prototype builds have been made available for testing. People have been testing the new feature but until now only minor issues have been reported -- all of which have been fixed.
 
-In addition, PGL has been looking into converting the standard examples to VDM10 specifications that use the "pure operations" feature. Initial feedback on this work has led us to think about whether the introduction of the "pure operations" feature require us to update some of the operations of the standard library to be pure. As a starting point we'll not change the operations in the standard library to be pure. In consequence we prohibit calls to the standard library operations from functions and pure operations.
+In addition, PGL has been looking into converting the standard examples to VDM10 specifications that use the "pure operations" feature. Initial feedback on this work has led us to think about whether the introduction of the "pure operations" feature requires us to update some of the operations of the standard library to be pure. As a starting point we'll not change the operations in the standard library to be pure. In consequence we prohibit calls to the standard library operations from functions and pure operations.
 
-We'll wait and ask for PGL's feedback on converting the standard examples to see if this approach causes some unforeseen problems.
+We'll wait and ask for PGL's feedback on converting the standard examples into the new version of VDM10 to see if the current approach causes some unforeseen problems.
 
 When the "pure ops" feature is ready to be released PGL has kindly offered to update the LRM.
 
