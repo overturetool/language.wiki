@@ -1,4 +1,4 @@
-Present: AH,KP, NB, PJ, TO. Apologies from MV, SH, SS . Minutes by PJ.
+Present: AH, KP, NB, PJ, TO. Apologies from MV, SH, SS . Minutes by PJ.
 
 The meeting started at 11:05.
 
@@ -15,11 +15,11 @@ No actions to address.
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
-Nick updated VDMJ and Overture with a prototype implementation of Pure operations. Prototype builds of VDMJ and Overture have been made available. There has been some initial testing and some minor issues have been reported that have already been fixed.
+Nick has been working on implementing the new "pure operations" feature in VDMJ and Overture and prototype builds have been made available for testing. People have been testing the new feature but until now only minor issues have been reported -- all of which have been fixed.
 
-In addition, PGL has been looking into converting the standard examples to VDM10 specifications that use pure operation. As a starting point we'll not change the operations in the standard library to be pure. In consequence we prohibit calls to the standard library operations from functions and pure operations.
+In addition, PGL has been looking into converting the standard examples to VDM10 specifications that use the "pure operations" feature. Initial feedback on this work has led us to think about whether the introduction of the "pure operations" feature require us to update some of the operations of the standard library to be pure. As a starting point we'll not change the operations in the standard library to be pure. In consequence we prohibit calls to the standard library operations from functions and pure operations.
 
-We'll wait for PGL feedback on converting the standard examples to see if this approach causes some unforeseen problems.
+We'll wait and ask for PGL's feedback on converting the standard examples to see if this approach causes some unforeseen problems.
 
 When the "pure ops" feature is ready to be released PGL has kindly offered to update the LRM.
 
@@ -37,5 +37,6 @@ None.
 '''6. Open actions'''
 
 * 23/8.1 KP to ask PGL for his feedback on converting the standard examples to VDM10 specifications that use the pure operations feature.
+
 
 Meeting closed 11:52 - 47 minutes.
