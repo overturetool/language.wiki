@@ -21,14 +21,14 @@ In addition, PGL has been looking into converting the standard examples to VDM10
 
 We'll wait and ask for PGL's feedback on converting the standard examples into the new version of VDM10 to see if the current approach causes some unforeseen problems.
 
-When the "pure ops" feature is ready to be released PGL has kindly offered to update the LRM.
+When the "pure operations" feature is ready to be released PGL has kindly offered to update the LRM.
 
 
 This RM is executing.
 
 '''4. Discussion'''
 
-TBD.
+None.
 
 '''5. Other Business'''
 
@@ -36,7 +36,7 @@ None.
 
 '''6. Open actions'''
 
-* 23/8.1 KP to ask PGL for his feedback on converting the standard examples to VDM10 specifications that use the pure operations feature.
+* 23/8.1 KP to ask PGL for his feedback on converting the standard examples to VDM10 specifications that use the "pure operations" feature.
 
 
 Meeting closed 11:52 - 47 minutes.
