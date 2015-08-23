@@ -1,3 +1,5 @@
+BEING UPDATED....
+
 Present: A,B. Apologies from C,D. Minutes by PJ.
 
 '''1. Minutes of previous meeting'''
@@ -13,7 +15,10 @@ No actions to address.
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
-TBD.
+Nick updated VDMJ and Overture with a prototype implementation of Pure operations. 
+
+* PGL has kindly offered to update the LRM with a section that describes pure operations.
+
 
 This RM is executing.
 
