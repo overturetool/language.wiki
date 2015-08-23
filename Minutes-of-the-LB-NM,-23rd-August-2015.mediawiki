@@ -1,6 +1,6 @@
 BEING UPDATED....
 
-Present: A,B. Apologies from C,D. Minutes by PJ.
+Present: AH,KP, NB, PJ, TO. Apologies from MV, SH, SS . Minutes by PJ.
 
 '''1. Minutes of previous meeting'''
 
@@ -15,7 +15,11 @@ No actions to address.
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
-Nick updated VDMJ and Overture with a prototype implementation of Pure operations. 
+Nick updated VDMJ and Overture with a prototype implementation of Pure operations. Prototype builds of VDMJ and Overture have been made available.
+
+Recent testing has re
+
+Recent testing has revealed some problems with invoking some of the 
 
 * PGL has kindly offered to update the LRM with a section that describes pure operations.
 
@@ -33,5 +37,7 @@ TBD.
 '''6. Open actions'''
 
 TBD..
+
+* xx. KP to ask PGL for his feedback on converting the standard examples into VDM10
 
 Meeting closed ab:cd - ef minutes.
