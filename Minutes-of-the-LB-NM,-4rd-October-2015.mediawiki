@@ -39,4 +39,5 @@ None.
 * 4/10.3 KP to discuss with Simon the LB taking over a version of the VDM semantics after the project work is done, and how he think it's best to discuss with the LB members and keep the LB in the loop.
 
 
+
 Meeting closed 12:06 - 63 minutes.
