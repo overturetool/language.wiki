@@ -4,7 +4,7 @@ The meeting started at 11:03.
 
 '''1. Minutes of previous meeting'''
 
-The minutes of the meeting held at the 23rd Arugust 2015 were reviewed and accepted.
+The minutes of the meeting held at the 23rd August 2015 were reviewed and accepted.
 
 '''2. Status of open actions'''
 
@@ -20,12 +20,13 @@ PGL considers the conversion of the standard examples completed. Action closed.
 PJ and PGL have been trying to update the LRM to describe pure operations and NB has been reviewing it. The release candidate includes the pure operations feature, and we expect Overture to be released next week.
 
 
-
 This RM is completed.
 
 '''4. Discussion'''
 
 As part of the INTO-CPS project (http://into-cps.au.dk/), Simon Foster at the University of York has started to look at building a UTP semantics for, among other things, VDM. Simon has started a deliverable on the OO semantics, but it's raw UTP at the moment. The work for INTO-CPS is two years for a "VDM-RT semantics": year one is OO, then year two is "the rest" (including time, concurrency and distribution).
+
+Since this is important work the LB should try to follow it very closely. The LB members are encouraged to study any of the produced deliverables produced about the VDM semantics.
 
 '''5. Other Business'''
 
@@ -34,7 +35,8 @@ None.
 '''6. Open actions'''
 
 * 4/10.1 PJ to ask AF (the Overture release manager) to include information about the pure operations feature in the release notes when Overture 2.3.0 is released.
-* 5/10.2 PJ to inform LDC (the submitter of RM #27) that the pure operations RM has been completed.
+* 4/10.2 PJ to inform LDC (the submitter of RM #27) that the pure operations RM is completed.
+* 4/10.3 KP to discuss with Simon the LB taking over a version of the VDM semantics after the project work is done, and how he think it's best to discuss with the LB members and keep the LB in the loop.
 
 
-Meeting closed 11:xx - xx minutes.
+Meeting closed 12:06 - 63 minutes.
