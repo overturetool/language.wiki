@@ -21,7 +21,7 @@ PJ and PGL have been trying to update the LRM to describe pure operations and NB
 
 
 
-This RM is executing.
+This RM is completed.
 
 '''4. Discussion'''
 
@@ -33,7 +33,7 @@ None.
 
 '''6. Open actions'''
 
-* 4/10.1 PJ to ask AF (the release manager) to include information about the pure operations feature in the release notes when Overture 2.3.0 is released.
+* 4/10.1 PJ to ask AF (the Overture release manager) to include information about the pure operations feature in the release notes when Overture 2.3.0 is released.
 
 
 Meeting closed 11:xx - xx minutes.
