@@ -10,21 +10,22 @@ The minutes of the meeting held at the 23rd Arugust 2015 were TBD.
 
 * 23/8.1 KP to ask PGL for his feedback on converting the standard examples to VDM10 specifications that use the "pure operations" feature.
 
-TBD.
+PGL considers the conversion of the standard examples completed. Action closed.
 
 
 '''3. Discussion of open RMs and issues raised'''
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
-TBD.
+PJ and PGL have been trying to update the LRM to describe pure operations and NB has been reviewing it. The release candidate includes the pure operations feature, and we expect Overture to be released next week.
+
 
 
 This RM is executing.
 
 '''4. Discussion'''
 
-None.
+There has been a lot of emailing going on about the work on VDM semantics....
 
 '''5. Other Business'''
 
