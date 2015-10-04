@@ -33,7 +33,7 @@ None.
 
 '''6. Open actions'''
 
-TBD.
+* 4/10.1 PJ to ask AF (the release manager) to include information about the pure operations feature in the release notes when Overture 2.3.0 is released.
 
 
 Meeting closed 11:xx - xx minutes.
