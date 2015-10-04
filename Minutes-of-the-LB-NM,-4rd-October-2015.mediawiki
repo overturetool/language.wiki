@@ -27,6 +27,8 @@ This RM is executing.
 
 There has been a lot of emailing going on about the work on VDM semantics....
 
+As part of the INTO-CPS project (http://into-cps.au.dk/), Simon Foster at the University of York has started to look at building a UTP semantics for, among other things, VDM. Simon has started a deliverable on the OO semantics, but it's raw UTP at the moment. The work for INTO-CPS is two years for a "VDM-RT semantics": year one is OO, then year two is "the rest" (including time, concurrency and distribution).
+
 '''5. Other Business'''
 
 None.
