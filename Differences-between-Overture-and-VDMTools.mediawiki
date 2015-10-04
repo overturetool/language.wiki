@@ -12,6 +12,7 @@ As Language Board RMs are introduced, tools implement them at different times. T
 * Any RMs to do with VDM-RT are only available in Overture, as VDMTools does not support VDM-RT
 * Unlike Overture, VDMTools cannot have an expression in a '''periodic''' thread definition, only an integer literal
 * Both tools implement Object Patterns, but VDMTools allows them to be called from functions, which Overture does not.
+* VDMTools does not yet implement pure operations.
 
 == Parser Differences ==
 There are some small differences in the way Overture and VDMTools parse specifications. Generally speaking, Overture is more forgiving.
