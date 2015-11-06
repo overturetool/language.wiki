@@ -24,7 +24,7 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 #Status of open actions
 #Status of open RMs and issues raised
 #Discussion points
-##How should the LB interact with the core?
+##Discuss list of POs for VDM
 #AOB
 #Open actions
 
