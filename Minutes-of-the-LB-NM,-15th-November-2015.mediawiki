@@ -19,7 +19,7 @@ Done - action closed.
 
 * 4/10.3 KP to discuss with Simon the LB taking over a version of the VDM semantics after the project work is done, and how he think it's best to discuss with the LB members and keep the LB in the loop.
 
-TBD. Simon is happy to talk about UTP work so...
+Simon is happy to talk about UTP work after the INTO deliverables are submitted, which is about now. As part of his work Simon mechanized Kenneth Lausdahl's SOS for RT in Isabelle.
 
 
 '''3. Discussion of open RMs and issues raised'''
