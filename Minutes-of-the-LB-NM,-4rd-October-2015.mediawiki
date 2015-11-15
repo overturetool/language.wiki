@@ -4,7 +4,7 @@ The meeting started at 11:03.
 
 '''1. Minutes of previous meeting'''
 
-The minutes of the meeting held at the 23rd August 2015 were reviewed and accepted.
+The minutes of the meeting held at the 4th October 2015 were reviewed and accepted.
 
 '''2. Status of open actions'''
 
@@ -17,7 +17,7 @@ PGL considers the conversion of the standard examples completed. Action closed.
 
 '''#27''' [https://github.com/overturetool/language/issues/27 "Pure" operations called in functions]
 
-PJ and PGL have been trying to update the LRM to describe pure operations and NB has been reviewing it. The release candidate includes the pure operations feature, and we expect Overture to be released next week.
+PJ and PGL have been trying to update the LRM to describe pure operations and NB has been reviewing it. The release candidate includes the pure operations feature, and we expect Overture to be released next week. The plan is to get some of the LB members up-to-speed on first version of the INTO deliverable andt hen we can try to hold regular meetings with Simon next year while he works on the next version.
 
 
 This RM is completed.
