@@ -41,6 +41,7 @@ None.
 '''6. Open actions'''
 
 15/11.1 NB to coordinate PO source material through a GitHub issue
+
 15/11.1 PJ to send out an email to the core mailing list asking for Language Board nominations.
 
 
