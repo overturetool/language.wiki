@@ -9,15 +9,9 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 *Tomohiro Oda
 *Marcel Verhoef
 
-== Meeting Dates for 2015 ==
-*January 25, 11:00 CEST
-*Marts 8, 11:00 CEST
-*April 19, 11:00 CEST
-*June 7, 11:00 CEST
-*July 12, 11:00 CEST
-*August 23, 11:00 CEST
-*October 4, 11:00 CEST
-*November 15, 11:00 CEST
+== Meeting Dates for 2016 ==
+*January 31, 11:00 CEST
+* Remaining schedule TBD
 
 == Standing Agenda ==
 #Review minutes of previous meeting
@@ -29,7 +23,7 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 #Open actions
 
 == Meeting Minutes ==
-[[Minutes of the LB NM, 15th November 2015]] (being updated...)
+[[Minutes of the LB NM, 15th November 2015]]
 
 [[Minutes of the LB NM, 4rd October 2015]]
 
