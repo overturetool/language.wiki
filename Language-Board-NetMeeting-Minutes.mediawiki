@@ -10,8 +10,16 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 *Marcel Verhoef
 
 == Meeting Dates for 2016 ==
-*January 31, 11:00 CEST
-* Remaining schedule TBD
+* January 31, 11:00 CEST
+* 13th March 2016, 11:00 CET
+* 17th April 2016, 11:00 CET
+* 22nd May 2016, 11:00 CEST
+* 26th June 2016, 11:00 CEST
+* 21th August 2016, 11:00 CEST
+* 18th September 2016, 11:00 CEST
+* 16th October 2016, 11:00 CEST
+* 20th November 2016, 11:00 CST
+* 18th December 2016, 11:00 CST
 
 == Standing Agenda ==
 #Review minutes of previous meeting
