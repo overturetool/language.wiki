@@ -1,4 +1,4 @@
-Present: AH,KS,KP,LC,MV,NB,TO,PJ . Minutes by PJ.
+Present: AH, KS, KP, LC, MV, NB, TO, PJ . Minutes by PJ.
 
 Welcome to the new members Luis (LC), Leo (LF) and Dr. K (KS)!
 
@@ -12,7 +12,7 @@ The minutes of the meeting held at the 15th November 2015 were reviewed and acce
 
 * 15/11.1 NB to coordinate PO source material through a GitHub issue
 
-That's taken care of. The discussion continues on Github ADD LINK .Information about POs is still being gathered. Action closed.
+NB has taken care of this and there has already been made some progress on gathering different materials on POs etc. See - https://github.com/overturetool/language/issues/33​  Action closed.
 
 * 15/11.1 PJ to send out an email to the core mailing list asking for Language Board nominations.
 
@@ -20,17 +20,17 @@ That's taken care of. Action closed.
 
 '''3. Discussion of open RMs and issues raised'''
 
-No RMs discussed.
+No RMs to discuss.
 
 '''4. Discussion'''
 
 Meeting schedule:
 
-The plan is to have the LB NM schedule follow the core NM schedule such that the core and LB meetings occur on the same day. The LB meetings will be scheduled for 11:00 CEST as usual. To avoid having time gap between the LB NM and the core NM (which at the current time of writing have been scheduled for 13:00 CEST) PJ will send a mail to core asking them if we can move the core meetings to 12:00 (one hour earlier). In addition to that we will cancel the Feb 7 meeting since it is too close to this meeting. 
+The plan is to have the LB NM schedule follow the core NM schedule such that the core and LB NMs occur on the same day. The LB NMs will be scheduled for 11:00 CEST as usual. To avoid having a time gap between the LB NMs and the core NMs (which at the current time of writing have been scheduled for 13:00 CEST) PJ will send a mail to core asking them if we can move the core meetings to 12:00 (one hour earlier). In addition to that we will cancel the Feb 7 meeting since it is too close to this meeting. 
 
 VDM semantics:
 
-Based on the INTO-CPS deliverable about the UTP semantics it was discussed how to best proceed with the work on the OO semantics of VDM. The  idea of using VDM-SL to specify the semantics was considered, although this approach would require a lot of resources. In general it was agreed that it would be better (for now) to start following the work on the UTP semantics more closely and perhaps use that to define the semantics. The plan is that all the members have read the UTP semantics deliverable before the next LB NM so it can be discussed at the meeting. Ken will try to find a time to chat with Simon after that meeting (13th March 2016) so we can address any questions that may have come up.
+Based on the INTO-CPS deliverable about the UTP semantics it was discussed how to best proceed with the work on the OO semantics of VDM. The idea of using VDM-SL to specify the semantics was considered, although this approach would require a lot of resources. In general it was agreed that it would be better (for now) to start following the work on the UTP semantics more closely and perhaps use that to define the OO semantics. The plan is that all the LB members will have read the UTP semantics deliverable before the next LB NM so it can be discussed at the meeting. Ken will try to find a time to chat with Simon after that meeting (13th March 2016) so we can address any questions that may have come up.
 
 '''5. Other Business'''
 
