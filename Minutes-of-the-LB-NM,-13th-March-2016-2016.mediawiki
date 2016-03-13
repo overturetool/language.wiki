@@ -23,15 +23,16 @@ KP has taken care of this. The meeting with Simon is tomorrow at 10:00 GMT on Sk
 
 '''#35''' [https://github.com/overturetool/language/issues/35 set1 type]
 
-TBD.
+The LB has decided to advance the RM. Tomohiro Oda has been appointed the owner.
 
 '''#36''' [https://github.com/overturetool/language/issues/36 allow sequences in bindings]
 
-TBD.
+The LB has decided to advance the RM. Luis Diogo Couto has been appointed the owner.
 
 
 '''4. Discussion'''
-TBD. 
+
+In preparation of tomorrows's meeting the INTO-CPS deliverable was briefly discussed. One of the things we need to agree with Simon is how he wants to keep the LB involved.
 
 '''5. Other Business'''
 
@@ -39,6 +40,6 @@ None.
 
 '''6. Open actions'''
 
-13/03.1 Desc.
+None.
 
-Meeting closed ab:cd - pq minutes.
+Meeting closed 12:00 - 60 minutes.
