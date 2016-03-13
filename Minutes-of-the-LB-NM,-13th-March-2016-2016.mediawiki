@@ -21,10 +21,16 @@ TBD.
 
 '''3. Discussion of open RMs and issues raised'''
 
-No RMs to discuss.
+'''#35''' [https://github.com/overturetool/language/issues/35 set1 type]
+
+TBD.
+
+'''#36''' [https://github.com/overturetool/language/issues/36 allow sequences in bindings]
+
+TBD.
+
 
 '''4. Discussion'''
-
 TBD. 
 
 '''5. Other Business'''
