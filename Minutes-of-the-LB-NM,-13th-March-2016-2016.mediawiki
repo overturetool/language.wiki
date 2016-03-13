@@ -21,6 +21,8 @@ KP has taken care of this. The meeting with Simon is tomorrow at 10:00 GMT on Sk
 
 '''3. Discussion of open RMs and issues raised'''
 
+Last night two new RMs were submitted. They were briefly discussed during the meeting.
+
 '''#35''' [https://github.com/overturetool/language/issues/35 set1 type]
 
 The LB has decided to advance the RM. Tomohiro Oda has been appointed the owner.
@@ -32,7 +34,8 @@ The LB has decided to advance the RM. Luis Diogo Couto has been appointed the ow
 
 '''4. Discussion'''
 
-In preparation of tomorrows's meeting the INTO-CPS deliverable was briefly discussed. One of the things we need to agree with Simon is how he wants to keep the LB involved.
+
+In preparation of tomorrows's meeting the INTO-CPS deliverable was briefly discussed. The task continues throughout the year but we need to clarify what that covers. One of the things we need to agree on with Simon is how he wants to keep the LB involved.
 
 '''5. Other Business'''
 
