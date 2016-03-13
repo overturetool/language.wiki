@@ -1,0 +1,38 @@
+Present: TBD . Minutes by PJ.
+
+
+The meeting started at 11:00.
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 31th January 2016 were reviewed and accepted.
+
+'''2. Status of open actions'''
+
+
+* 31/01.1 PVJ to check with PGL if the core meeting can be moved to 12:00 CET (one hour earlier)
+
+TBD.
+
+* 31.01.2 KP to find a date after the next LB NM to discuss the plan for the UTP semantics.
+
+TBD.
+
+
+'''3. Discussion of open RMs and issues raised'''
+
+No RMs to discuss.
+
+'''4. Discussion'''
+
+TBD. 
+
+'''5. Other Business'''
+
+None.
+
+'''6. Open actions'''
+
+13/03.1 Desc.
+
+Meeting closed ab:cd - pq minutes.
