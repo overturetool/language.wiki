@@ -26,8 +26,9 @@ The LB has decided to advance the RM, which is now enters the Discussion phase. 
 
 '''4. Discussion'''
 
+Now that VDMTools is transferred to Kyushu it may be possible to get a list of POs generated, which we can add to the Github thread that records all the PO related findings.
 
-TBD.
+Other than that there was a brief follow-up discussion about the meeting with Simon about the OO semantics deliverable. The work on the OO semantics seem to only address some of the OO issues, which makes it a bit incomplete. As a next step, the INTO-CPS project will spend efforts looking into the VDM-RT semantics so it's not likely there will be much time to extend the current work on the OO semantics.
 
 '''5. Other Business'''
 
@@ -37,4 +38,4 @@ None.
 
 None.
 
-Meeting closed aa:bb - xx minutes.
+Meeting closed 12:00 - 60 minutes.
