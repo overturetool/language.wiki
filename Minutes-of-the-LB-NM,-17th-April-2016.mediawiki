@@ -25,7 +25,7 @@ The LB has decided to advance the RM, which is now enters the Discussion phase. 
 
 '''4. Discussion'''
 
-PO related: Now that VDMTools is transferred to Kyushu it may be possible to get a list of POs generated, which we can add to the Github thread that records all the PO related findings.
+PO related: Now that VDMTools is transferred to Kyushu it may be possible to get a list of POs generated, which we can add to the [https://github.com/overturetool/language/issues/33 Github thread] that records all the PO related findings.
 
 OO semantics related: There was a brief follow-up discussion about the meeting with Simon concerning the OO semantics deliverable. The work on the OO semantics seem to only address some of the OO issues, which makes it a bit incomplete. As a next step, the INTO-CPS project will spend efforts looking into the VDM-RT semantics so it's not likely there will be much time to extend the current work on the OO semantics.
 
