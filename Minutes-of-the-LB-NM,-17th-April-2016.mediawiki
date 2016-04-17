@@ -14,11 +14,10 @@ None.
 
 '''3. Discussion of open RMs and issues raised'''
 
-Last night two new RMs were submitted. They were briefly discussed during the meeting. TO (the RM owner) will notify core.
 
 '''#35''' [https://github.com/overturetool/language/issues/35 set1 type]
 
-The LB has decided to advance the RM, which is now enters the Discussion phase.
+The LB has decided to advance the RM, which is now enters the Discussion phase. TO (the RM owner) will notify core.
 
 '''#36''' [https://github.com/overturetool/language/issues/36 allow sequences in bindings]
 
@@ -26,9 +25,9 @@ The LB has decided to advance the RM, which is now enters the Discussion phase. 
 
 '''4. Discussion'''
 
-Now that VDMTools is transferred to Kyushu it may be possible to get a list of POs generated, which we can add to the Github thread that records all the PO related findings.
+PO related: Now that VDMTools is transferred to Kyushu it may be possible to get a list of POs generated, which we can add to the Github thread that records all the PO related findings.
 
-Other than that there was a brief follow-up discussion about the meeting with Simon about the OO semantics deliverable. The work on the OO semantics seem to only address some of the OO issues, which makes it a bit incomplete. As a next step, the INTO-CPS project will spend efforts looking into the VDM-RT semantics so it's not likely there will be much time to extend the current work on the OO semantics.
+OO semantics related: There was a brief follow-up discussion about the meeting with Simon concerning the OO semantics deliverable. The work on the OO semantics seem to only address some of the OO issues, which makes it a bit incomplete. As a next step, the INTO-CPS project will spend efforts looking into the VDM-RT semantics so it's not likely there will be much time to extend the current work on the OO semantics.
 
 '''5. Other Business'''
 
