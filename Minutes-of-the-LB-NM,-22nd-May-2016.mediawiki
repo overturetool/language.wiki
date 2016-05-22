@@ -1,0 +1,38 @@
+Present: AA,BB,CC,DD. Minutes by PJ.
+
+
+The meeting started at 11:00.
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 17th April 2016 were. ...
+
+'''2. Status of open actions'''
+
+
+None.
+
+'''3. Discussion of open RMs and issues raised'''
+
+
+'''#35''' [https://github.com/overturetool/language/issues/35 set1 type]
+
+TBD.
+
+'''#36''' [https://github.com/overturetool/language/issues/36 allow sequences in bindings]
+
+TBD.
+
+'''4. Discussion'''
+
+TBD.
+
+'''5. Other Business'''
+
+None.
+
+'''6. Open actions'''
+
+None.
+
+Meeting closed 12:00 - xx minutes.
