@@ -1,4 +1,4 @@
-Present: AA,BB,CC,DD. Minutes by PJ.
+Present: NB,PJ,TO,KP,MV,LC,AH,KS. Minutes by PJ.
 
 
 The meeting started at 11:00.
@@ -17,11 +17,11 @@ None.
 
 '''#35''' [https://github.com/overturetool/language/issues/35 set1 type]
 
-TBD.
+We've only received supportive feedback on this RM. The RM is moved to 'Execution'.
 
 '''#36''' [https://github.com/overturetool/language/issues/36 allow sequences in bindings]
 
-TBD.
+We've only received supportive feedback on this RM. The RM is moved to 'Execution'.
 
 '''4. Discussion'''
 
