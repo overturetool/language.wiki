@@ -17,11 +17,11 @@ None.
 
 '''#35''' [https://github.com/overturetool/language/issues/35 set1 type]
 
-Nick has developed a VDMJ-based prototype implementation of this RM. Paul Chrisholm (PC) has provided us with feedback on the VDMJ-based implementation. and VDMTools have a prototype implementation of this RM available too. We still do the LRM updates. We'll check with PC if he is interested in writing those. The RM remains in the 'Execution' phase.
+Nick has developed a VDMJ-based prototype implementation of this RM. Paul Chrisholm (PC) has provided us with feedback on the VDMJ-based implementation. VDMTools also has a prototype implementation of this RM available. We still need to update the LRM to describe the language changes. The LB will check with PC if he is interested in helping with updating the LRM. The RM remains in the 'Execution' phase.
 
 '''#36''' [https://github.com/overturetool/language/issues/36 allow sequences in bindings]
 
-Nick has also developed a VDMJ-based prototype of this RM, but we haven't received any feedback from PC yet. We need to check with PC if the prototype implementation meets his expectations. In addition, the LRM changes are missing. The RM is moved to 'Execution'.
+Nick has also developed a VDMJ-based prototype of this RM, but we haven't received any feedback from PC on the prototype implementation yet. We need to check with PC if the prototype implementation meets his expectations. In addition, the LRM changes are missing. The RM is moved to 'Execution'.
 
 '''4. Discussion'''
 
