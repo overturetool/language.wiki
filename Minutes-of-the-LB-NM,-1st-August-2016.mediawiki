@@ -39,6 +39,7 @@ None.
 '''6. Open actions'''
 
 1/8.1 NB to ask Paul Chrisholm if he is willing to write the RM 35 and 36 LRM updates
+
 1/8.2 KP to check with LF whether he is receiving emails from the LB mailing list
 
 None.
