@@ -1,5 +1,6 @@
 Present: NB, KP, PJ, LDC, TO. Minutes by PJ.
 
+(Work in progress)
 
 The meeting started at 11:00.
 
@@ -38,7 +39,14 @@ Thanks to Paul, the LRM has been updated to describe these language features. Th
 
 '''#38''' [https://github.com/overturetool/language/issues/38 Creation of Standard Library ]
 
-TBD.
+There are two parts to this RM, tool extension (out of scope) and extension of community process (in scope).
+
+The RM needs to be revised. Currently the RM is not proposing anything specific which (for example) makes it difficult to decide whether the RMs has completed. All the members present at the meeting has agreed to reject the RM as out of scope, but that we are opening an investigation into it and will contact him to clarify: 
+
+1) Tell PC that tool extensions are out of scope for the LB, but ask him what he would want requesting on overture issues
+
+2) Is the "standard library" a community pool with rules for submission governed by the LB, or does he want us to "write a standard library" 
+
 
 '''4. Discussion'''
 
