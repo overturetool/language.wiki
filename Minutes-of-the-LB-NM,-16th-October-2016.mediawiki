@@ -1,4 +1,4 @@
-Present: AH, KP, LDC, TO, PJ. Minutes by PJ.
+Present: NB, KP, PJ, LDC, TO. Minutes by PJ.
 
 
 The meeting started at 11:00.
@@ -13,12 +13,12 @@ The minutes of the meeting held at the 21st August 2016 were reviewed and accept
 
 1/8.1 NB to ask Paul Chrisholm if he is willing to write the RM 35 and 36 LRM updates
 
-TBD.
+As described below that's done. Action closed.
 
 1/8.2 KP to check with LF whether he is receiving emails from the LB mailing list
 
+No progress. KP will contact LF in person.
 
-TBD.
 
 None.
 
@@ -27,11 +27,16 @@ None.
 
 '''#35''' [https://github.com/overturetool/language/issues/35 set1 type]
 
-TBD.
 '''#36''' [https://github.com/overturetool/language/issues/36 allow sequences in bindings]
 
-TBD.
+Thanks to Paul, the LRM has been updated to describe these language features. The two RMs (#35 and #36) has completed.
+
+
 '''#37''' [https://github.com/overturetool/language/issues/37 Meta-VDM: a reflection-style access to the VDM AST structure for VDM meta-modelling and tool prototyping on top of Overture]
+
+
+
+'''#38''' [https://github.com/overturetool/language/issues/38 Creation of Standard Library ]
 
 TBD.
 
