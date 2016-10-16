@@ -33,16 +33,16 @@ Thanks to Paul, the LRM has been updated to describe these language features. Th
 '''#37''' [https://github.com/overturetool/language/issues/37 Meta-VDM: a reflection-style access to the VDM AST structure for VDM meta-modelling and tool prototyping on top of Overture]
 
 
-No progress.
+No progress. We hope to get input from MV and LF.
 
 
 '''#38''' [https://github.com/overturetool/language/issues/38 Creation of Standard Library ]
 
-There are two parts to this RM, tool extension (out of scope) and extension of community process (in scope). Currently the RM is not proposing something specific which (for example) makes it difficult to asses whether the RM has completed. All the members present at the meeting have agreed to reject this RM as out of scope, but we are opening an investigation into it and will contact PC to clarify. More specifically, we will:
+There are two parts to this RM, tool extension (out of scope) and extension of community process (in scope). Currently the RM is not proposing something specific which (for example) makes it difficult to asses whether the RM has completed. All the members present at the meeting have agreed to reject this RM as out of scope, but we are opening an investigation into it and will contact PC (the submitter of the RM) to clarify. More specifically, we will:
 
 1) Tell PC that tool extensions are out of scope for the LB, but ask him what he would want requesting on Overture issues.
 
-2) Ask him if the "standard library" (as mentioned in the proposal) is a community pool with rules for submission governed by the LB, or whether he wants us to "write a standard library" 
+2) Ask him if "standard library" (as mentioned in the proposal) is a community pool with rules for submission governed by the LB, or whether he wants us to "write a standard library" 
 
 That said there is no official way to add new libraries or extensions thereof, and no guidance on what qualifies as a "good" library. So the LB role would be to define these as part of an extended community process
 
