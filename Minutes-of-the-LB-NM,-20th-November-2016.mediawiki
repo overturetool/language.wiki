@@ -1,7 +1,7 @@
-Present: AA,BB,CC. Minutes by PJ.
+Present: AH,NB,TO,PJ. Minutes by PJ.
 
 
-The meeting started at 11:00.
+The meeting started at 11:02.
 
 '''1. Minutes of previous meeting'''
 
@@ -20,26 +20,36 @@ LF is receiving the messages. Action closed.
 '''#37''' [https://github.com/overturetool/language/issues/37 Meta-VDM: a reflection-style access to the VDM AST structure for VDM meta-modelling and tool prototyping on top of Overture]
 
 
-TBD.
+No progress. We haven't received any input from LF or MV.
 
 
 '''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
 
-TBD.
+
+The members present at the meeting all agree that it would be beneficial to provide the means to define the order for types. For example, by means of an ordering clause that follows the invariant clause.
+
+There seems to be some skepticism about the value of defining a default ordering for types such as tuples and records since the ordering generally depends on the user-defined type at hand. 
+
+- As pointed out by Anne, RSL already has a way to define ordering for types. 
+
+
+- Allow order to be define by means of an ordering clause (for example after the invariant)
 
 '''4. Discussion'''
 
-TBD.
+None.
 
 
 '''5. Other Business'''
 
-TBD.
+As an outcome of RM #38: Creation of Standard Library, the LB needs to develop a process for submitting standard libraries.
+
 
 '''6. Open actions'''
 
-TBD.
+- 20/11.1 MV and LF to give their input on RM #37 (Meta-VDM: a reflection-style access to the VDM AST structure for VDM meta-modelling and tool prototyping on top of Overture)
 
-None.
+- 20/11.2 The LB to develop a process for submitting standard libraries (outcome of RM #38: Creation of Standard Library)
 
-Meeting closed ab:cd - ef minutes.
+
+Meeting closed 11:48 - 46 minutes.
