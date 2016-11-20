@@ -1,0 +1,45 @@
+Present: AA,BB,CC. Minutes by PJ.
+
+
+The meeting started at 11:00.
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 16th October 2016 were reviewed and accepted.
+
+'''2. Status of open actions'''
+
+1/8.2 KP to check with LF whether he is receiving emails from the LB mailing list
+
+LF is receiving the messages. Action closed.
+
+
+'''3. Discussion of open RMs and issues raised'''
+
+
+'''#37''' [https://github.com/overturetool/language/issues/37 Meta-VDM: a reflection-style access to the VDM AST structure for VDM meta-modelling and tool prototyping on top of Overture]
+
+
+TBD.
+
+
+'''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
+
+TBD.
+
+'''4. Discussion'''
+
+TBD.
+
+
+'''5. Other Business'''
+
+TBD.
+
+'''6. Open actions'''
+
+TBD.
+
+None.
+
+Meeting closed ab:cd - ef minutes.
