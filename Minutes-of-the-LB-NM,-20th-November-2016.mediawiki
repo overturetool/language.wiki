@@ -26,14 +26,7 @@ No progress. We haven't received any input from LF or MV.
 '''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
 
 
-The members present at the meeting all agree that it would be beneficial to provide the means to define the order for types. For example, by means of an ordering clause that follows the invariant clause.
-
-There seems to be some skepticism about the value of defining a default ordering for types such as tuples and records since the ordering generally depends on the user-defined type at hand. 
-
-- As pointed out by Anne, RSL already has a way to define ordering for types. 
-
-
-- Allow order to be define by means of an ordering clause (for example after the invariant)
+All the members present at the meeting agree that it would be beneficial to provide the means to define order relations for types. However, there seems to be some skepticism towards defining a default ordering for types such as tuples and records since the order of such types may vary. Even defining a default order for characters is not straight-forward since the order of characters is language dependent. The outcome of the RM discussion has been summarised on [https://github.com/overturetool/language/issues/39#issuecomment-261772559 Github]
 
 '''4. Discussion'''
 
@@ -42,7 +35,7 @@ None.
 
 '''5. Other Business'''
 
-As an outcome of RM #38: Creation of Standard Library, the LB needs to develop a process for submitting standard libraries.
+As an outcome of RM #38 (Creation of Standard Library), the LB needs to develop a process for submitting standard libraries.
 
 
 '''6. Open actions'''
