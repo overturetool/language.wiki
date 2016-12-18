@@ -1,24 +1,21 @@
-Present: KP,LC,MV,TO,PJ. Minutes by PJ.
+Present: KP, LC, MV, TO , PJ. Minutes by PJ.
 
 
-The meeting started at 11:xx.
+The meeting started at 11:02.
 
 '''1. Minutes of previous meeting'''
 
-The minutes of the meeting held at the 16th October 2016 were reviewed and accepted.
+The minutes of the meeting held at the 20th November 2016 were reviewed and accepted.
 
 '''2. Status of open actions'''
 
 - 20/11.1 MV and LF to give their input on RM #37 (Meta-VDM: a reflection-style access to the VDM AST structure for VDM meta-modelling and tool prototyping on top of Overture)
 
-No progress. The members present at the meeting agreed to reject this RM as out of scope.
+Now that the corresponding RM has been rejected (see below), this issue is not relevant anymore. Action closed.
 
 - 20/11.2 The LB to develop a process for submitting standard libraries (outcome of RM #38: Creation of Standard Library)
 
-TBD.
-
-
-LF is receiving the messages. Action closed.
+The work on this is postponed to 2017. Action remains open.
 
 
 '''3. Discussion of open RMs and issues raised'''
@@ -27,39 +24,35 @@ LF is receiving the messages. Action closed.
 '''#37''' [https://github.com/overturetool/language/issues/37 Meta-VDM: a reflection-style access to the VDM AST structure for VDM meta-modelling and tool prototyping on top of Overture]
 
 
+No progress. We haven't received the input from LF and MV that we were hoping for. Generally, the members agree that this RM is rather incomplete and that it does not propose some specific language change for the LB to consider. This makes it difficult for us to progress the RM. Therefore, the LB members present at today's meeting all agreed to reject this RM.
 
 
 '''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
 
 
-There seems to be a general agreement that a default order relation (the original proposal) is not the right direction, and that an order clause (proposed as an alternative based on our previous LB NM) is a more fruitful avenue for exploration. Paul has been experimenting with the 'order' clause that was suggested after our last meeting. Specifically, he updated the ISO8601x example to use the 'order' clause and the outcome looks promising. That we ask him to re-write the proposal and post it as a new comment containing a link to the original comment?
+There seems to be a general agreement that a "default order relation" (the original proposal) is not the right direction, and that an order clause (proposed as an alternative to the "default order relation") is a more fruitful avenue for exploration. Paul has been experimenting with the "order clause". Specifically, he updated the ISO8601x example to use the "order" clause and the outcome looks promising. To avoid scattering information across several Github issues we'll simply ask Paul to post the revised proposal as a new comment (on the existing Github issue) containing a link to the original proposal.
 
 
 
 '''4. Discussion'''
 
-TBD.
+None.
 
 
 '''5. Other Business'''
 
-TBD.
+None.
 
 '''6. Open actions'''
 
-- 20/11.1 MV and LF to give their input on RM #37 (Meta-VDM: a reflection-style access to the VDM AST structure for VDM meta-modelling and tool prototyping on top of Overture)
-
-The corresponding RM has been rejected. Action closed.
 
 - 20/11.2 The LB to develop a process for submitting standard libraries (outcome of RM #38: Creation of Standard Library)
-
-Work is postponed to 2017. Action remains open.
 
 - 18/12.1 KP to look at "working groups" to manage and progress non-RM issues
 
 - 18/12.2 PJ to notify LF about the rejection of RM #37
 
-- 18/12.3 PJ to send out an email to core saying that the LB members step down and people who are interesting in running for a seat will have to respond
+- 18/12.3 PJ to send out Language Board election round email to core
 
 
-Meeting closed 11:xx - xx minutes.
+Meeting closed 11:42 - 40 minutes.
