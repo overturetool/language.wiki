@@ -34,7 +34,7 @@ TBD
 
 == Election ==
 
-* The number of members if flexible, therefore any number of candidates may present themselves and serve
+* The number of LB members is flexible, therefore any number of candidates may present themselves and serve
 in the LB.
 * If the number of candidates is very high and would lead to an unwieldy LB, a discussion shall be had to reach consensus on LB members.
 
