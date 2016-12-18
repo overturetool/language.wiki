@@ -1,4 +1,4 @@
-Present: aa,bb,,cc. Minutes by PJ.
+Present: KP,LC,MV,TO,PJ. Minutes by PJ.
 
 
 The meeting started at 11:xx.
@@ -11,7 +11,7 @@ The minutes of the meeting held at the 16th October 2016 were reviewed and accep
 
 - 20/11.1 MV and LF to give their input on RM #37 (Meta-VDM: a reflection-style access to the VDM AST structure for VDM meta-modelling and tool prototyping on top of Overture)
 
-TBD.
+No progress. The members present at the meeting agreed to reject this RM as out of scope.
 
 - 20/11.2 The LB to develop a process for submitting standard libraries (outcome of RM #38: Creation of Standard Library)
 
@@ -27,12 +27,15 @@ LF is receiving the messages. Action closed.
 '''#37''' [https://github.com/overturetool/language/issues/37 Meta-VDM: a reflection-style access to the VDM AST structure for VDM meta-modelling and tool prototyping on top of Overture]
 
 
-TBD.
+
 
 '''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
 
 
-TBD.
+There seems to be a general agreement that a default order relation (the original proposal) is not the right direction, and that an order clause (proposed as an alternative based on our previous LB NM) is a more fruitful avenue for exploration. Paul has been experimenting with the 'order' clause that was suggested after our last meeting. Specifically, he updated the ISO8601x example to use the 'order' clause and the outcome looks promising. That we ask him to re-write the proposal and post it as a new comment containing a link to the original comment?
+
+
+
 '''4. Discussion'''
 
 TBD.
@@ -46,7 +49,17 @@ TBD.
 
 - 20/11.1 MV and LF to give their input on RM #37 (Meta-VDM: a reflection-style access to the VDM AST structure for VDM meta-modelling and tool prototyping on top of Overture)
 
+The corresponding RM has been rejected. Action closed.
+
 - 20/11.2 The LB to develop a process for submitting standard libraries (outcome of RM #38: Creation of Standard Library)
+
+Work is postponed to 2017. Action remains open.
+
+- 18/12.1 KP to look at "working groups" to manage and progress non-RM issues
+
+- 18/12.2 PJ to notify LF about the rejection of RM #37
+
+- 18/12.3 PJ to send out an email to core saying that the LB members step down and people who are interesting in running for a seat will have to respond
 
 
 Meeting closed 11:xx - xx minutes.
