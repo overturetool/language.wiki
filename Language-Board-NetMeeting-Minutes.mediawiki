@@ -11,15 +11,15 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 
 == Meeting Dates for 2017 ==
 
-* 12th February 2017, 1200 CEST
-* 12th March 2017, 1200 CEST
-* 23rd April 2017, 1200 CEST
-* 28th May 2017, 1200 CST
-* 2nd July 2017, 1200 CST
-* 27th August 2017, 1200 CST
-* 8th October 2017, 1200 CST
-* 12th November 2017, 1200 CST
-* 17th December 2017, 1200 CST
+* 12th February 2017, 1100 CEST
+* 12th March 2017, 1100 CEST
+* 23rd April 2017, 1100 CEST
+* 28th May 2017, 1100 CST
+* 2nd July 2017, 1100 CST
+* 27th August 2017, 1100 CST
+* 8th October 2017, 1100 CST
+* 12th November 2017, 1100 CST
+* 17th December 2017, 1100 CST
 
 == Standing Agenda ==
 #Review minutes of previous meeting
