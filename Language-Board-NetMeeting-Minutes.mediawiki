@@ -3,11 +3,11 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 == Language Board Members ==
 *Nick Battle 
 *Anne Haxthausen
-*Sako Hiroshi
-*Peter Jørgensen (Secretary)
+*Peter Tran-Jørgensen (Secretary)
 *Kenneth Pierce (Convener)
 *Tomohiro Oda
-*Marcel Verhoef
+*Luís Diogo Couto 
+*Paul Chisholm
 
 == Meeting Dates for 2017 ==
 
