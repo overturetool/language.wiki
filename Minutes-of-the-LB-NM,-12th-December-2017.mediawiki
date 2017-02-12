@@ -1,0 +1,48 @@
+Present: AA,BB,CC. Minutes by PJ.
+
+
+The meeting started at 11:xx.
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 18th December 2016 were reviewed and accepted.
+
+'''2. Status of open actions'''
+- 20/11.2 The LB to develop a process for submitting standard libraries (outcome of RM #38: Creation of Standard Library)
+
+- 18/12.1 KP to look at "working groups" to manage and progress non-RM issues
+
+These actions were mostly created to remind ourselves what needs to be done. Action remains open.
+
+- 18/12.2 PJ to notify LF about the rejection of RM #37
+
+That has been taken care of. Action closed.
+
+- 18/12.3 PJ to send out Language Board election round email to core
+
+That has been taken care of too. The LB for 2017 was established at the previous core meeting. In addition we've talked with Paul Chisholm who is also willing to give the LB a try.
+
+'''3. Discussion of open RMs and issues raised'''
+
+
+'''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
+
+Paul has posted a revised version of his proposal (on Github) that contains a link to the original proposal....
+
+TBD
+
+
+'''4. Discussion'''
+
+None.
+
+
+'''5. Other Business'''
+
+None.
+
+'''6. Open actions'''
+
+
+
+Meeting closed 11:xx - xx minutes.
