@@ -12,7 +12,7 @@ The minutes of the meeting held at the 18th December 2016 were reviewed and acce
 
 - 18/12.1 KP to look at "working groups" to manage and progress non-RM issues
 
-These actions were mostly created to remind ourselves what needs to be done. Action remains open.
+These actions were mostly created to remind ourselves about what needs to be done. From now on, we'll use the Github issue tracker to manage non-RM issues and mark those issues using the "working group" label. In addition, we'll change "Discussion Points" on the standing agenda to "Working Groups".
 
 - 18/12.2 PJ to notify LF about the rejection of RM #37
 
