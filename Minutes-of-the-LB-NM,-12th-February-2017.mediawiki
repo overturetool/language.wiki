@@ -28,7 +28,7 @@ That has been taken care of too. The LB for 2017 was established at the previous
 
 '''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
 
-Paul has posted a revised version of his proposal (on Github) that contains a link to the original proposal....
+Paul has posted a revised version of his proposal (on Github) that contains a link to the original proposal.
 
 The next step is to initiate a discussion based on Paul's revision. PJ will take care of sending an email to 'core' asking for their input. This RM has entered the 'Discussion' phase.
 
@@ -45,6 +45,7 @@ None.
 '''6. Open actions'''
 
 - 20/11.2 The LB to develop a process for submitting standard libraries (outcome of RM #38: Creation of Standard Library)
+
 - 18/12.1 KP to look at "working groups" to manage and progress non-RM issues
 
 Meeting closed 11:54 - 54 minutes.
