@@ -1,0 +1,41 @@
+Present: [TBD]. Minutes by [TBD].
+
+
+The meeting started at [TBD].
+
+'''1. Minutes of previous meeting'''
+
+The minutes of the meeting held at the 12th February 2017 were reviewed and accepted.
+
+'''2. Status of open actions'''
+
+- 20/11.2 The LB to develop a process for submitting standard libraries (outcome of RM #38: Creation of Standard Library)
+
+[TBD]
+
+- 18/12.1 KP to look at "working groups" to manage and progress non-RM issues
+
+[TBD]
+
+
+'''3. Discussion of open RMs and issues raised'''
+
+
+'''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
+
+[TBD]
+
+
+'''4. Working Groups'''
+
+[TBD]
+
+'''5. Other Business'''
+
+None.
+
+'''6. Open actions'''
+
+[TBD]
+
+Meeting closed [TBD] - [TBD] minutes.
