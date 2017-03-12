@@ -24,7 +24,7 @@ The Language Board (LB) is a body formed from members of the Overture [[Communit
 
 # Working Groups (WGs)
 
-* The LB must occasionally handle matters that do not fit into the existing workflows for RMs and RCs. Working Groups (WGs) exist to tackle such matters. For each matter, a WG is formed by a few members of the language board who agree to push on that particular topic. After the topic is address, the working group is disbanded.
+* The LB must occasionally handle matters that do not fit into the existing workflows for RMs and RCs. Working Groups (WGs) exist to tackle such matters. For each matter, a WG is formed by a few members of the language board who agree to push on that particular topic. After the topic is address, the working group is disbanded. By their very nature, WGs are rather informal, so there is no further process around them.
 
 # Membership 
 
