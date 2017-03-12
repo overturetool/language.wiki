@@ -1,7 +1,7 @@
-Present: [TBD]. Minutes by [TBD].
+Present: AH, KP, NB, LDC, PC. Minutes by NB.
 
 
-The meeting started at [TBD].
+The meeting started at 10:00.
 
 '''1. Minutes of previous meeting'''
 
@@ -11,24 +11,21 @@ The minutes of the meeting held at the 12th February 2017 were reviewed and acce
 
 - 20/11.2 The LB to develop a process for submitting standard libraries (outcome of RM #38: Creation of Standard Library)
 
-[TBD]
+This will be created as a Working Group issue. Number #41 was created for the purpose, but misnamed as referring to non-RM issues rather than libraries specifically. KP will lead; PC expressed an interest too.
 
 - 18/12.1 KP to look at "working groups" to manage and progress non-RM issues
 
-[TBD]
-
+These working groups have been set up - though issue #41, which addressed this action is not actually a WG itself, and has been renamed. NB and LDC will look at the POs, though all WGs will be mentioned at the Core meeting.
 
 '''3. Discussion of open RMs and issues raised'''
 
-
 '''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
 
-[TBD]
-
+This is currently out for discussion. We agreed to keep it out for another "period" until the next meeting. This will also be raised at Core to encourage contributions.
 
 '''4. Working Groups'''
 
-[TBD]
+See above. These have been created now and this section of the minutes will be used to report a summary of progress at each meeting.
 
 '''5. Other Business'''
 
@@ -36,6 +33,6 @@ None.
 
 '''6. Open actions'''
 
-[TBD]
+12/03.1 LDC to look at re-working the LB wiki pages to clean them up, mention working groups as a possible outcome of an RM, and clarify the duration of phases.
 
-Meeting closed [TBD] - [TBD] minutes.
+Meeting closed 10:51 - 51 minutes.
