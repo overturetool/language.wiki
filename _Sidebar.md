@@ -1,9 +1,9 @@
 **[[Language Board Wiki |Home]]**
 
 **Main Pages**
+* [[Language Board Wiki |Language Board]]
 * [[Community]]
 * [[Community Process]]
-* [[Language Board Overview]]
 * [[Working Groups]]
 * [[Language Board NetMeeting Minutes]]
 
