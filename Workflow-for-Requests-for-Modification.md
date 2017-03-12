@@ -52,7 +52,8 @@ After submission, the LB will take the following actions.
  * *Channel:* NM
  * *Remarks:* If no agreement on a decision can be reached then the Convener decides whether to refer it back to the proposer, community or experts, or accept a majority view. 
 
-* The LB may return one of three verdicts: **rejected**, **approved subject to revision** and **approved** unmodified.
+* The LB may return one of three verdicts: **rejected**, **approved subject to revision** **approved** unmodified.
+* Some RMs are rejected because they do not fit in the RM workflow, but are still valuable. In these cases, a Working Group will be formed to progress the issue raised by the RM.
 * The Secretary shall communicate the verdict to the Originator, with an explanation where appropriate.
 * Rejection of an RM terminates the process.
 * For RMs approved subject to revision, the Originator may revise the RM in accordance suggest changes and pass it back to the Secretary for final approval. The Convener may approve such an RM independently or in consultation with the LB.  
