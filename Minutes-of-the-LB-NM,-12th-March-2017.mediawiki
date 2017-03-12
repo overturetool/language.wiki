@@ -33,6 +33,6 @@ None.
 
 '''6. Open actions'''
 
-12/03.1 LDC to look at re-working the LB wiki pages to clean them up, mention working groups as a possible outcome of an RM, and clarify the duration of phases.
+- 12/03.1 LDC to look at re-working the LB wiki pages to clean them up, mention working groups as a possible outcome of an RM, and clarify the duration of phases.
 
 Meeting closed 10:51 - 51 minutes.
