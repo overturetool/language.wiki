@@ -14,38 +14,44 @@ The following page describes the process through which Members of the [[Communit
 
 ## Step 2. Initial Consideration (LB) ##
 
-* After submission, the LB will take the following actions.
-*# Judgement and Classification
-*#* ''Description:'' Judge and classify the RM. The classification can be one of:  
-*#** '''Not well-defined''' The RM cannot be processed by the LB since either it is incomplete (does not contain all the necessary elements that constitute an RM), or is ambiguous.
-*#** '''Fundamental''' The RM may have a significant impact on the semantics of the language, and therefore cannot be decided upon in a responsible manner without the presence of adequate language documentation as a point of reference.
-*#** '''Out of Scope''' This means that the RM is not considered to be relevant to the language definition.
-*#** '''Advanceable''' This means that the RM can be decided upon, even in the absence of documentation on the language semantics.
-*#* ''Responsible:'' All LB members
-*#* ''Channel:'' E-mail
-*#* ''Timing:'' Five (5) working days 
-*#* ''Remarks:'' Advanceable RMs continue in the process. Otherwise the process terminates, with the RM being '''rejected''' and the Originator notified. The Originator is welcome to revise the RM and resubmit in the future.
-*# Appointment of Owner
-*#* ''Description:'' One LB member is appointed ''Owner'', responsible for progress and convergence of the discussion on the RM.
-*#* ''Responsible:'' Convener 
-*#* ''Channel:'' E-mail
-*#* ''Timing:'' As as possible after Step 1.
-*# Expert Advice
-*#* ''Description:'' Decide if advice from external experts is needed and ask for this advice if this is the case. 
-*#* ''Responsible:'' Convener 
-*#* ''Channel:'' E-mail
-*#* ''Timing:'' As as possible after Step 1.
-*# Internal Discussion
-*#* ''Description:'' Discussion of the RM. 
-*#* ''Responsible:'' LB members and external experts (as appropriate), guided by the Owner. 
-*#* ''Channel:'' GitHub issue tracker, email, or NM at critical points in the discussion or if the RM is very controversial. Discussions outside of the issue tracker should be appended to the issue to ensure they are recorded.
-*#* ''Timing:'' Six weeks. 
-*#* ''Remarks:'' If no agreement on a decision can be reached then the Convener decides whether to refer it back to the proposer, community or experts, or accept a majority view. 
-*# Decision
-*#* ''Description:'' Reach a decision on the RM
-*#* ''Responsible:'' All LB members
-*#* ''Channel:'' NM
-*#* ''Remarks:'' If no agreement on a decision can be reached then the Convener decides whether to refer it back to the proposer, community or experts, or accept a majority view. 
+After submission, the LB will take the following actions.
+
+1. Judgement and Classification
+ * ''Description:'' Judge and classify the RM. The classification can be one of:  
+  * '''Not well-defined''' The RM cannot be processed by the LB since either it is incomplete (does not contain all the necessary elements that constitute an RM), or is ambiguous.
+  * '''Fundamental''' The RM may have a significant impact on the semantics of the language, and therefore cannot be decided upon in a responsible manner without the presence of adequate language documentation as a point of reference.
+  * '''Out of Scope''' This means that the RM is not considered to be relevant to the language definition.
+  * '''Advanceable''' This means that the RM can be decided upon, even in the absence of documentation on the language semantics.
+ * ''Responsible:'' All LB members
+ * ''Channel:'' E-mail
+ * ''Timing:'' Five (5) working days 
+ * ''Remarks:'' Advanceable RMs continue in the process. Otherwise the process terminates, with the RM being '''rejected''' and the Originator notified. The Originator is welcome to revise the RM and resubmit in the future.
+
+2. Appointment of Owner
+ * ''Description:'' One LB member is appointed ''Owner'', responsible for progress and convergence of the discussion on the RM.
+ * ''Responsible:'' Convener 
+ * ''Channel:'' E-mail
+ * ''Timing:'' As as possible after Step 1.
+ 
+3. Expert Advice
+ * ''Description:'' Decide if advice from external experts is needed and ask for this advice if this is the case. 
+ * ''Responsible:'' Convener 
+ * ''Channel:'' E-mail
+ * ''Timing:'' As as possible after Step 1.
+ 
+4. Internal Discussion
+ * ''Description:'' Discussion of the RM. 
+ * ''Responsible:'' LB members and external experts (as appropriate), guided by the Owner. 
+ * ''Channel:'' GitHub issue tracker, email, or NM at critical points in the discussion or if the RM is very controversial. Discussions outside of the issue tracker should be appended to the issue to ensure they are recorded.
+ * ''Timing:'' Six weeks. 
+ * ''Remarks:'' If no agreement on a decision can be reached then the Convener decides whether to refer it back to the proposer, community or experts, or accept a majority view. 
+
+5. Decision
+ * ''Description:'' Reach a decision on the RM
+ * ''Responsible:'' All LB members
+ * ''Channel:'' NM
+ * ''Remarks:'' If no agreement on a decision can be reached then the Convener decides whether to refer it back to the proposer, community or experts, or accept a majority view. 
+
 * The LB may return one of three verdicts: '''rejected''', '''approved subject to revision''' and '''approved''' unmodified.
 * The Secretary shall communicate the verdict to the Originator, with an explanation where appropriate.
 * Rejection of an RM terminates the process.
