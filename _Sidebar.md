@@ -5,7 +5,7 @@
 * [[Community]]
 * [[Community Process]]
 * [[Working Groups]]
-* [[Language Board NetMeeting Minutes]]
+* [[ NetMeeting Minutes|Language Board NetMeeting Minutes]]
 
 **Processes**
 * [[Template for Requests for Modification]]
