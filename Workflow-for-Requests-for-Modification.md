@@ -1,7 +1,7 @@
 The following page describes the process through which Members of the [[Community]] may suggest changes to the VDM language. This forms part of the Overture Community Process (OCP), in support of the definition of the [[Language Board]]. Parts of this process involve the [[Language Board]] only, while others involve the whole [[Community]]: 
 
 * Step 1 is initiated by a [[Community]] member.
-* Steps 2 and 4 involve the [[Language Board]] (who may seek expert advice form [[Community]] members).
+* Steps 2 and 4 involve the Language Board (who may seek expert advice form [[Community]] members).
 * Step 5 involves the Originator, LB and tool developers from the [[Community]].
 
 
