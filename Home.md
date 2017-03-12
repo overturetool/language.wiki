@@ -27,7 +27,7 @@ The Language Board (LB) is a body formed from members of the Overture [[Communit
 * The ''Language Board'' (LB) is formed from members of the Overture [[Community]].
 * The number of members in the LB is flexible, but it must be always be odd.
 * The LB may appoint Observers who attend NMs but do not vote in LB decisions.
-* The LB shall step down on a specified date '''annually'''. 
+* The LB shall step down on a specified date **annually**. 
 * LB members may stand for re-election.
 * Any member of the [[Community]] may stand for election to the LB.  
 
@@ -49,10 +49,10 @@ in the LB.
 # Operation of the Language Board 
 
 * The LB shall appoint the following from among its members:
-** A ''Convener'', who organises and chairs LB meetings. The Convener may not be the same person as the Secretary.
-** A ''Secretary'', who manages the business, recording LB decisions and reporting them to the community.
+** A *Convener*, who organises and chairs LB meetings. The Convener may not be the same person as the Secretary.
+** A *Secretary*, who manages the business, recording LB decisions and reporting them to the community.
 * The LB is responsible for:
-** Maintenance of the ''Language Reference Manual''
+** Maintenance of the *Language Reference Manual*
 ** The standard libraries shared between the Overture tool and VDMTools.
 ** The timely consideration of all RMs (see [[Workflow for Requests for Modification]]).
 ** Communication of LB decisions to the rest of the [[Community]].
