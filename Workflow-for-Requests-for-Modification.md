@@ -31,19 +31,19 @@ After submission, the LB will take the following actions.
  * *Description:* One LB member is appointed *Owner*, responsible for progress and convergence of the discussion on the RM.
  * *Responsible:* Convener 
  * *Channel:* E-mail
- * *Timing:* As as possible after Step 1.
+ * *Timing:* As soon as possible after Step 1.
  
 3. Expert Advice
  * *Description:* Decide if advice from external experts is needed and ask for this advice if this is the case. 
  * *Responsible:* Convener 
  * *Channel:* E-mail
- * *Timing:* As as possible after Step 1.
+ * *Timing:* As soon as possible after Step 1.
  
 4. Internal Discussion
  * *Description:* Discussion of the RM. 
  * *Responsible:* LB members and external experts (as appropriate), guided by the Owner. 
  * *Channel:* GitHub issue tracker, email, or NM at critical points in the discussion or if the RM is very controversial. Discussions outside of the issue tracker should be appended to the issue to ensure they are recorded.
- * *Timing:* Six weeks. 
+ * *Timing:* 4 weeks (1 NM cycle). 
  * *Remarks:* If no agreement on a decision can be reached then the Convener decides whether to refer it back to the proposer, community or experts, or accept a majority view. 
 
 5. Decision
@@ -69,7 +69,7 @@ After submission, the LB will take the following actions.
  * a link to the GitHub issue page where the discussion will take place;
  * reasons for the approval of the RM;
  * any technical issues identified during the initial consideration phase; and
- * a date for the conclusion of discussion. 
+ * a date for the conclusion of discussion. The default deadline is 8 weeks - this allows for two LB NMs and for Core to be notified during their own NM. 
 * The discussion shall then be carried out in a constructive manner by the Overture Community members, terminating at the specified date.
 * The LB may choose extend the deadline for discussion to ensure the RM is considered fully.
 
