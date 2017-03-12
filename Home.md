@@ -32,7 +32,13 @@ The Language Board (LB) is a body formed from members of the Overture [[Communit
 * Any member of the [[Community]] may stand for election to the LB.  
 
 # Current Members (2017) 
-TBD
+*Nick Battle 
+*Anne Haxthausen
+*Peter Tran-Jørgensen (Secretary)
+*Kenneth Pierce (Convener)
+*Tomohiro Oda
+*Luís Diogo Couto 
+*Paul Chisholm
 
 # Election 
 
