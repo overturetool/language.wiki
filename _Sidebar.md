@@ -1,14 +1,13 @@
 **[[Language Board Wiki |Home]]**
 
 **Main Pages**
-* [[Home]]
 * [[Community]]
 * [[Community Process]]
-* [[Language Board NetMeeting Minutes]]
 * [[Language Board Overview]]
 * [[Working Groups]]
+* [[Language Board NetMeeting Minutes]]
 
-**Workflows**
+**Processes**
 * [[Template for Requests for Modification]]
 * [[Workflow for Requests for Modification]]
 * [[Workflow for Requests for Clarification]]
