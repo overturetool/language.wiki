@@ -1,5 +1,13 @@
-Cleaned up later. Live notes from meeting for now.
+The LB must occasionally handle matters that do not fit into the existing workflows for RMs and RCs. Working Groups (WGs) exist to tackle such matters. For each matter, a WG is formed by a few members of the language board who agree to push on that particular topic. After the topic is address, the working group is disbanded. By their very nature, WGs are rather informal, so there is no further process around them.
 
-* perhaps a Wiki page with a list of groups, who agreed to help, and a link to the issue
-* I'd just suggest we add a bit to the wiki on the LB process saying that an RM becoming a working group is one possible decision
-* places where a few members agree to push certain topics. My first suggestions are libraries and the proof obligation generator
+
+# Current Working Groups
+
+## Proof Obligations
+* Led by: Nick Battle
+* Other Members: Luis Diogo Couto
+
+
+## Library Process
+* Led by: Ken Pierce
+* Other Members: Paul Chisolm
