@@ -1,6 +1,6 @@
-The VDM Language Board holds regular closed net meetings to discuss and progress open Requests for Modification (RMs) and other language related issues. The board meets roughly every six weeks. The status of all RMs can be found [https://github.com/overturetool/language/issues here].
+The VDM Language Board holds regular closed net meetings to discuss and progress open Requests for Modification (RMs) and other language related issues. The board meets roughly once a month The status of all RMs can be found [https://github.com/overturetool/language/issues here].
 
-== Language Board Members ==
+== 2017 Language Board Members ==
 *Nick Battle 
 *Anne Haxthausen
 *Peter Tran-Jørgensen (Secretary)
