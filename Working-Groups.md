@@ -4,10 +4,12 @@ Working Groups exist to tackle matters that fall under the purview of the LB, bu
 # Current Working Groups
 
 ## Proof Obligations
+* Issue: Address the long-standing issues around POs in Overture/VDMTools
 * Led by: Nick Battle
 * Other Members: Luis Diogo Couto
 
 
 ## Library Process
+* Issue: Develop a process for submitting standard libraries (outcome of RM #38: Creation of Standard Library) 
 * Led by: Ken Pierce
 * Other Members: Paul Chisolm
