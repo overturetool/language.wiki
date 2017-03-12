@@ -3,7 +3,6 @@
 * [[Home]]
 * [[Community]]
 * [[Community Process]]
-* [[Language Board]]
 * [[Language Board NetMeeting Minutes]]
 * [[Language Board Overview]]
 * [[Working Groups]]
