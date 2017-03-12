@@ -55,7 +55,7 @@ After submission, the LB will take the following actions.
 * The LB may return one of three verdicts: **rejected**, **approved subject to revision** **approved** unmodified.
 * Certain rejected RMs may be turned into a Working Group. These are typically RMs that do not fit the RM workflow but still raise valid issues that must be addressed.
 * The Secretary shall communicate the verdict to the Originator, with an explanation where appropriate.
-* Rejection of an RM terminates the process.
+* Rejection of an RM terminates the workflow.
 * For RMs approved subject to revision, the Originator may revise the RM in accordance suggest changes and pass it back to the Secretary for final approval. The Convener may approve such an RM independently or in consultation with the LB.  
 * Approved RMs move to the next phase (Community Discussion).
 
