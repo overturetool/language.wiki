@@ -31,14 +31,15 @@ The Language Board (LB) is a body formed from members of the Overture [[Communit
 * LB members may stand for re-election.
 * Any member of the [[Community]] may stand for election to the LB.  
 
-# Current Members (2017) 
-*Nick Battle 
-*Anne Haxthausen
-*Peter Tran-Jørgensen (Secretary)
-*Kenneth Pierce (Convener)
-*Tomohiro Oda
-*Luís Diogo Couto 
-*Paul Chisholm
+## Current Members (2017) 
+
+* Nick Battle 
+* Anne Haxthausen
+* Peter Tran-Jørgensen (Secretary)
+* Kenneth Pierce (Convener)
+* Tomohiro Oda
+* Luís Diogo Couto 
+* Paul Chisholm
 
 # Election 
 
@@ -49,11 +50,11 @@ in the LB.
 # Operation of the Language Board 
 
 * The LB shall appoint the following from among its members:
-** A *Convener*, who organises and chairs LB meetings. The Convener may not be the same person as the Secretary.
-** A *Secretary*, who manages the business, recording LB decisions and reporting them to the community.
+ * A *Convener*, who organises and chairs LB meetings. The Convener may not be the same person as the Secretary.
+ * A *Secretary*, who manages the business, recording LB decisions and reporting them to the community.
 * The LB is responsible for:
-** Maintenance of the *Language Reference Manual*
-** The standard libraries shared between the Overture tool and VDMTools.
-** The timely consideration of all RMs (see [[Workflow for Requests for Modification]]).
-** Communication of LB decisions to the rest of the [[Community]].
+ * Maintenance of the *Language Reference Manual*
+ * The standard libraries shared between the Overture tool and VDMTools.
+ * The timely consideration of all RMs (see [[Workflow for Requests for Modification]]).
+ * Communication of LB decisions to the rest of the [[Community]].
 * Votes within the LB are by simple majority.
