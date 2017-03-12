@@ -59,6 +59,6 @@ in the LB.
 * The LB is responsible for:
  * Maintenance of the *Language Reference Manual*
  * The standard libraries shared between the Overture tool and VDMTools.
- * The timely consideration of all RMs (see [[Workflow for Requests for Modification]]).
+ * The timely consideration of all RMs and RCs
  * Communication of LB decisions to the rest of the [[Community]].
 * Votes within the LB are by simple majority.
