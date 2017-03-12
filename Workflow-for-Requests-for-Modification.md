@@ -64,11 +64,11 @@ After submission, the LB will take the following actions.
 * Discussion takes place on the GitHub issue page for the RM.
 * Contributions can be make by email and will be appended to the GitHub issue page by the Secretary.
 * At the start of Community Discussion, the Secretary shall announce the following to the mailing list:
-*# the text of the RM;
-*# a link to the GitHub issue page where the discussion will take place;
-*# reasons for the approval of the RM;
-*# any technical issues identified during the initial consideration phase; and
-*# a date for the conclusion of discussion.
+ * the text of the RM;
+ * a link to the GitHub issue page where the discussion will take place;
+ * reasons for the approval of the RM;
+ * any technical issues identified during the initial consideration phase; and
+ * a date for the conclusion of discussion. 
 * The discussion shall then be carried out in a constructive manner by the Overture Community members, terminating at the specified date.
 * The LB may choose extend the deadline for discussion to ensure the RM is considered fully.
 
