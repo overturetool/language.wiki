@@ -1,5 +1,5 @@
-The LB must occasionally handle matters that do not fit into the existing workflows for RMs and RCs. Working Groups (WGs) exist to tackle such matters. For each matter, a WG is formed by a few members of the language board who agree to push on that particular topic. After the topic is address, the working group is disbanded. By their very nature, WGs are rather informal, so there is no further process around them.
-
+# About
+Working Groups exist to tackle matters that fall under the purview of the LB, but not fit into any of the LB workflows. A Working Group has a leader, in charge of progressing the issue. There is no further process around Working Groups -- they are meant to be extremely flexible.
 
 # Current Working Groups
 
