@@ -7,9 +7,11 @@ Working Groups exist to tackle matters that fall under the purview of the LB, bu
 * Task: Address the long-standing issues around POs in Overture/VDMTools
 * Led by: Nick Battle
 * Other Members: Luis Diogo Couto
+* Issue Tracker: https://github.com/overturetool/language/issues/33
 
 
 ## Library Process
 * Task: Develop a process for submitting standard libraries (outcome of RM #38: Creation of Standard Library) 
 * Led by: Ken Pierce
 * Other Members: Paul Chisolm
+* Issue Tracker: https://github.com/overturetool/language/issues/41
