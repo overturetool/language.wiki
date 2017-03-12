@@ -22,6 +22,10 @@ The Language Board (LB) is a body formed from members of the Overture [[Communit
 * The LB must process all RMs equally and in timely manner.
 * The Originator may withdraw a submitted RC at any time prior to termination of the process by informing the Convener and Secretary.
 
+# Working Groups (WGs)
+
+* In addition to addressing RMs and RCs, the language board occasionally handles other topics related to the VDM language and libraries. Working Groups exists to progress these topics. Working Groups are composed of a few members of the language board and is formed to push a particular topic. After the topic is address, the working group is disbanded.
+
 # Membership 
 
 * The ''Language Board'' (LB) is formed from members of the Overture [[Community]].
