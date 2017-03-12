@@ -1,7 +1,7 @@
 **[[Language Board Wiki |Home]]**
 
 **Main Pages**
-* [[Language Board |Language Board]]
+* [[Home |Language Board]]
 * [[Community]]
 * [[Community Process]]
 * [[Working Groups]]
