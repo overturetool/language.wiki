@@ -34,8 +34,6 @@ The LB must occasionally handle matters that do not fit into the existing workfl
 * The LB shall step down on a specified date **annually**. 
 * LB members may stand for re-election.
 * Any member of the [[Community]] may stand for election to the LB.
-* Decisions within the LB shall be by simple majority voting.
-* Changes to this process shall be agreed by simple majority vote open to all Overture Community members. 
 
 ## Current Members (2017) 
 
