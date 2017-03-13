@@ -14,7 +14,7 @@ The Language Board (LB) is a body formed from members of the Overture [[Communit
 * Any member of the [[Community]] may submit a Request for Modification (RM) by following the [[Workflow for Requests for Modification]].
 * The LB must process all RMs equally and in timely manner.
 * The Originator may withdraw a submitted RM at any time prior to termination of the process by informing the Convener and Secretary.
-* The LB may change the status of an RM to '''rejected''' at any time after submission and terminate the process, giving its reasons to the Originator.
+* The LB may change the status of an RM to **rejected** at any time after submission and terminate the process, giving its reasons to the Originator.
 
 # Requests for Clarification (RCs) 
 
@@ -28,12 +28,14 @@ The LB must occasionally handle matters that do not fit into the existing workfl
 
 # Membership 
 
-* The ''Language Board'' (LB) is formed from members of the Overture [[Community]].
+* The **Language Board** (LB) is formed from members of the Overture [[Community]].
 * The number of members in the LB is flexible, but it must be always be odd.
 * The LB may appoint Observers who attend NMs but do not vote in LB decisions.
 * The LB shall step down on a specified date **annually**. 
 * LB members may stand for re-election.
-* Any member of the [[Community]] may stand for election to the LB.  
+* Any member of the [[Community]] may stand for election to the LB.
+* Decisions within the LB shall be by simple majority voting.
+* Changes to this process shall be agreed by simple majority vote open to all Overture Community members. 
 
 ## Current Members (2017) 
 
@@ -50,6 +52,8 @@ The LB must occasionally handle matters that do not fit into the existing workfl
 * The number of LB members is flexible, therefore any number of candidates may present themselves and serve
 in the LB.
 * If the number of candidates is very high and would lead to an unwieldy LB, a discussion shall be had to reach consensus on LB members.
+* If it is not possible to agree on the membership of the LB, an election is held. This election shall be by Single Transferable Vote. All members shall have one vote. The election process shall be managed by a member not standing for election who is nominated and approved by simple majority voting in public open to all Overture Community members.
+
 
 # Operation of the Language Board 
 
