@@ -23,7 +23,7 @@ At the previous meeting, it was agreed to keep this RM out for another "period" 
 
 '''#41''' [https://github.com/overturetool/language/issues/41 Process for maintaining the standard libraries]
 
-Since the last meeting there has been some useful discussion on standard libraries, and Paul has aupplied some of this examples.
+Since the last meeting there has been some useful discussion on standard libraries, and Paul has supplied some of this examples.
 
 '''#33''' [https://github.com/overturetool/language/issues/33 Documenting the complete set of POs for VDM]
 
@@ -37,4 +37,4 @@ None.
 
 None.
 
-Meeting closed 10:xx - yy minutes.
+Meeting closed 11:33 - 33 minutes.
