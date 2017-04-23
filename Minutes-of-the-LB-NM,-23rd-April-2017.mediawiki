@@ -1,4 +1,4 @@
-Present: AA,BB. Minutes by PJ.
+Present: AH,TO,NB,KP,PC,PJ Minutes by PJ.
 
 
 The meeting started at 11:00.
@@ -11,17 +11,23 @@ The minutes of the meeting held at the 12th Match 2017 were reviewed and accepte
 
 - 12/03.1 LDC to look at re-working the LB wiki pages to clean them up, mention working groups as a possible outcome of an RM, and clarify the duration of phases.
 
-That has been taken care of. Action closed.
+Luis did a good job of re-working the wiki pages, which have already been reviewed by several other LB members. Action closed.
 
 '''3. Discussion of open RMs and issues raised'''
 
 '''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
 
-TBD.
+At the previous meeting, it was agreed to keep this RM out for another "period" to allow more community members to contribute to the discussion of this RM. However, the LB did not receive any input from the community. All LB members agreed to move this RM to 'Execution'. The execution phase usually involves the development of a draft implementation of the tool feature for testing.
 
 '''4. Working Groups'''
 
-TBD.
+'''#41''' [https://github.com/overturetool/language/issues/41 Process for maintaining the standard libraries]
+
+Since the last meeting there has been some useful discussion on standard libraries, and Paul has aupplied some of this examples.
+
+'''#33''' [https://github.com/overturetool/language/issues/33 Documenting the complete set of POs for VDM]
+
+There has been no progress on the PO WG.
 
 '''5. Other Business'''
 
@@ -29,6 +35,6 @@ None.
 
 '''6. Open actions'''
 
-TBD.
+None.
 
 Meeting closed 10:xx - yy minutes.
