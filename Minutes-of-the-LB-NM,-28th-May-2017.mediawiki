@@ -23,16 +23,19 @@ A complete draft implementation of RM #39 is available in VDMJ, which is now als
 
 No progress. PC hopes to get back to this when he's back from vacation.
 
+The next step could be to make a template (a draft wiki page) that describes how to submit standard library changes. THis Wiki page must describe what to prepare along with the process itself. TO is willing to take a first stab at the template, PC is willing to help out as well.
+
 '''#33''' [https://github.com/overturetool/language/issues/33 Documenting the complete set of POs for VDM]
 
 An AU student who was working on a project involving POs, found numerous issues with the PO documentation. Perhaps that student could contribute something to the PO working group. PJ, will check with PGL whether that's possible.
 
 '''5. Other Business'''
 
-TBD.
+None.
 
 '''6. Open actions'''
 
-None.
+- 28/05.1 TO and PC to develop a draft version of a template for submitting standard library changes.
 
-Meeting closed 11:XX - YY minutes.
+
+Meeting closed 11:27- 27 minutes.
