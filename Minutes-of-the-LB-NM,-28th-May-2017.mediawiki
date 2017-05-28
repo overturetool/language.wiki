@@ -1,4 +1,4 @@
-Present: AA,BB,CC,DD Minutes by PJ.
+Present: KP, PJ, NB, PC, TO, LC. Minutes by PJ.
 
 
 The meeting started at 11:00.
@@ -15,17 +15,17 @@ None.
 
 '''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
 
-TBD.
+A complete draft implementation of RM #39 is available in VDMJ, which is now also capable of generating the suggested POs. The Overture implementation of RM #39 is currently work in progress. We aim to have RM #39 implemented in the August 14 release of Overture.
 
 '''4. Working Groups'''
 
 '''#41''' [https://github.com/overturetool/language/issues/41 Process for maintaining the standard libraries]
 
-TBD.
+No progress. PC hopes to get back to this when he's back from vacation.
 
 '''#33''' [https://github.com/overturetool/language/issues/33 Documenting the complete set of POs for VDM]
 
-TBD.
+An AU student who was working on a project involving POs, found numerous issues with the PO documentation. Perhaps that student could contribute something to the PO working group. PJ, will check with PGL whether that's possible.
 
 '''5. Other Business'''
 
