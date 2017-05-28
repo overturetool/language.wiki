@@ -23,7 +23,7 @@ A complete draft implementation of RM #39 is available in VDMJ, which is now als
 
 No progress. PC hopes to get back to this when he's back from vacation.
 
-The next step could be to make a template (a draft wiki page) that describes how to submit standard library changes. THis Wiki page must describe what to prepare along with the process itself. TO is willing to take a first stab at the template, PC is willing to help out as well.
+The next step could be to make a template (a draft wiki page) that describes how to submit standard library changes. This Wiki page must describe what to prepare along with the process itself. TO is willing to take a first stab at the template, PC is willing to help out as well.
 
 '''#33''' [https://github.com/overturetool/language/issues/33 Documenting the complete set of POs for VDM]
 
@@ -31,7 +31,7 @@ An AU student who was working on a project involving POs, found numerous issues 
 
 '''5. Other Business'''
 
-None.
+There was a discussion about which version number to use for the August 14 release of Overture (the one that hopefully will contain an implementation of RM #39). RM #39 is backward compatible, but it "reserves" keywords, which can be an issue. For comparison, the version number was changed from 2.3.x to 2.4.x when the "pure" operations feature was released. Most LB members seem to be in favor of using 2.5.0.
 
 '''6. Open actions'''
 
