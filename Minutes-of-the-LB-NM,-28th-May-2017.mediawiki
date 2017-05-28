@@ -38,4 +38,4 @@ There was a discussion about which version number to use for the August 14 relea
 - 28/05.1 TO and PC to develop a draft version of a template for submitting standard library changes.
 
 
-Meeting closed 11:27- 27 minutes.
+Meeting closed 11:27- 41 minutes.
