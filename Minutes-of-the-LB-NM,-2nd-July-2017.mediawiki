@@ -12,6 +12,7 @@ The minutes of the meeting held at the 28th May 2017 were reviewed and accepted.
 
 - 28/05.1 TO and PC to develop a draft version of a template for submitting standard library changes.
 
+TO and PC submitted a [https://github.com/overturetool/language/issues/41 draft version] of this template. Action closed.
 
 '''3. Discussion of open RMs and issues raised'''
 
@@ -23,7 +24,13 @@ TBD.
 
 '''#41''' [https://github.com/overturetool/language/issues/41 Process for maintaining the standard libraries]
 
-TBD.
+Based on the discussion of proposed temlate, submitted by PC and TO, the LB agreed to:
+
+1. Change the response period to 8 weeks
+
+2. The user can submit the library extension in two ways: (1) by attaching the files or (2) in a newly created Github repository (preferred approach). Behind the scenes, the LB will be using Github to manage the proposed extension. In that way, changes and suggestions for improvements can be submitted as pull requests, and the library extension itself will be under version control.
+
+3. Proposals are submitted as issues in the existing Language Board Github repository.
 
 '''#33''' [https://github.com/overturetool/language/issues/33 Documenting the complete set of POs for VDM]
 
