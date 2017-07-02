@@ -1,4 +1,4 @@
-Present: AA,BB,CC. Minutes by PJ.
+Present: NB, PC, LC, PJ, TO. Minutes by PJ.
 
 
 The meeting started at 11:00.
@@ -18,7 +18,7 @@ TO and PC submitted a [https://github.com/overturetool/language/issues/41 draft 
 
 '''#39''' [https://github.com/overturetool/language/issues/39 A Primitive Order Relation for Types in VDM-SL]
 
-TBD.
+NB and LC have implemented this RM in Overture. Next step is to build a standalone version of Overture that contains this feature and distribute it via core.
 
 '''4. Working Groups'''
 
@@ -34,15 +34,17 @@ Based on the discussion of proposed temlate, submitted by PC and TO, the LB agre
 
 '''#33''' [https://github.com/overturetool/language/issues/33 Documenting the complete set of POs for VDM]
 
-TBD.
+No progress.
 
 '''5. Other Business'''
 
-TBD.
+Paul raised an issue in the documentation repository (#14) that concerns the corrections/improvements to the VDM syntax in the LRM. Most of the corrections are minor. 
+
 
 '''6. Open actions'''
 
-- 28/05.1 TO and PC to develop a draft version of a template for submitting standard library changes.
+
+None.
 
 
-Meeting closed 11:XY- XY minutes.
+Meeting closed 11:58- 58 minutes.
