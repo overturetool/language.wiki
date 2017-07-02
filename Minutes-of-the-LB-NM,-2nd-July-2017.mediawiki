@@ -24,11 +24,11 @@ NB and LC have implemented this RM in Overture. Next step is to build a standalo
 
 '''#41''' [https://github.com/overturetool/language/issues/41 Process for maintaining the standard libraries]
 
-Based on the discussion of proposed temlate, submitted by PC and TO, the LB agreed to:
+Based on the discussion of the proposed temlate, submitted by PC and TO, the LB agreed to:
 
 1. Change the response period to 8 weeks
 
-2. The user can submit the library extension in two ways: (1) by attaching the files or (2) in a newly created Github repository (preferred approach). Behind the scenes, the LB will be using Github to manage the proposed extension. In that way, changes and suggestions for improvements can be submitted as pull requests, and the library extension itself will be under version control.
+2. Allow the user to submit the library extension in two ways: (1) by attaching files or (2) using a newly created Github repository (preferred approach). Behind the scenes, the LB will be using Github to manage the proposed extension. In that way, changes and suggestions for improvements can be submitted as pull requests, and the library extension itself will be under version control.
 
 3. Proposals are submitted as issues in the existing Language Board Github repository.
 
@@ -38,7 +38,7 @@ No progress.
 
 '''5. Other Business'''
 
-Paul raised an issue in the documentation repository (#14) that concerns the corrections/improvements to the VDM syntax in the LRM. Most of the corrections are minor. 
+Paul raised an issue in the documentation repository (#14) that concerns the corrections/improvements to the VDM syntax in the LRM. Most of the corrections are minor.
 
 
 '''6. Open actions'''
