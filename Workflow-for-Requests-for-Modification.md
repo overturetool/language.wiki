@@ -63,13 +63,13 @@ After submission, the LB will take the following actions.
 
 * Community Discussion is open to all [[Community]] members. 
 * Discussion takes place on the GitHub issue page for the RM.
-* Contributions can be make by email and will be appended to the GitHub issue page by the Secretary.
+* Contributions can be made by email and will be appended to the GitHub issue page by the Secretary.
 * At the start of Community Discussion, the Secretary shall announce the following to the mailing list:
- * the text of the RM;
- * a link to the GitHub issue page where the discussion will take place;
- * reasons for the approval of the RM;
- * any technical issues identified during the initial consideration phase; and
- * a date for the conclusion of discussion. The default deadline is 8 weeks - this allows for two LB NMs and for Core to be notified during their own NM. 
+  * the text of the RM;
+  * a link to the GitHub issue page where the discussion will take place;
+  * reasons for the approval of the RM;
+  * any technical issues identified during the initial consideration phase; and
+  * a date for the conclusion of discussion. The default deadline is 8 weeks - this allows for two LB NMs and for Core to be notified during their own NM. 
 * The discussion shall then be carried out in a constructive manner by the Overture Community members, terminating at the specified date.
 * The LB may choose extend the deadline for discussion to ensure the RM is considered fully.
 
