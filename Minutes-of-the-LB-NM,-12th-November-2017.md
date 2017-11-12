@@ -26,11 +26,13 @@ TBD.
 
 **Standard library workgroup**: TBD.
 
-## 5. Other Business
+## 5. Additional Github issues
+
+## 6. Other Business
 
 TBD.
 
-## 6. Open actions
+## 7. Open actions
 
 PC: email LB members seeking review of draft process for submission, review and approval of standard library entries.
 
