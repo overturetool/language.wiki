@@ -34,7 +34,9 @@ No one is dead against this RM, so the LB decided to move it to community discus
 
 ## 5. Additional Github issues
 
-[Issue 40](https://github.com/overturetool/language/issues/40): The LB supports the proposed change, which is also compatible with the tools. However, the LRM still needs to be updated to reflect this change. TO, will take care that.
+[Issue 40](https://github.com/overturetool/language/issues/40)
+
+The LB supports the proposed change, which is also compatible with the tools. However, the LRM still needs to be updated to reflect this change. TO, will take care that.
 
 [Issue 632](https://github.com/overturetool/overture/issues/632):
 
@@ -46,12 +48,12 @@ None.
 
 ## 7. Open actions
 
-PC:  Based on the draft process for submission, review and approval of standard library entries, create a Wiki page that documents the process (similar way the way the RM process is documented).
+PC:  Create a wiki page that documents the process for submission, review and approval of standard library entries (similar to the way the RM process is documented).
 
 PJ: Send out email to core to initiate community discussion for RM #43.
 
 TO: Update the LRM based on issue 40.
 
-NB: Create Wiki page that highlights the differences between Overture and the LRM.
+NB: Create wiki page that highlights the differences between Overture and the LRM.
 
 Meeting closed 11:53 - 53 minutes.
