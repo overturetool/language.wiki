@@ -1,4 +1,4 @@
-Present: AA, BB, CC. Minutes by PJ.
+Present: AH, NB, TO, PJ, PC. Minutes by PJ.
 
 The meeting started at 11:00.
 
@@ -10,7 +10,7 @@ The minutes of the meeting held at the 27th August 2017 were reviewed and accept
 
 PC: email LB members seeking review of draft process for submission, review and approval of standard library entries.
 
-The draft of process for submission, review and approval of standard library entries is ready. Next step is to set up a wiki page that documents the process in way to similar to that of the RM process. Action closed.
+The draft process for submission, review and approval of standard library entries was completed. Next step is to set up a wiki page that documents the process in way to similar to that for RMs. Action closed.
 
 NB: discuss with KP the addition of a standing agenda item to review outstanding issues.
 
@@ -30,15 +30,15 @@ No one is dead against this RM, so the LB decided to move it to community discus
 
 **PO workgroup**: No progress.
 
-**Standard library workgroup**: Based on the draft process, the next step is to set up a wiki page that documents the process.
+**Standard library workgroup**: The next step is to set up a wiki page that documents the process.
 
 ## 5. Additional Github issues
 
-[Issue 40](https://github.com/overturetool/language/issues/40): The LB support the change proposed, which is also compatible with the tools. However, the LRM still needs to be updated to reflect this change. TO, will take care of updating the LRM.
+[Issue 40](https://github.com/overturetool/language/issues/40): The LB supports the proposed change, which is also compatible with the tools. However, the LRM still needs to be updated to reflect this change. TO, will take care that.
 
 [Issue 632](https://github.com/overturetool/overture/issues/632):
 
-This is about whether we should have a stricter parse of imports (including other cases), insisting on semi-colon separators rather than tolerating them. For practical reasons people seem to lean towards allowing Overture not to add these semi-colons, which currenly are optional, because they "add nothing". Also, requiring these semi-colons be added would also break existing specifications. Based on this it was agreed to set up a Wiki page that highlights the differences between Overture and the LRM.
+This is about whether we should have a stricter parse of imports (including other cases), insisting on semi-colon separators rather than tolerating them. For practical reasons people seem to lean towards allowing Overture not to add these semi-colons, which currently are optional, because they "add nothing". Also, requiring these semi-colons be added would also break existing specifications. Based on this it was agreed to set up a Wiki page that highlights the differences between Overture and the LRM.
 
 ## 6. Other Business
 
