@@ -8,23 +8,39 @@ The minutes of the meeting held at the 12th November 2017 were reviewed and acce
 
 ## 2. Status of open actions
 
-PC: email LB members seeking review of draft process for submission, review and approval of standard library entries.
+PC:  Create a wiki page that documents the process for submission, review and approval of standard library entries (similar to the way the RM process is documented).
 
-The draft process for submission, review and approval of standard library entries was completed. Next step is to set up a wiki page that documents the process in way to similar to that for RMs. Action closed.
+Some progress made but not enough for distribution yet. Ongoing.
 
-NB: discuss with KP the addition of a standing agenda item to review outstanding issues.
+PJ: Send out email to core to initiate community discussion for RM #43.
 
-That has been taken care of. Action closed.
+Action completed. Closed.
+
+TO: Update the LRM based on issue 40.
+
+Mostly completed. Small final change required.
+
+NB: Create wiki page that highlights the differences between Overture and the LRM.
+
+List of differences has been distributed. Wiki page not yet created.
 
 ## 3. Discussion of open RMs and issues raised
 
-**RM #42 Raised - Generalise Measure Clause**
+**RM #42 Generalise Measure Clause**
 
-According to the process, Community Discussion ended on October 26, 2017. There are no conflicts so this RM has been moved to 'Execution'.
+In execution phase. VDMJ implementation complete. Now moving on to Overture.
 
 **RM #43 Raised - More flexible syntax for function arguments**
 
-No one is dead against this RM, so the LB decided to move it to community discussion. PJ will initiate discussion via core.
+One community member opposed this RM. Further discussion will be encouraged via core email group.
+
+**RC #44 Total Functions**
+
+LRM only allows total functions to be specified at outermost level. Overture and VDMTools allow arbitrarily nested total function specifications. The intent is not clear. Seek comment from PGL.
+
+**RC #45 Semantics of Totality**
+
+This has been clarified by the LB. A proposal has been made to update the LRM. TO offered to make the update.
 
 ## 4. Working Groups
 
@@ -34,26 +50,32 @@ No one is dead against this RM, so the LB decided to move it to community discus
 
 ## 5. Additional Github issues
 
-[Issue 40](https://github.com/overturetool/language/issues/40)
+[Issue 41](https://github.com/overturetool/language/issues/41)
 
-The LB supports the proposed change, which is also compatible with the tools. However, the LRM still needs to be updated to reflect this change. TO, will take care that.
+As per PC action item to create wiki page describing process.
 
-[Issue 632](https://github.com/overturetool/overture/issues/632):
+[Issue 33](https://github.com/overturetool/language/issues/33)
 
-This is about whether we should have a stricter parse of imports (including other cases), insisting on semi-colon separators rather than tolerating them. For practical reasons people seem to lean towards allowing Overture not to add these semi-colons, which currently are optional, because they "add nothing". Also, requiring these semi-colons be added would also break existing specifications. Based on this it was agreed to set up a Wiki page that highlights the differences between Overture and the LRM.
+No progress.
+
+[Issue 34](https://github.com/overturetool/language/issues/34)
+
+No progress.
 
 ## 6. Other Business
 
-None.
+All LB members now step down and self nominate for 2018 if desired.
 
 ## 7. Open actions
 
 PC:  Create a wiki page that documents the process for submission, review and approval of standard library entries (similar to the way the RM process is documented).
 
-PJ: Send out email to core to initiate community discussion for RM #43.
-
 TO: Update the LRM based on issue 40.
 
 NB: Create wiki page that highlights the differences between Overture and the LRM.
 
-Meeting closed 11:53 - 53 minutes.
+TO: Update the LRM based on RC 45.
+
+PT: As LB secretary, email LB informing that all members step down and execute self-nomination for LB 2018 if they so desire.
+
+Meeting closed 12:00 - 1 hour.
