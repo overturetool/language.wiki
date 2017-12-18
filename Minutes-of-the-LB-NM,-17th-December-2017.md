@@ -1,0 +1,59 @@
+Present: KP, NB, TO, PC. Minutes by PC.
+
+The meeting started at 11:00.
+
+## 1. Minutes of previous meeting
+
+The minutes of the meeting held at the 12th November 2017 were reviewed and accepted.
+
+## 2. Status of open actions
+
+PC: email LB members seeking review of draft process for submission, review and approval of standard library entries.
+
+The draft process for submission, review and approval of standard library entries was completed. Next step is to set up a wiki page that documents the process in way to similar to that for RMs. Action closed.
+
+NB: discuss with KP the addition of a standing agenda item to review outstanding issues.
+
+That has been taken care of. Action closed.
+
+## 3. Discussion of open RMs and issues raised
+
+**RM #42 Raised - Generalise Measure Clause**
+
+According to the process, Community Discussion ended on October 26, 2017. There are no conflicts so this RM has been moved to 'Execution'.
+
+**RM #43 Raised - More flexible syntax for function arguments**
+
+No one is dead against this RM, so the LB decided to move it to community discussion. PJ will initiate discussion via core.
+
+## 4. Working Groups
+
+**PO workgroup**: No progress.
+
+**Standard library workgroup**: The next step is to set up a wiki page that documents the process.
+
+## 5. Additional Github issues
+
+[Issue 40](https://github.com/overturetool/language/issues/40)
+
+The LB supports the proposed change, which is also compatible with the tools. However, the LRM still needs to be updated to reflect this change. TO, will take care that.
+
+[Issue 632](https://github.com/overturetool/overture/issues/632):
+
+This is about whether we should have a stricter parse of imports (including other cases), insisting on semi-colon separators rather than tolerating them. For practical reasons people seem to lean towards allowing Overture not to add these semi-colons, which currently are optional, because they "add nothing". Also, requiring these semi-colons be added would also break existing specifications. Based on this it was agreed to set up a Wiki page that highlights the differences between Overture and the LRM.
+
+## 6. Other Business
+
+None.
+
+## 7. Open actions
+
+PC:  Create a wiki page that documents the process for submission, review and approval of standard library entries (similar to the way the RM process is documented).
+
+PJ: Send out email to core to initiate community discussion for RM #43.
+
+TO: Update the LRM based on issue 40.
+
+NB: Create wiki page that highlights the differences between Overture and the LRM.
+
+Meeting closed 11:53 - 53 minutes.
