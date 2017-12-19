@@ -1,0 +1,1 @@
+[Library Submissions (LS)](https://github.com/overturetool/language/wiki/Workflow-for-Library-Submission) submitted for consideration to the [Language Board](https://github.com/overturetool/language/wiki) must contain the following information as a minimum:
