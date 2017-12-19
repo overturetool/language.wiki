@@ -1,0 +1,21 @@
+The following page describes the process through which Members of the Community may suggest additions or changes to the VDM standard library. This forms part of the Overture Community Process (OCP), in support of the definition of the Language Board. The process involves the Language Board and a Community member.
+## Step 1. Submission (Originator)
+* The originator creates a new module/class or updates an existing module class from the standard library. The submission must be consistent with the style guidelines and package hierarchy.
+* The originator obtains and populates the Template for Library Submissions.
+* The originator submits the completed template by raising an issue in the Overture language issues repository.
+* It is preferred the proposer forks the https://github.com/overturetool/documentation repository and submits the proposal as a pull request. In cases where the proposer is not able to do this, the submission may be attached to the proposal issue.
+* At the submission stage the originator may also provide a test module, but that is not mandatory.
+## Step 2. Review (LB)
+* The Language Board (LB) assigns at least two members to review the LS.
+* The assignment of reviewers takes place no later than the next LB after the proposal is submitted.
+* The assigned LB members review the LS guided by the review checklist.
+* The outcome is either: **accepted as is**, **accepted with modification**, or **rejected**.
+* The originator is informed of the outcome. The notification will be not more than eight weeks from original submission date.
+* If the outcome is accepted with modification, the originator is notified of the modification, revises the submission, and resubmits (step1).
+* If the outcome is rejected, the originator is notified of the erason for rejection.
+## Step 3. Test Module (Originator)
+* If not provided previously, the originator create and submits a module that tests the submission.
+* In the case of an update to exisiting library module/class, the existing test module is to be updated.
+## Step 4. Verification and Acceptance (LB)
+* The LB members that reviewed and approved the submission review the test module against the test checklist and verify the submission passes all tests.
+* The new/revised module/class is submitted to the Standard Library GitHub Repository.
