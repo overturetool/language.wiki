@@ -1,7 +1,7 @@
 The following page describes the process through which Members of the Community may suggest additions or changes to the VDM standard library. This forms part of the Overture Community Process (OCP), in support of the definition of the Language Board. The process involves the Language Board and a [Community](https://github.com/overturetool/language/wiki/Community) member.
 ## Step 1. Submission (Originator)
-* The originator creates a new module/class or updates an existing module class from the standard library. The submission must be consistent with the style guidelines and package hierarchy.
-* The originator obtains and populates the Template for Library Submissions.
+* The originator creates a new module/class or updates an existing module class from the standard library. The submission must be consistent with the [style guidelines](https://github.com/overturetool/language/wiki/Style-Guidelines) and package hierarchy.
+* The originator obtains and populates the [Template for Library Submissions](https://github.com/overturetool/language/wiki/Template-for-Library-Submissions).
 * The originator submits the completed template by raising an issue in the Overture [language issues repository](https://github.com/overturetool/language/issues).
 * It is preferred the proposer forks the https://github.com/overturetool/documentation repository and submits the proposal as a pull request. In cases where the proposer is not able to do this, the submission may be attached to the proposal issue.
 * At the submission stage the originator may also provide a test module, but that is not mandatory.
