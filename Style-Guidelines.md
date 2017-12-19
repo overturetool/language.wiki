@@ -1,0 +1,1 @@
+This page provides guidance on the presentation of specifications that are submitted to the standard library. The aim is to ensure consistency of presentation across the library.
