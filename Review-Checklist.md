@@ -1,5 +1,8 @@
 ## Specification Checklist
-* list of points against which to review submitted specification
+* Review specification against [style guidelines](https://github.com/overturetool/language/wiki/Style-Guidelines).
+* Ensure all comments are grammatically correct, free of spelling errors, and understandable.
+* Ensure type, value, function and operation names reflect their purpose.
+* ????
 ## Test Checklist
 * A test module must include at least one test for every type invariant.
 * A test module must include at least one test for the equality relation of a type where such a relation is defined.
