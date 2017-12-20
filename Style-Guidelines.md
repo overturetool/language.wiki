@@ -1,13 +1,20 @@
 This page provides guidance on the presentation of specifications that are submitted to the standard library. The aim is to ensure consistency of presentation across the library.
 
 * Each module/class commences with the standard copyright.
+* Following the copyright is a comment describing the purpose of the module/class.
 * Use clear and simple language in comments.
 * All comments to be in English.
-* Following the copyright is a comment describing the purpose of the module/class.
 * All exports from a module must be made explicit; do not use 'exports all'.
 * Precede each type definition with a descriptive comment.
 * Precede each value definition with a descriptive comment.
 * Precede each function definition with a descriptive comment.
 * Precede each operation definition with a descriptive comment.
-* Strictly adhere to the syntax in the LRM (a VDM support tool may be more lenient that the language specification).
+* Module, type, value, function and operation names should be reflective of their purpose.
+* Type variable names should be a single lower case letter (e.g. **@a**).
+* Strictly adhere to the syntax in the [Language Reference Manual](http://overturetool.org/documentation/manuals.html) (a VDM support tool may be more lenient that the language specification).
+* Indentation steps should be ? characters.
+* The submission must compile against all versions of Overture since the most recent minor release; if the current release is X.Y.Z, the most recent minor release is X.Y.0.
+* Warnings should be avoided where possible, but may be accepted with justification.
 * ????
+
+Below is an example module that follows the style guidelines.
