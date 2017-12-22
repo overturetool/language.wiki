@@ -9,17 +9,14 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 *Luís Diogo Couto 
 *Paul Chisholm
 
-== Meeting Dates for 2017 ==
+== Meeting Dates for 2018 ==
 
-* 12th February 2017, 1100 CEST
-* 12th March 2017, 1100 CEST
-* 23rd April 2017, 1100 CEST
-* 28th May 2017, 1100 CST
-* 2nd July 2017, 1100 CST
-* 27th August 2017, 1100 CST
-* 8th October 2017, 1100 CST
-* 12th November 2017, 1100 CST
-* 17th December 2017, 1100 CST
+* Marts 4th 2018, 1100 CEST
+* May 13th 2018, 1100 CEST
+* July 15th 2018, 1100 CEST
+* September 9th 2018, 1100 CEST
+* November 18th 2018, 1100 CEST
+* December 16th 2018, 1100 CEST
 
 == Standing Agenda ==
 #Review minutes of previous meeting
