@@ -17,8 +17,9 @@ As Language Board RMs are introduced, tools implement them at different times. T
 == Parser Differences ==
 There are some small differences in the way Overture and VDMTools parse specifications. Generally speaking, Overture is more forgiving.
 * Overture will allow either order of '''imports''' and '''exports''' in a module header, VDMTools requires '''imports''' then '''exports'''.
+* Overture will allow you to omit semi-colon separators between '''imports/exports''' clauses, VDMTools requires them.
 * Overture will allow either order of '''inv''' and '''init''' clauses in a state definition, VDMTools requires '''inv''' before '''init'''.
-* Overture will allow you to omit semi-colon separators in '''imports/exports''' clauses, VDMTools requires them.
+* Overture will allow any order of '''inv''', '''eq''' and '''ord''' clauses in a type definition, VDMTools requires '''inv''', '''eq''', '''ord'''
 * Overture will allow you to put a semi-colon separator between '''traces''', VDMTools will not.
 
 == Type Checker Differences ==
