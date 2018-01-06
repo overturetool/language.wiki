@@ -10,8 +10,9 @@ This page provides guidance on the presentation of specifications that are submi
 * Precede each value definition with a descriptive comment.
 * Precede each function definition with a descriptive comment.
 * Precede each operation definition with a descriptive comment.
-* Module, type, value, function and operation names should be reflective of their purpose.
+* Module, class, type, value, function and operation names should be reflective of their purpose.
 * Type variable names should be a single lower case letter (e.g. **@a**).
+* _Need to define conventions for module, class, type, value, function and operation names? Camel case, use underscore instead of space, initial upper case, all upper case for values, etc._
 * Strictly adhere to the syntax in the [Language Reference Manual](http://overturetool.org/documentation/manuals.html) (a VDM support tool may be more lenient that the language specification).
 * Indentation steps should be ? characters.
 * The submission must compile against all versions of Overture since the most recent minor release; if the current release is X.Y.Z, the most recent minor release is X.Y.0.
