@@ -1,10 +1,11 @@
 This page provides guidance on the presentation of specifications that are submitted to the standard library. The aim is to ensure consistency of presentation across the library.
 
-* Each module/class commences with the standard copyright.
+* Each module/class commences with the [standard copyright](https://github.com/overturetool/language/wiki/Standard-Library-Copyright).
 * Following the copyright is a comment describing the purpose of the module/class.
 * Use clear and simple language in comments.
 * All comments to be in English.
-* All exports from a module must be made explicit; do not use 'exports all'.
+* All exports from a module must be made explicit; do not use 'exports all'. The list of exports should include all those items (types, values, functions) that an external client would find of value. Supporting definitions remain internal.
+* For classes, there should be public exports for items of value to an external client. All other items are private to the class. A class item, if proposed to be protected, will be considered on a case-by-case basis.
 * Precede each type definition with a descriptive comment.
 * Precede each value definition with a descriptive comment.
 * Precede each function definition with a descriptive comment.
@@ -18,3 +19,5 @@ This page provides guidance on the presentation of specifications that are submi
 * ????
 
 Below is an example module that follows the style guidelines.
+
+`TO DO`
