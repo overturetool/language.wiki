@@ -13,9 +13,9 @@ This page provides guidance on the presentation of specifications that are submi
 * Module, class, type, value, function and operation names should be reflective of their purpose.
 * Type variable names should be a single lower case letter (e.g. **@a**).
 * _Need to define conventions for module, class, type, value, function and operation names? Camel case, use underscore instead of space, initial upper case, all upper case for values, etc._
-* Strictly adhere to the syntax in the [Language Reference Manual](http://overturetool.org/documentation/manuals.html) (a VDM support tool may be more lenient that the language specification).
-* Indentation steps should be ? characters.
-* The submission must compile against all versions of Overture since the most recent minor release; if the current release is X.Y.Z, the most recent minor release is X.Y.0.
+* Strictly adhere to the syntax in the [Language Reference Manual](http://overturetool.org/documentation/manuals.html) (a VDM support tool may be more lenient than the language specification).
+* Indentation steps should be 2 spaces; tabs should not be used.
+* The submission must be compatible with all versions of Overture since the most recent minor release; if the current release is X.Y.Z, the most recent minor release is X.Y.0.
 * Warnings should be avoided where possible, but may be accepted with justification.
 * ????
 
