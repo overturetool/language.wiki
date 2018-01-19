@@ -4,7 +4,7 @@ This page provides guidance on the presentation of specifications that are submi
 * Following the copyright is a comment describing the purpose of the module/class.
 * Use clear and simple language in comments.
 * All comments to be in English.
-* All exports from a module must be made explicit; do not use 'exports all'. The list of exports should include all those items (types, values, functions) that an external client would find of value. Supporting definitions remain internal.
+* All exports from a module must be made explicit; do not use 'exports all'. The list of exports should include all those items (types, values, functions, operations) that an external client would find of value. Supporting definitions remain internal.
 * For classes, there should be public exports for items of value to an external client. All other items are private to the class. A class item, if proposed to be protected, will be considered on a case-by-case basis.
 * Precede each type definition with a descriptive comment.
 * Precede each value definition with a descriptive comment.
