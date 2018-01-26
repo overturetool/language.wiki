@@ -5,7 +5,7 @@ This page provides guidance on the presentation of specifications that are submi
 * Use clear and simple language in comments.
 * All comments to be in English.
 * All exports from a module must be made explicit; do not use 'exports all'. The list of exports should include all those items (types, values, functions, operations) that an external client would find of value. Supporting definitions remain internal.
-* For classes, there should be public exports for items of value to an external client. All other items are private to the class. A class item, if proposed to be protected, will be considered on a case-by-case basis.
+* For classes, there should be public exports for items of value to an external client. All other items are private to the class. Instance variables should be private, and exported via public getter and setter methods. A class item, if proposed to be protected, will be considered on a case-by-case basis.
 * Precede each type definition with a descriptive comment.
 * Precede each value definition with a descriptive comment.
 * Precede each function definition with a descriptive comment.
@@ -17,8 +17,7 @@ This page provides guidance on the presentation of specifications that are submi
 * Indentation steps should be 2 spaces; tabs should not be used.
 * The submission must be compatible with all versions of Overture since the most recent minor release; if the current release is X.Y.Z, the most recent minor release is X.Y.0.
 * Warnings should be avoided where possible, but may be accepted with justification.
-* ????
 
 Below is an example module that follows the style guidelines.
 
-`TO DO`
+`This will be populated after the first successful library submission.`
