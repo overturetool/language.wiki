@@ -1,13 +1,14 @@
 The VDM Language Board holds regular closed net meetings to discuss and progress open Requests for Modification (RMs) and other language related issues. The board meets roughly once a month The status of all RMs can be found [https://github.com/overturetool/language/issues here].
 
-== 2017 Language Board Members ==
-*Nick Battle 
-*Anne Haxthausen
-*Peter Tran-Jørgensen (Secretary)
-*Kenneth Pierce (Convener)
-*Tomohiro Oda
-*Luís Diogo Couto 
-*Paul Chisholm
+== 2018 Language Board Members ==
+
+* Peter W. V. Tran-Jørgensen
+* Paul Chisholm
+* Ken Pierce
+* Anne Haxthausen
+* Nick Battle
+* Tomohiro Oda
+* Luís Diogo Couto
 
 == Meeting Dates for 2018 ==
 
