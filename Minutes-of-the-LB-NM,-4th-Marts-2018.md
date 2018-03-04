@@ -56,11 +56,11 @@ That's been taken care of, the LB for 2018 has already been formed. Action can b
 
 ## 3. Discussion of open RMs and issues raised
 
-**RM #42 Generalise Measure Clause**
+[RM #42 Generalise Measure Clause](https://github.com/overturetool/language/issues/42)
 
 Available in VDMJ, Overture 2.6.0 and VDMTools. RM closed.
 
-**RM #43 Raised - More flexible syntax for function arguments**
+[RM #43 Raised - More flexible syntax for function arguments](https://github.com/overturetool/language/issues/43)
 
 Community discussion ended on January 17, 2018.
 
@@ -77,7 +77,7 @@ Based on the discussion, there was a vote about whether this RM should be accept
 
 The RM was therefore rejected.
 
-**RC #44 Total Functions**
+[RC #44 Total Functions](https://github.com/overturetool/language/issues/44)
 
 LRM only allows total functions to be specified at outermost level. Overture and VDMTools allow arbitrarily nested total function specifications. Essentially tools allow use of +> wherever -> can appear, but the LRM says that it is not allowed.
 
@@ -93,7 +93,7 @@ PC proposed we update the LRM to reflect the tools for the reasons outlined in t
 
 It is not entirely clear to the LB what PGL is trying to say in his comment. Ken will try to craft a clear question for PGL to get some more input on this RC. This RC remains open.
 
-**RC #45 Semantics of Totality**
+[RC #45 Semantics of Totality](https://github.com/overturetool/language/issues/45)
 
 This has been clarified by the LB. A proposal has been made to update the LRM. TO offered to make the update.
 
@@ -101,15 +101,15 @@ As described in the actions, TO has made the update and the RC has been closed.
 
 ## 4. Working Groups
 
-[Discussion of OOs issues, issue 34](https://github.com/overturetool/language/issues/34)
+[Discussion of OOs issues](https://github.com/overturetool/language/issues/34)
 
 No progress.
 
-[Documenting the complete set of POs for VDM, issue 33](https://github.com/overturetool/language/issues/33)
+[Documenting the complete set of POs for VDM](https://github.com/overturetool/language/issues/33)
 
 No progress.
 
-[Process for maintaining the standard libraries, issue 41](https://github.com/overturetool/language/issues/41)
+[Process for maintaining the standard libraries](https://github.com/overturetool/language/issues/41)
 
 The work on this issue is captured by PC's action, described above.
 
