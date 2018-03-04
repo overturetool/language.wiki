@@ -64,8 +64,7 @@ Available in VDMJ, Overture 2.6.0 and VDMTools. RM closed.
 
 Community discussion ended on January 17, 2018.
 
-People seem a bit mixed about this RM. The discussion we've had so far
-is recorded on [Github](https://github.com/overturetool/language/issues/43).
+People seem a bit mixed about this RM. The discussion we've had so far is recorded on [Github](https://github.com/overturetool/language/issues/43).
 
 People in favor of this RM would argue that it's only a minor addition to the syntax (you can still use the old form, if you prefer).
 
@@ -102,32 +101,25 @@ As described in the actions, TO has made the update and the RC has been closed.
 
 ## 4. Working Groups
 
-**PO workgroup**: No progress.
+[Discussion of OOs issues, issue 34](https://github.com/overturetool/language/issues/34)
 
-**Standard library workgroup**: The next step is to set up a wiki page that documents the process.
+No progress.
 
-## 5. Additional Github issues
+[Documenting the complete set of POs for VDM, issue 33](https://github.com/overturetool/language/issues/33)
 
-[Issue 41](https://github.com/overturetool/language/issues/41)
+No progress.
+
+[Process for maintaining the standard libraries, issue 41](https://github.com/overturetool/language/issues/41)
 
 The work on this issue is captured by PC's action, described above.
 
-[Issue 33](https://github.com/overturetool/language/issues/33)
+## 5. Additional Github issues
 
-No progress on this working group as far as I'm aware.
-
-[Issue 34](https://github.com/overturetool/language/issues/34)
-
-No progress on this working group as far as I'm aware.
-
-It does seem like there's little interest in the working groups (issue
-33 and issue 34). We should consider putting them on hold, and closing
-the corresponding Github issues, to keep the tracker simpler. The issues
-can always be opened again.
+None.
 
 ## 6. Other Business
 
-TBD.
+None.
 
 ## 7. Open actions
 
@@ -136,7 +128,7 @@ PC: Create a wiki page that documents the process for submission, review and app
 
 Let's aim to have it published before next NM.
 
-PJ: Clarify and document the testing requirement for library submissions
+PJ: Clarify and document the testing requirements for library submissions.
 
 Some ideas: Use VDMUnit for testing VDM++ library submissions. Propose a structured approach for testing VDM-SL library submissions. Propose to use combinatorial testing, if applicable.
 
