@@ -32,7 +32,7 @@ A number of issues have been discussed, clarified, the draft wiki pages have bee
 
 Two outstanding issues before we can publish the pages:
 
-1 - Clarify and document the testing requirement. There has been some discussion on this topic. I would like a volunteer with testing experience to edit the wiki pages with a proposed approach. PJ will write something for this part (action on PJ).
+1 - Clarify and document the testing requirements. There has been some discussion on this topic. I would like a volunteer with testing experience to edit the wiki pages with a proposed approach. PJ will write something for this part (action on PJ).
 
 2 - Identifier naming conventions. PC will put up a first proposal for this soon as a basis for discussion. He expects to have it ready by the end of the weekend.
 
