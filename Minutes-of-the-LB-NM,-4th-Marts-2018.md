@@ -1,6 +1,22 @@
-Present: . Minutes by PJ.
+Present: NB, AH, PJ, KP, TO, PC, LC. Minutes by PJ.
 
 The meeting started at 11:00.
+
+** BEING UPDATED **`
+
+## 0. Forming the Language Board for 2018
+
+The LB was formed at last weeks core meeting:
+
+* Peter W. V. Tran-Jørgensen
+* Paul Chisholm
+* Ken Pierce
+* Anne Haxthausen
+* Nick Battle
+* Tomohiro Oda
+* Luís Diogo Couto
+
+KP will continue as Convener, PJ will continue as Secretary
 
 ## 1. Minutes of previous meeting
 
@@ -16,7 +32,17 @@ PC has made quite some progress here - see
 
 https://github.com/overturetool/language/wiki/Library-Submissions
 
-PC, can you please report the current status here.
+Report on status of library submissions.
+
+Good progress. A number of issues have been discussed, clarified, the draft wiki pages updated accordingly.
+
+Two outstanding issues before we can make publicly available:
+
+1 - Clarify and document the testing requirement. There has been some discussion on this topic. I would like a volunteer with testing experience to edit the wiki pages with a proposed approach.
+
+2 - Identifier naming conventions. I will put up a first proposal for this soon as a basis for discussion.
+
+PC will have something ready for 2) by end end of the weekend.
 
 TO: Update the LRM based on issue 40.
 
@@ -31,6 +57,8 @@ https://github.com/overturetool/language/wiki/Differences-between-Overture-and-V
 
 Although this page does raise some questions (look for "(?)"), it seems
 like it captures all the differences we know of.
+
+I checked the existing wiki page, and whether it described all the things we found, which I think it did (possibly with a tweak). So I think this is done.
 
 TO: Update the LRM based on RC 45.
 
@@ -119,6 +147,12 @@ can always be opened again.
 TBD.
 
 ## 7. Open actions
+
+PC: Create a wiki page that documents the process for submission, review
+and approval of standard library entries (similar to the way the RM
+process is documented).
+
+PJ: propose something for "2)". VDM++ use VDMUnit, VDM-SL, propose model structure? CT, if applicable. Have it published before next NM.
 
 TBD.
 
