@@ -28,7 +28,7 @@ PC has made quite some progress here - see
 
 https://github.com/overturetool/language/wiki/Library-Submissions
 
-A number of issues have been discussed, clarified, the draft wiki pages have been updated accordingly.
+A number of issues have been discussed, clarified. The draft wiki pages have been updated accordingly.
 
 Two outstanding issues before we can publish the pages:
 
