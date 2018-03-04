@@ -1,0 +1,125 @@
+Present: . Minutes by PJ.
+
+The meeting started at 11:00.
+
+## 1. Minutes of previous meeting
+
+The minutes of the meeting held at the 17th December 2017 were reviewed and accepted.
+
+## 2. Status of open actions
+
+PC: Create a wiki page that documents the process for submission, review
+and approval of standard library entries (similar to the way the RM
+process is documented).
+
+PC has made quite some progress here - see
+
+https://github.com/overturetool/language/wiki/Library-Submissions
+
+PC, can you please report the current status here.
+
+TO: Update the LRM based on issue 40.
+
+TO has updated the LRM, and issue 40 "Access specifier grammar is not
+clear" has been closed. Action can be closed.
+
+NB: Create wiki page that highlights the differences between Overture and the LRM.
+
+This current version of the page is available here:
+
+https://github.com/overturetool/language/wiki/Differences-between-Overture-and-VDMTools
+
+Although this page does raise some questions (look for "(?)"), it seems
+like it captures all the differences we know of.
+
+TO: Update the LRM based on RC 45.
+
+That has been taken care of, the RC "Semantics of Totality" has already
+been closed. Action can be closed.
+
+PT: As LB secretary, email LB informing that all members step down and
+execute self-nomination for LB 2018 if they so desire.
+
+That's been taken care of, the LB for 2018 has already been
+formed. Action can be closed.
+
+
+## 3. Discussion of open RMs and issues raised
+
+**RM #42 Generalise Measure Clause**
+
+Available in VDMJ, Overture 2.6.0 and VDMTools (? At least the minutes
+from last Sunday's core meeting left me with this impression). I think
+this RM can be closed.
+
+**RM #43 Raised - More flexible syntax for function arguments**
+
+Community discussion ended on January 17, 2018.
+
+People seem a bit mixed about this RM. The discussion we've had so far
+is recorded on Github:
+
+
+**RM #42 Generalise Measure Clause**
+
+In execution phase. VDMJ implementation complete. Now moving on to Overture.
+
+**RM #43 Raised - More flexible syntax for function arguments**
+
+One community member opposed this RM. Further discussion will be encouraged via core email group.
+
+
+**RC #44 Total Functions**
+
+LRM only allows total functions to be specified at outermost
+level. Overture and VDMTools allow arbitrarily nested total function
+specifications. At the last LB NM, the intent was not clear.
+
+PGL: has posted a comment on Github:
+
+https://github.com/overturetool/language/issues/44#issuecomment-352256413
+
+Does this help on progress this RC?
+
+**RC #45 Semantics of Totality**
+
+This has been clarified by the LB. A proposal has been made to update
+the LRM. TO offered to make the update.
+
+As described in the actions, TO has made the update and the RC has been
+closed.
+
+## 4. Working Groups
+
+**PO workgroup**: No progress.
+
+**Standard library workgroup**: The next step is to set up a wiki page that documents the process.
+
+## 5. Additional Github issues
+
+[Issue 41](https://github.com/overturetool/language/issues/41)
+
+The work on this issue is captured by PC's action, described above.
+
+[Issue 33](https://github.com/overturetool/language/issues/33)
+
+No progress on this working group as far as I'm aware.
+
+[Issue 34](https://github.com/overturetool/language/issues/34)
+
+No progress on this working group as far as I'm aware.
+
+It does seem like there's little interest in the working groups (issue
+33 and issue 34). We should consider putting them on hold, and closing
+the corresponding Github issues, to keep the tracker simpler. The issues
+can always be opened again.
+
+## 6. Other Business
+
+TBD.
+
+## 7. Open actions
+
+TBD.
+
+Meeting closed 12:xx - y hours.
