@@ -4,7 +4,7 @@ The meeting started at 11:00.
 
 ## 0. Forming the Language Board for 2018
 
-The LB was formed at last weeks core meeting:
+The LB was formed at last week's core meeting:
 
 * Peter W. V. Tran-Jørgensen
 * Paul Chisholm
