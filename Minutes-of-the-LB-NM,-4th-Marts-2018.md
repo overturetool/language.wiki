@@ -93,9 +93,7 @@ It is not entirely clear to the LB what PGL is trying to say in his comment. Ken
 
 [RC #45 Semantics of Totality](https://github.com/overturetool/language/issues/45)
 
-This has been clarified by the LB. A proposal has been made to update the LRM. TO offered to make the update.
-
-As described in the actions, TO has made the update and the RC has been closed.
+As described in the actions, TO has made the update. RC closed.
 
 ## 4. Working Groups
 
