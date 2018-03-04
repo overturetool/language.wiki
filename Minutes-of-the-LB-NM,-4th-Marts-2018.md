@@ -32,13 +32,13 @@ A number of issues have been discussed, clarified, the draft wiki pages have bee
 
 Two outstanding issues before we can publish the pages:
 
-1 - Clarify and document the testing requirements. There has been some discussion on this topic. I would like a volunteer with testing experience to edit the wiki pages with a proposed approach. PJ will write something for this part (action on PJ).
+1 - Clarify and document the testing requirements. There has been some discussion on this topic. PJ has volunteered to write something for this part (action on PJ).
 
-2 - Identifier naming conventions. PC will put up a first proposal for this soon as a basis for discussion. He expects to have it ready by the end of the weekend.
+2 - Identifier naming conventions. PC will put up a first proposal for this as a basis for discussion. He expects to have it ready by the end of the weekend.
 
 TO: Update the LRM based on issue 40.
 
-TO has updated the LRM, and issue 40 "Access specifier grammar is not clear" has been closed. Action can be closed.
+TO has updated the LRM, and issue 40 "Access specifier grammar is not clear" has been closed. Action closed.
 
 NB: Create wiki page that highlights the differences between Overture and the LRM.
 
@@ -48,11 +48,11 @@ NB checked the existing wiki page, and whether it described all the things we fo
 
 TO: Update the LRM based on RC 45.
 
-That has been taken care of, the RC "Semantics of Totality" has already been closed. Action can be closed.
+That has been taken care of, the RC "Semantics of Totality" has already been closed. Action closed.
 
 PT: As LB secretary, email LB informing that all members step down and execute self-nomination for LB 2018 if they so desire.
 
-That's been taken care of, the LB for 2018 has already been formed. Action can be closed.
+That's been taken care of, the LB for 2018 has already been formed. Action closed.
 
 ## 3. Discussion of open RMs and issues raised
 
@@ -68,10 +68,10 @@ People seem a bit mixed about this RM. The discussion we've had so far is record
 
 People in favor of this RM would argue that it's only a minor addition to the syntax (you can still use the old form, if you prefer).
 
-Some argue that be a mistake unless we did "the whole thing" and made operators behave the same way.
-(like treating len as a function). For example, if you can write `f x` and `len s` then you could argue that one would expect `len` to be a function that you can pass as a value. However, this is not the case. The same holds for `inds`, `card`, etc.
+Some argue that it would be a mistake unless we did "the whole thing" and made operators behave the same way.
+(like treating `len` as a function). For example, if you can write `f x` and `len s` then you could argue that one would expect `len` to be a function that you can pass as a value. However, this is currently not the case. The same holds for `inds`, `card`, etc.
 
-Based on the discussion, there was a vote about whether this RM should be accepted or not.
+Based on the discussion, there was a vote on whether this RM should be accepted or not.
 
 5 members voted against this RM, 1 member voted in favor of the RM, and 1 member abstained from voting.
 
@@ -79,11 +79,9 @@ The RM was therefore rejected.
 
 [RC #44 Total Functions](https://github.com/overturetool/language/issues/44)
 
-LRM only allows total functions to be specified at outermost level. Overture and VDMTools allow arbitrarily nested total function specifications. Essentially tools allow use of +> wherever -> can appear, but the LRM says that it is not allowed.
+The LRM only allows total functions to be specified at the outermost level. Overture and VDMTools allow arbitrarily nested total function specifications. Essentially tools allow use of `+>` wherever `->` can appear, but the LRM says that it is not allowed.
 
-PGL: has posted a comment on Github:
-
-https://github.com/overturetool/language/issues/44#issuecomment-352256413
+PGL: has posted a comment on [Github](https://github.com/overturetool/language/issues/44#issuecomment-352256413).
 
 PGL’s comment provides some history on this topic. PGL states he does not have a strong opinion either way, but prefers a solution that will not break existing models. The only other comment is PC's where he argues that arbitrarily nested total function types are advantageous from a specification perspective.
 
