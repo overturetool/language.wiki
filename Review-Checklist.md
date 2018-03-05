@@ -52,7 +52,7 @@ end MyTest
 Library submissions may also be validated using [combinatorial testing](http://raw.github.com/overturetool/documentation/master/documentation/VDM10LangMan/VDM10_lang_man.pdf).
 
 ### Checklist
-* A test module must include at least one test for every type invariant.
+* A test module (or class) must include at least one test for every type invariant.
 * A test module must include at least one test for the equality relation of a type where such a relation is defined.
 * A test module must include at least one test for the order relation of a type where such a relation is defined.
 * A test module must include at least one test for every function/operation/method in the module under test.
