@@ -3,13 +3,6 @@
 * Ensure all comments are grammatically correct, free of spelling errors, and understandable.
 * Where an existing library module is updated, pay particular attention to any modifications that could invalidate existing specifications using the module.
 
-## Test Checklist
-* A test module must include at least one test for every type invariant.
-* A test module must include at least one test for the equality relation of a type where such a relation is defined.
-* A test module must include at least one test for the order relation of a type where such a relation is defined.
-* A test module must include at least one test for every function/operation/method in the module under test.
-* A test of a function/operation/method must, where relevant, address the pre- and post-condition of the function/operation/method.
-
 ## Testing library submissions
 
 Library submissions should, if possible, include at least one test suite that checks that the library extension behaves as expected. Guidelines for this are provided below.
@@ -57,3 +50,10 @@ end MyTest
 ### Combinatorial testing
 
 Library submissions may also be validated using [combinatorial testing](http://raw.github.com/overturetool/documentation/master/documentation/VDM10LangMan/VDM10_lang_man.pdf).
+
+### Checklist
+* A test module must include at least one test for every type invariant.
+* A test module must include at least one test for the equality relation of a type where such a relation is defined.
+* A test module must include at least one test for the order relation of a type where such a relation is defined.
+* A test module must include at least one test for every function/operation/method in the module under test.
+* A test of a function/operation/method must, where relevant, address the pre- and post-condition of the function/operation/method.
