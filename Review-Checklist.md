@@ -11,7 +11,7 @@
 * A test of a function/operation/method must, where relevant, address the pre- and post-condition of the function/operation/method.
 * ????
 
-### Testing VDM-SL library submissions:
+### Testing VDM-SL library submissions
 
 For VDM-SL proposals, test submissions could be presented as a module that contains a single test runner operation (or function) that computes the individual test results. One way to do this is to have each VDM-SL tests return `true` if it passes and `false` otherwise. By following this approach, one can run the full test suite by computing the conjunction of the individual individual test results, as shown below. For the tests to succeed, we'd expect `runFullSuite()` to return `true`.
 
