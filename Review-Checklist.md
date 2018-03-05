@@ -9,7 +9,7 @@ Library submissions should, if possible, include at least one test suite that ch
 
 ### VDM-SL
 
-For VDM-SL proposals, test submissions could be presented as a module that contains a single test runner operation (or function) that computes the individual test results. One way to do this is to have each VDM-SL test return `true` if it passes and `false` otherwise. By following this approach, one can run the full test suite by computing the conjunction of the individual individual test results, as shown below. For the tests to succeed, `runFullSuite()` must return `true`.
+For VDM-SL proposals, test submissions could be presented as a module that contains a single test runner operation (or function) that computes the individual test results. One way to do this is to have each VDM-SL test return `true` if it passes and `false` otherwise. By following this approach, one can run the full test suite by computing the conjunction of the individual test results, as shown below. For the tests to succeed, `runFullSuite()` must return `true`.
 
 ```
 ...
