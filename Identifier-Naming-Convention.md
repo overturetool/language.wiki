@@ -1,4 +1,4 @@
-For consistency of presentation, the following guidelines are provided for the naming of various kinds of identifiers. The common styles are
+For consistency of presentation, the following guidelines are provided for the naming of various kinds of identifiers. The common styles are:
 
 **camel case**
 * Consists of alphanumerics, words are juxtaposed, and the initial letter of each word is upper case except first word. Example: `camelCaseIdentifier`.
@@ -7,7 +7,7 @@ For consistency of presentation, the following guidelines are provided for the n
 * As for camel case except the first letter is upper case. Example: `UpperCamelCaseIdentifier`.
 
 **all CAPS**
-* Consists of alphanumerics with all letters upper case. Words are joined by underscore. Example: `ALL_CAPS_IDENTIFIER`.
+* Consists of alphanumerics with all letters upper case. Words are connected by underscores. Example: `ALL_CAPS_IDENTIFIER`.
 
 The kinds of identifier employed by the dialects of VDM and the naming style are as follows.
 
