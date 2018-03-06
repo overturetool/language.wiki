@@ -32,6 +32,6 @@ The kinds of identifier employed by the dialects of VDM and the naming style are
 **Instance variable name**: camel case
 
 **Pattern identifier**: camel case
-* These appear extensively, such as function/operation arguments, and 'let', 'lambda', 'cases', 'inv', 'eq' and 'ord' bound variables.
+* These appear extensively, such as function/operation arguments, and `let`, `lambda`, `cases`, `inv`, `eq` and `ord` bound variables.
 
 **Type variable**: single lower case letter
