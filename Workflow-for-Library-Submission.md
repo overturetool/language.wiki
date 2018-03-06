@@ -5,7 +5,7 @@ The following page describes the process through which Members of the Community 
 * The originator obtains and populates the [Template for Library Submissions](https://github.com/overturetool/language/wiki/Template-for-Library-Submissions).
 * The originator submits the completed template by raising an issue in the Overture [language issues repository](https://github.com/overturetool/language/issues).
 * It is preferred the proposer forks the https://github.com/overturetool/documentation repository and submits the proposal as a pull request. In cases where the proposer is not able to do this, the submission may be attached to the proposal issue.
-* At the submission stage the originator should also provide a [test module](#Testing-Library-Submissions), if possible, but that is not mandatory at this stage.
+* At the submission stage the originator should also provide a [test module](#testing-library-submissions), if possible, but that is not mandatory at this stage.
 ## Step 2. Review (LB)
 * The LB assigns the label **Library Submission** to the issue raised by the originator.
 * The Language Board (LB) assigns at least two members to review the Library Submission (LS). If any LB members are part of the submission, they are excluded from the review process.
@@ -16,7 +16,7 @@ The following page describes the process through which Members of the Community 
 * If the outcome is **accepted with modification**, the originator is notified of the modification, revises the submission, and resubmits (step 1).
 * If the outcome is **rejected**, the originator is notified of the reason for rejection.
 ## Step 3. Test Module (Originator)
-* If not provided previously, the originator creates and submits a [test module](#Testing-Library-Submissions) that validates the submission.
+* If not provided previously, the originator creates and submits a [test module](#testing-library-submissions) that validates the submission.
 * In the case of an update to an exisiting library module/class, the existing test module is to be updated.
 ## Step 4. Verification and Acceptance (LB)
 * The LB members who reviewed and approved the submission review the test module against the [review checklist](https://github.com/overturetool/language/wiki/Review-Checklist) and verify the submission passes all tests.
