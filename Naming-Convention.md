@@ -30,4 +30,4 @@ The kinds of identifier employed by the dialects of VDM and the naming style are
 * Pattern identifier (These appear extensively, such as function/operation arguments, and `let`, `lambda`, `cases`, `inv`, `eq` and `ord` bound variables.)
 
 **Others**:
-* Type variable - single lower case letter (preceded by '@')
+* Polymorphic type variable - single lower case letter (preceded by '@')
