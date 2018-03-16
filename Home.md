@@ -22,6 +22,14 @@ The Language Board (LB) is a body formed from members of the Overture [[Communit
 * The LB must process all RMs equally and in timely manner.
 * The Originator may withdraw a submitted RC at any time prior to termination of the process by informing the Convener and Secretary.
 
+# Library Submissions (LSs)
+
+* Any member of the [Community](https://github.com/overturetool/language/wiki/Community) may submit a Library Submission (LS) by following the [Workflow for Library Submission](https://github.com/overturetool/language/wiki/Workflow-for-Library-Submission).
+* The LB must process all LSs equally and in a timely manner.
+* The Originator may withdraw a submitted LS at any time prior to termination of the process by informing the Convener and Secretary.
+* Inclusion of an accepted LS in a tool that supports VDM is at the discretion of the tool maintainers, and is not within the purview of the LB.
+* For more information, see [[Library Submissions]]
+
 # Working Groups (WGs)
 
 The LB must occasionally handle matters that do not fit into the existing workflows for RMs and RCs. [[Working Groups]] (WGs) exist to tackle such matters. For each matter, a WG is formed by a few members of the language board who agree to push on that particular topic. After the topic is address, the working group is disbanded. By their very nature, WGs are rather informal, so there is no further process around them.
