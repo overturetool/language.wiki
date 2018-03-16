@@ -9,3 +9,10 @@ Any popular programming language is accompanied by a comprehensive library that 
 * The LB must process all LSs equally and in a timely manner.
 * The Originator may withdraw a submitted LS at any time prior to termination of the process by informing the Convener and Secretary.
 * Inclusion of an accepted LS in a tool that supports VDM is at the discretion of the tool maintainers, and is not within the purview of the LB.
+
+The following links govern the library submission process. The submission workflow will guide you through them.
+* [[Workflow for Library Submission]]
+* [[Style Guidelines]] and [[Package Hierarchy]]
+* [[Template for Library Submissions]]
+* [[Testing-Library-Submissions]]
+* [[Library-Submission-Review-Checklist]]
