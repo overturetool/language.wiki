@@ -5,7 +5,7 @@ The Language Board (LB) is a body formed from members of the Overture [[Communit
 # Overture Community Process
 
 * The OCP governs the management of the VDM language and definition documents.
-* The OCP comprises the definitions of this page, the [[Workflow for Requests for Modification]], [[Template for Requests for Modification]] and [[Workflow for Requests for Clarification]].
+* The OCP comprises the definitions of this page, the [[Workflow for Requests for Modification]], [[Template for Requests for Modification]], [[Workflow for Requests for Clarification]], and [[Library Submissions]].
 * Changes to the OCP shall be agreed by simple majority vote open to all [[Community]] members. 
 * For the purposes of voting, [[Community]] must be subscribed to the overture-core mailing list to have a vote.
 
