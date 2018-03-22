@@ -10,6 +10,8 @@ Any popular programming language is accompanied by a comprehensive library that 
 * The Originator may withdraw a submitted LS at any time prior to termination of the process by informing the Convener and Secretary.
 * Inclusion of an accepted LS in a tool that supports VDM is at the discretion of the tool maintainers, and is not within the purview of the LB.
 
+Changes in the VDM Language Specification may render an item in the library invalid. Changes that may render a library item invalid will be identified during the [Request for Modification](https://github.com/overturetool/language/wiki/Workflow-for-Requests-for-Modification) process. When an incompatible change occurs, the Language Board will endeavour to manage the update to the library item, seeking assistance of the originator of the package or other community members. Should it not be feasible to update an incompatible library, the package may, at the discretion of the Language Board, be removed from the standard libraries.
+
 The following links govern the library submission process. The submission workflow will guide you through them.
 * [[Workflow for Library Submission]]
 * [[Style Guidelines]] and [[Package Hierarchy]]
