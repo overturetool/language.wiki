@@ -1,4 +1,4 @@
-Library submissions should, if possible, include at least one test suite that checks that the library extension behaves as expected. Guidelines for this are provided below.
+Library submissions should, if possible, include at least one test suite that checks that the library extension behaves as expected. Please see the [review checklist](https://github.com/overturetool/language/wiki/Library-Submission-Review-Checklist) for further details.
 
 ## VDM-SL
 
@@ -42,4 +42,4 @@ end MyTest
 
 ## Combinatorial testing
 
-Library submissions may also be validated using [combinatorial testing](http://raw.github.com/overturetool/documentation/master/documentation/VDM10LangMan/VDM10_lang_man.pdf).
+Library submissions may also be validated using [combinatorial testing](http://raw.github.com/overturetool/documentation/master/documentation/VDM10LangMan/VDM10_lang_man.pdf) as long as it meets the requirements on the [review checklist](https://github.com/overturetool/language/wiki/Library-Submission-Review-Checklist).
