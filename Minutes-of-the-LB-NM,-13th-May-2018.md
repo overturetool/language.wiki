@@ -1,6 +1,6 @@
-Present: AA,BB,CC. Minutes by PJ.
+Present: PC, PJ, LDC, AH, TO. Minutes by PJ.
 
-The meeting started at 11:00.
+The meeting started at 11:06.
 
 ## 1. Minutes of previous meeting
 
@@ -12,7 +12,7 @@ PC: Create a wiki page that documents the process for submission, review
 and approval of standard library entries (similar to the way the RM
 process is documented).
 
-The library submission workflow is complete. PJ will announce this via core.
+The library submission workflow is complete. PJ will announce this via core. Action closed.
 
 PJ: Clarify and document the testing requirements for library submissions.
 
@@ -26,14 +26,9 @@ Action closed.
 
 [RC #44 Total Functions](https://github.com/overturetool/language/issues/44)
 
-A long time ago we received a comment on RC #44 from PGL (see the Github
-issue for details), but it was unclear to the LB what PGL was trying to
-say. To address this, Ken Pierce tried to craft a clear question for PGL
-to get some additional input. Concretely, Ken made it clear to PGL that
-we are minded to update the LRM to match the tool. In addition Ken asked
-PGL if is there a good reason why the LRM says +> is only allowed at
-top-level of a function type definition. To this PGL replied "only that
-this was the way it was done in the ISO VDM-SL standard.".
+A long time ago we received a comment on RC #44 from PGL (see the Github issue for details), but it was unclear to the LB what PGL was trying to say. To address this, Ken Pierce tried to craft a clear question for PGL to get some additional input. Concretely, Ken made it clear to PGL that we are minded to update the LRM to match the tool. In addition Ken asked PGL if is there a good reason why the LRM says +> is only allowed at top-level of a function type definition. To this PGL replied "only that this was the way it was done in the ISO VDM-SL standard.".
+
+The members present at the meeting agreed that we can go ahead and update the LRM and add a comment saying that the standard is more restrictive. We'll wait for NB and KP's input on this RC, and if they agree then we'll go ahead and update the LRM.
 
 ## 4. Working Groups
 
@@ -59,8 +54,6 @@ None.
 
 ## 7. Open actions
 
-PJ: Update testing page CT section to say that CT can be used as long as it still meets the requirements of the checklist.
+PJ: Announce via core that the library submission workflow is ready.
 
-PJ: Announce that via core that the library submission workflow is ready.
-
-Meeting closed 11:32 - 32 minutes.
+Meeting closed 11:32 - 24 minutes.
