@@ -1,4 +1,4 @@
-Present: PC, PJ, LDC, AH, TO. Minutes by PJ.
+Present: PC, PJ, LC, AH, TO. Minutes by PJ.
 
 The meeting started at 11:06.
 
