@@ -42,4 +42,4 @@ end MyTest
 
 ## Combinatorial testing
 
-Library submissions may also be validated using [combinatorial testing](http://raw.github.com/overturetool/documentation/master/documentation/VDM10LangMan/VDM10_lang_man.pdf) as long as it meets the requirements on the [review checklist](https://github.com/overturetool/language/wiki/Library-Submission-Review-Checklist).
+Library submissions may also be validated using [combinatorial testing](http://raw.github.com/overturetool/documentation/master/documentation/VDM10LangMan/VDM10_lang_man.pdf) as long as they meet the requirements on the [review checklist](https://github.com/overturetool/language/wiki/Library-Submission-Review-Checklist).
