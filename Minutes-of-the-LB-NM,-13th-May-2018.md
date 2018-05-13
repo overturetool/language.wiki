@@ -12,14 +12,15 @@ PC: Create a wiki page that documents the process for submission, review
 and approval of standard library entries (similar to the way the RM
 process is documented).
 
-As far as I recall we agreed that this page is ready. Please correct me
-if I'm wrong. Any input on this Paul?
+The library submission workflow is complete. PJ will announce this via core.
 
 PJ: Clarify and document the testing requirements for library submissions.
 
 That's been taken care of. The final result is available here:
 
 https://github.com/overturetool/language/wiki/Testing-Library-Submissions
+
+Action closed.
 
 ## 3. Discussion of open RMs and issues raised
 
@@ -58,6 +59,8 @@ None.
 
 ## 7. Open actions
 
-?
+PJ: Update testing page CT section to say that CT can be used as long as it still meets the requirements of the checklist.
 
-Meeting closed xx:yy - a hour c minutes.
+PJ: Announce that via core that the library submission workflow is ready.
+
+Meeting closed 11:32 - 32 minutes.
