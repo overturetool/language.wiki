@@ -18,11 +18,11 @@ That has been taken care of. Action closed.
 
 Summary of discussion:
 
-- Will we update the LRM to say that the standard is more restrictive. Paul will propose updates.
+- We will allow use of total function types other places that at the top-level.
 
-- A precondition does not define the domain but just specifies some constraint on the arguments
+- We will update the LRM to say that the standard is more restrictive than the LRM/tools. Paul will propose updates.
 
-- We should allow use of total function types other places that at the top-level
+- A precondition does not define the domain but just specifies some constraints on the arguments - see this [comment](https://github.com/overturetool/language/issues/44#issuecomment-388656045) for an example of why this makes sense.
 
 - It should be allowed to declare a function with no arguments partial since one can define a return value that is undefined.
 
