@@ -1,6 +1,6 @@
 Present: PC, KP, AH, PJ. Minutes by PJ.
 
-The meeting started at 11:xy.
+The meeting started at 11:00.
 
 ## 1. Minutes of previous meeting
 
