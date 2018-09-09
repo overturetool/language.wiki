@@ -16,9 +16,15 @@ That has been taken care of. Action closed.
 
 [RC #44 Total Functions](https://github.com/overturetool/language/issues/44)
 
-A long time ago we received a comment on RC #44 from PGL (see the Github issue for details), but it was unclear to the LB what PGL was trying to say. To address this, Ken Pierce tried to craft a clear question for PGL to get some additional input. Concretely, Ken made it clear to PGL that we are minded to update the LRM to match the tool. In addition Ken asked PGL if there is a good reason why the LRM says +> is only allowed at top-level of a function type definition. To this PGL replied "only that this was the way it was done in the ISO VDM-SL standard.".
+Questions:
 
-The members present at the meeting agreed that we can go ahead and update the LRM and add a comment saying that the standard is more restrictive. We'll wait for NB and KP's input on this RC, and if they agree then we'll go ahead and update the LRM.
+- Should total functions be allow to have pre-conditions? This can make sense (the insert example)
+
+-  Is a function with no arguments is effectively total? Is `...f() == 1/0` total?
+
+- Will we update the LRM and add a comment saying that the standard is more restrictive?
+
+- So should we raise an error if a function that has an empty parameter set is declared partial?
 
 ## 4. Working Groups
 
