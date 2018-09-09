@@ -1,4 +1,4 @@
-Present: AA, BB, CC Minutes by PJ.
+Present: PC, KP, AH, PJ. Minutes by PJ.
 
 The meeting started at 11:xy.
 
@@ -16,19 +16,17 @@ That has been taken care of. Action closed.
 
 [RC #44 Total Functions](https://github.com/overturetool/language/issues/44)
 
-Questions:
+Summary of discussion:
 
-- Should total functions be allowed to have pre-conditions? This can make sense (the insert example)
+- Will we update the LRM to say that the standard is more restrictive. Paul will propose updates.
 
--  Is a function with no arguments is effectively total? Is `...f() == 1/0` total?
+- A precondition does not define the domain but just specifies some constraint on the arguments
 
-- Will we update the LRM and add a comment saying that the standard is more restrictive?
+- We should allow use of total function types other places that at the top-level
 
-- So should we raise an error if a function that has an empty parameter set is declared partial?
+- It should be allowed to declare a function with no arguments partial since one can define a return value that is undefined.
 
-- One interesting case is with lambda expressions. They are assumed to yield partial function types currently, and there is no way to indicate that you intend the function to be total.
-
-- We should also consider what effect this has, if any, on the list of POs that we generate when total/partial functions are used - eg. a total function definition might require a PO to check the claim, and assigning a partial function value to a total function variable might also require a PO (or is this an error?)
+- Use of total/partial functions cause POs to be generated. For example, a total function definition should require a PO to check the claim, and assigning a partial function value to a total function variable should also require a PO.
 
 ## 4. Working Groups
 
@@ -42,14 +40,14 @@ No progress.
 
 ## 5. Additional Github issues
 
-TBD.
+None.
 
 ## 6. Other Business
 
-TBD.
+None.
 
 ## 7. Open actions
 
-TBD.
+None.
 
-Meeting closed ab:cd - ef minutes.
+Meeting closed 11:35 - 35 minutes.
