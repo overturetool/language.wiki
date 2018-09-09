@@ -1,4 +1,4 @@
-Present: PC, KP, AH, PJ. Minutes by PJ.
+Present: PC, KP, AH, PJ, NP. Minutes by PJ.
 
 The meeting started at 11:00.
 
