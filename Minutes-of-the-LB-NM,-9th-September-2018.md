@@ -26,7 +26,7 @@ Summary of discussion:
 
 - It should be allowed to declare a function with no arguments partial since one can define a return value that is undefined.
 
-- Use of total/partial functions cause POs generation. For example, a total function definition should require a PO to check the claim, and assigning a partial function value to a total function variable should also require a PO.
+- Use of total/partial functions requires POs to be generated. For example, a total function definition should require a PO to check the claim, and assigning a partial function value to a total function variable should also require a PO.
 
 ## 4. Working Groups
 
