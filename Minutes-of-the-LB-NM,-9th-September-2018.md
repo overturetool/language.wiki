@@ -26,6 +26,10 @@ Questions:
 
 - So should we raise an error if a function that has an empty parameter set is declared partial?
 
+- One interesting case is with lambda expressions. They are assumed to yield partial function types currently, and there is no way to indicate that you intend the function to be total.
+
+- We should also consider what effect this has, if any, on the list of POs that we generate when total/partial functions are used - eg. a total function definition might require a PO to check the claim, and assigning a partial function value to a total function variable might also require a PO (or is this an error?)
+
 ## 4. Working Groups
 
 [Discussion of OOs issues](https://github.com/overturetool/language/issues/34)
