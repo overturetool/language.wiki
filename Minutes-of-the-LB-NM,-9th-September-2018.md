@@ -18,7 +18,7 @@ That has been taken care of. Action closed.
 
 Questions:
 
-- Should total functions be allow to have pre-conditions? This can make sense (the insert example)
+- Should total functions be allowed to have pre-conditions? This can make sense (the insert example)
 
 -  Is a function with no arguments is effectively total? Is `...f() == 1/0` total?
 
