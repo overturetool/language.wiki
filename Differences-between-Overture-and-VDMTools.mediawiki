@@ -28,7 +28,7 @@ There are some differences in the detail of the type checking between VDMTools a
 * Overture and VDMTools differ on the form of measures for recursive curried functions (VDMTools has curried measures, Overture does not).
 * Overture defines a non-standard "?" representing any type, which is used in some libraries, like '''println: ? ==> ()''' to print a value of any type.
 * Overture can sometimes cope with forward references, but VDMTools cannot.
-* Overture allows variables to have the same name as types, VDMTools does not.
+* Overture allows type invariant variables to have the same name as the type, VDMTools does not.
 
 == Language Differences ==
 There are some cases where the tools disagree about the correct form or behaviour of a specification:
