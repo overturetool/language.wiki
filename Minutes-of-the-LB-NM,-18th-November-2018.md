@@ -14,8 +14,6 @@ None.
 
 [RC #44 Total Functions](https://github.com/overturetool/language/issues/44)
 
-Most 
-
 ## 4. Working Groups
 
 [Discussion of OOs issues](https://github.com/overturetool/language/issues/34)
