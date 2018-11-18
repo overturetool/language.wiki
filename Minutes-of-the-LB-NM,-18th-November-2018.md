@@ -14,11 +14,13 @@ None.
 
 [RC #44 Total Functions](https://github.com/overturetool/language/issues/44)
 
+We need to agree on how PO generation is affected by this RC. Once that's done we can go ahead and update the tools.
+
 ## 4. Working Groups
 
 [Discussion of OOs issues](https://github.com/overturetool/language/issues/34)
 
-We need to agree on how PO generation is affected by this RC. Once that's done we can go ahead and update the tools.
+No progress.
 
 [Documenting the complete set of POs for VDM](https://github.com/overturetool/language/issues/33)
 
