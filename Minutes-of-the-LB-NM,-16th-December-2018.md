@@ -10,13 +10,14 @@ The minutes of the meeting held at the 18th November 2018 were reviewed and TBD.
 
 NB: Initiate discussion about the annotations feature on Github. Does this change require an RM or can it be implemented directly in the tools?
 
-TBD.
+Nick created an [issue #46](https://github.com/overturetool/language/issues/46) to track the discussion about annotations in VDM. He also moved the experimental implementation over to using embedded comments rather than "real" language constructs. We need to decide whether this is an RM or not. Based on the Github discussion people tend to lean towards embedding annotations in comments. Perhaps the point about using comments is that they are "transparent" to the language and this is a pure tool matter.
 
 ## 3. Discussion of open RMs and issues raised
 
 [RC #44 Total Functions](https://github.com/overturetool/language/issues/44)
 
-TBD.
+NB made some progress with the proof obligations for the total function RM. Simple cases are not controversial, but there are some subtle cases to do with curried functions where some or all of the functional parts are total (like `f: nat -> nat +> nat`), which affects how the PO is constructed. You seem to need a "is_defined" operator to do this. NB has sent an email to PGL and JF asking for heir view, but currently
+he hasn't heard back from them.
 
 ## 4. Working Groups
 
