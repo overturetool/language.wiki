@@ -37,10 +37,10 @@ Nick proposed the LRM changes and PJ updated the LRM. Action closed.
 
 ## 6. Other Business
 
-TBD.
+By the end of the year the LB will step down and new members must be elected for 2019. All of this will be announced via the core mailing list. Those who want to join the LB must reply to this email stating their desire to do so before the next core meeting. We aim to have an odd (yet flexible) number of members for voting reasons. If an even number of people volunteer, an election process will be started at first core meeting in 2019.
 
 ## 7. Open actions
 
-TBD.
+PJ: Announce via core that all members step down and execute the election process in order to find LB members for 2019.
 
 Meeting closed 11:ab - cd minutes.
