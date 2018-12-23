@@ -16,6 +16,7 @@ Note that this list is being updated until February 10, 2019.
 
 * Peter W. V. Tran-Jørgensen
 * Luís Diogo Couto
+* Tomohiro Oda
 * ...
 
 == Meeting Dates for 2019 ==
