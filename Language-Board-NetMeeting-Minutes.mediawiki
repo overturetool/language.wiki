@@ -15,6 +15,7 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 Note that this list is being updated until February 10, 2019.
 
 * Peter W. V. Tran-Jørgensen
+* Luís Diogo Couto
 * ...
 
 == Meeting Dates for 2019 ==
