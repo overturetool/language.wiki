@@ -19,6 +19,7 @@ Note that this list is being updated until February 10, 2019.
 * Tomohiro Oda
 * Leo Freitas
 * Nick Battle
+* Ken Pierce
 * ...
 
 == Meeting Dates for 2019 ==
@@ -39,7 +40,7 @@ Note that this list is being updated until February 10, 2019.
 #Open actions
 
 == Meeting Minutes ==
-*[[Minutes of the LB NM, 16th December 2018]] (being updated...)
+*[[Minutes of the LB NM, 16th December 2018]]
 *[[Minutes of the LB NM, 18th November 2018]]
 *[[Minutes of the LB NM, 9th September 2018]]
 *[[Minutes of the LB NM, 13th May 2018]]
