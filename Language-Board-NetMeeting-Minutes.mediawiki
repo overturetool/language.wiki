@@ -20,6 +20,7 @@ Note that this list is being updated until February 10, 2019.
 * Leo Freitas
 * Nick Battle
 * Ken Pierce
+* Anne Haxthausen
 * ...
 
 == Meeting Dates for 2019 ==
