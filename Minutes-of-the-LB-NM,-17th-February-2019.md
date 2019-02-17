@@ -1,4 +1,4 @@
-Present: NB, PJ, LF, TO, LC, KP. Minutes by PJ.
+Present: NB, PJ, LF, TO, LC, KP, PC. Minutes by PJ.
 
 The meeting started at 11:00.
 
@@ -31,9 +31,11 @@ Some time ago NB made some progress with the proof obligations for the total fun
 
 NB added a request to the issue to ask whether anyone else would be interested in trying to make the corresponding change to Overture's POG. The VDMJ change is all in one commit, and really it just requires some subtle AST tree manipulation to create the POs (which is easier in VDMJ because they're just strings!). It's healthy if more people are involved in making RM changes to Overture.
 
+LC is willing to look into the corresponding Overture changes. He is busy at the moment but if things are not working out then we'll adapt.
+
 [Issue #46 VDM Annotations](https://github.com/overturetool/language/issues/46)
 
-We're currently working on getting the annotations feature to work in Overture (it's already available in VDMJ). It's available via Overture's command-line interface but getting it to work with the IDE/UI has turned out to be complicated. In short we're struggling with making the JAR (that contains the user's custom annotations) visible to the Eclipse/OSGi plugins that trigger parsing (which happens as you type) and type-checking (which hapens when you save the model sources). Among many things we've tried to:
+We're currently working on getting the annotations feature to work in Overture (it's already available in VDMJ). It's available via Overture's command-line interface but getting it to work with the IDE/UI has turned out to be complicated. In short we're struggling with making the JAR (that contains the user's custom annotations) visible to the Eclipse/OSGi plugins that trigger parsing (which happens as you type) and type-checking (which happens when you save the model sources). Among many things we've tried to:
 
 1. "wrap" the JAR file in a plugin and installing it in Overture and
 
@@ -55,14 +57,14 @@ No progress.
 
 ## 5. Additional Github issues
 
-TBD.
+None.
 
 ## 6. Other Business
 
-TBD.
+KP is hoping to submit a project proposal that looks at breaking down VDM into smaller blocks with semantics that can be mixed and matched, e.g. SL + concurrency. Essentially a framework in which these can be defined.
 
 ## 7. Open actions
 
-TBD.
+- NB: Propose a plan for kick starting the PO working group.
 
-Meeting closed 11:ab - cd minutes.
+Meeting closed 12:07 - 67 minutes.
