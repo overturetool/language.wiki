@@ -23,6 +23,8 @@ As announced at the last core meeting the LB members for 2019 are as follows:
 * Anne Haxthausen
 * Paul Chisholm
 
+KP was re-elected as Convener and PJ as Secretary.
+
 ## 3. Discussion of open RMs and issues raised
 
 [RC #44 Total Functions](https://github.com/overturetool/language/issues/44)
