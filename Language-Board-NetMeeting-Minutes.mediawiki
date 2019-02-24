@@ -29,7 +29,7 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 #Open actions
 
 == Meeting Minutes ==
-*[[Minutes of the LB NM, 17th February 2019]] (being updated...)
+*[[Minutes of the LB NM, 17th February 2019]]
 *[[Minutes of the LB NM, 16th December 2018]]
 *[[Minutes of the LB NM, 18th November 2018]]
 *[[Minutes of the LB NM, 9th September 2018]]
