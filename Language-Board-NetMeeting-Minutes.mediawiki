@@ -13,11 +13,11 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 
 == Meeting Dates for 2019 ==
 
-* February 17, 2019 @ 1100 CEST
-* May 12, 2019 @ 1100 CEST
-* September 8, 2019 @ 1100 CEST
-* November 24, 2019 @ 1100 CEST
-* December 15, 2019 @ 1100 CEST
+* February 17, 2019 @ 1100 UTC+1
+* May 12, 2019 @ 1100 UTC+1
+* September 8, 2019 @ 1100 UTC+1
+* November 24, 2019 @ 1100 UTC+1
+* December 15, 2019 @ 1100 UTC+1
 
 == Standing Agenda ==
 #Review minutes of previous meeting
