@@ -43,10 +43,10 @@ None.
 
 ## 6. Other Business
 
-TBD.
+As described at the previous meeting KP is planning to submit a project proposal that looks at breaking down VDM into smaller blocks with semantics that can be mixed and matched, e.g. SL + concurrency. Essentially a framework in which these can be defined. KP will have to submit a proposal by end of the year as part of his probation as a new academic.
 
 ## 7. Open actions
 
-TBD.
+None.
 
 Meeting closed 12:ab - cd minutes.
