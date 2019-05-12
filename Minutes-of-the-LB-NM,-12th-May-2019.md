@@ -31,7 +31,10 @@ No progress.
 
 [Documenting the complete set of POs for VDM](https://github.com/overturetool/language/issues/33)
 
-No progress.
+On POs, the Isabelle translation tool is in good shape and we are now going to the proof recipes. Incidentally, in current POs from the POG, they are mostly trivial (i.e. something isn’t quite right). Leo and his student also finalised the witness annotation on another student project, which will provide existential witnesses in proofs later in translation. On witnesses Leo will write some documentation up. On the translation, the recipes are documented but not the code-generator and The intermediate representation (IR) transformers. The student reports will likely be available next week.
+
+NB kindly offered to take a first stab at creating a draft structure for the document that will be used to describe the POs.
+
 
 ## 5. Additional Github issues
 
