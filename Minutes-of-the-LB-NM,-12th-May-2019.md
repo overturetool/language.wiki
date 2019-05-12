@@ -10,7 +10,7 @@ The minutes of the meeting held at the 17th February 2019 were ... *reviewed and
 
 - NB: Propose a plan for kick starting the PO working group.
 
-TBD.
+Nick has proposed a plan, which can be found [here](https://github.com/overturetool/language/issues/33#issuecomment-489455915). Action closed.
 
 ## 3. Discussion of open RMs and issues raised
 
