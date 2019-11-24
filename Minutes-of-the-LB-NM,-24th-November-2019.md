@@ -26,7 +26,7 @@ When using the IDE, annotations don't work with the incremental builders that do
 
 [Issue #47 LRM clarification for operator associativity](https://github.com/overturetool/language/issues/47)
 
-We could probably address this with a small LRM update. I can probably draft something.
+We could probably address this with a small LRM update. 
 
 ## 4. Working Groups
 
@@ -48,7 +48,7 @@ None.
 
 - KP to ask Leo if he can find a student who can port over the RC #44 changes to Overture.
 - NB to create a list of things we've tried to get the Annotations feature to work with the IDE
-- PJ to run the list of things we've tried to get the annotations feature to work with the IDE by Kenneth
+- PJ to run the list of things we've tried to get the Annotations feature to work with the IDE by Kenneth
 - NB to write something for the LRM related to issue #47.
 
-Meeting closed 11:ab - cd minutes.
+Meeting closed 11:54 - 54 minutes.
