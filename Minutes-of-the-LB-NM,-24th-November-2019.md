@@ -1,4 +1,4 @@
-Present: AA, BB, CC. Minutes by PJ.
+Present: LC, NB, AH, KP, TO, PJ. Minutes by PJ.
 
 The meeting started at 11:00.
 
@@ -32,15 +32,17 @@ We could probably address this with a small LRM update. I can probably draft som
 
 [Discussion of OOs issues](https://github.com/overturetool/language/issues/34)
 
+NB proposed some steps for how to make progress with this working group (see the issue tracker).
+
 [Documenting the complete set of POs for VDM](https://github.com/overturetool/language/issues/33)
 
 ## 5. Additional Github issues
 
-TBD.
+None.
 
 ## 6. Other Business
 
-TBD.
+None.
 
 ## 7. Open actions
 
