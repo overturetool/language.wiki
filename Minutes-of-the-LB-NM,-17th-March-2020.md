@@ -16,9 +16,11 @@ Secretary: TO
 reassigned to KP
 
 - TO: to port over the issue #47 changes (documented in the issue tracker) to the LRM.
+
 done (https://github.com/overturetool/documentation/commit/eb481e4ca9199e517dc83c40114641575c47888b)
 
 - PJ: to initiate the election procress for 2020 and propose a tentative meeting plan via the core mailing list.
+
 done
 
 ## 3. Discussion of open RMs and issues raised
