@@ -10,9 +10,16 @@ Secretary: TO
 ## 2. Status of open actions
 
 - KP to ask Leo if he can find a student who can port over the RC #44 changes to Overture.
-- PJ to run the list of things we've tried to get the Annotations feature to work with the IDE by Kenneth. ... reassigned to KP
-- TO: to port over the issue #47 changes (documented in the issue tracker) to the LRM. ... done
-- PJ: to initiate the election procress for 2020 and propose a tentative meeting plan via the core mailing list. ... done
+
+- PJ to run the list of things we've tried to get the Annotations feature to work with the IDE by Kenneth.
+
+reassigned to KP
+
+- TO: to port over the issue #47 changes (documented in the issue tracker) to the LRM.
+done (https://github.com/overturetool/documentation/commit/eb481e4ca9199e517dc83c40114641575c47888b)
+
+- PJ: to initiate the election procress for 2020 and propose a tentative meeting plan via the core mailing list.
+done
 
 ## 3. Discussion of open RMs and issues raised
 
@@ -27,10 +34,6 @@ TO will reflect the discussion to the LRM.
 [Issue #46 VDM Annotations](https://github.com/overturetool/language/issues/46)
 
 We still need fixing with Eclipse. An action on KP to contact Kenneth.
-
-[Issue #47 LRM clarification for operator associativity](https://github.com/overturetool/language/issues/47)
-
-done (https://github.com/overturetool/documentation/commit/eb481e4ca9199e517dc83c40114641575c47888b)
 
 ## 4. Working Groups
 
