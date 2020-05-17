@@ -17,12 +17,15 @@ Secretary: TO
 ## 3. Discussion of open RMs and issues raised
 
 [RC #44 Total Functions](https://github.com/overturetool/language/issues/44)
+
 We're still looking for someone to migrate the VDMJ changes over to Overture. No progress.
 
 [Issue #48 LRM grammar for sequence comprehension is wrong](https://github.com/overturetool/documentation/issues/48)
+
 TO will reflect the discussion to the LRM.
 
 [Issue #46 VDM Annotations](https://github.com/overturetool/language/issues/46)
+
 We still need fixing with Eclipse. An action on KP to contact Kenneth.
 
 [Issue #47 LRM clarification for operator associativity](https://github.com/overturetool/language/issues/47)
