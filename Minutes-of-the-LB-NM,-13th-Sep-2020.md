@@ -46,6 +46,6 @@ NB will ask the questioner to submit RMs and/or RCs.
 ## 7. Open actions
 
 - KP to run the list of things we've tried to get the Annotations feature to work with the IDE by Kenneth.
-- NB to ask DM to submit one or more RMs/RCs.
+- NB to ask DH to submit one or more RMs/RCs.
 
 Meeting closed 11:41 - 41 minutes.
