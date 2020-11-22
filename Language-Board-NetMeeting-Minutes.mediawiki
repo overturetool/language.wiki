@@ -1,9 +1,7 @@
 The VDM Language Board holds regular closed net meetings to discuss and progress open Requests for Modification (RMs) and other language related issues. The board meets roughly once a month The status of all RMs can be found [https://github.com/overturetool/language/issues here].
 
-== 2019 Language Board Members ==
+== 2020 Language Board Members ==
 
-* Peter W. V. Tran-Jørgensen
-* Luís Diogo Couto
 * Tomohiro Oda
 * Leo Freitas
 * Nick Battle
