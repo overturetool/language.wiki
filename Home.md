@@ -43,15 +43,14 @@ The LB must occasionally handle matters that do not fit into the existing workfl
 * LB members may stand for re-election.
 * Any member of the [[Community]] may stand for election to the LB.
 
-## Current Members (2017) 
+## Current Members (2020) 
 
-* Nick Battle 
-* Anne Haxthausen
-* Peter Tran-Jørgensen (Secretary)
-* Kenneth Pierce (Convener)
-* Tomohiro Oda
-* Luís Diogo Couto 
+* Nick Battle
 * Paul Chisholm
+* Leo Freitas
+* Anne Haxthausen
+* Tomohiro Oda
+* Ken Pierce
 
 # Election 
 
