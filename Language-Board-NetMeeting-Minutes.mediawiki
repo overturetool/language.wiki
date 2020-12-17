@@ -2,12 +2,12 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 
 == 2020 Language Board Members ==
 
-* Tomohiro Oda
-* Leo Freitas
 * Nick Battle
-* Ken Pierce
-* Anne Haxthausen
 * Paul Chisholm
+* Leo Freitas
+* Anne Haxthausen
+* Tomohiro Oda
+* Ken Pierce
 
 == Meeting Dates for 2020 ==
 
