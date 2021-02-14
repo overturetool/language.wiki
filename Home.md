@@ -43,12 +43,11 @@ The LB must occasionally handle matters that do not fit into the existing workfl
 * LB members may stand for re-election.
 * Any member of the [[Community]] may stand for election to the LB.
 
-## Current Members (2020) 
+## Current Members (2021) 
 
 * Nick Battle
-* Paul Chisholm
-* Leo Freitas
 * Anne Haxthausen
+* Hugo Daniel Macedo
 * Tomohiro Oda
 * Ken Pierce
 
