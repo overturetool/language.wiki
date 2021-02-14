@@ -9,10 +9,11 @@ Conveyer: KP Secretary: TO
 no open action
 
 3. Discussion of open RMs and issues raised
-[RC #44 Total Functions]
-[Issue #46 VDM Annotations]
-[RC #49 Expression and Statement Clarifications]
-[RC #50 Inconsistency with eq_T and ord_T signatures]
+
+* [RC #44 Total Functions]
+* [Issue #46 VDM Annotations]
+* [RC #49 Expression and Statement Clarifications]
+* [RC #50 Inconsistency with eq_T and ord_T signatures]
 
 4. Working Groups
 Discussion of OOs issues
