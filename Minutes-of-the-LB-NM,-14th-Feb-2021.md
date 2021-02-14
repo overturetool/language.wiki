@@ -6,7 +6,7 @@ Conveyer: KP Secretary: TO
 
 2. Status of open actions
 
-no open action
+   no open action
 
 3. Discussion of open RMs and issues raised
 
