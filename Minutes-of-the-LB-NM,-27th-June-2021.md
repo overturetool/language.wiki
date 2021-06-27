@@ -39,11 +39,11 @@ Conveyer:  Secretary: TO
 
 5. Additional Github issues
 
-  None
+   None
 
 6. Other Business
 
-  None
+   None
 
 7. Open actions
 
