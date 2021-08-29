@@ -1,6 +1,7 @@
 Present: TO, NB, LF, HM. Minutes by TO.
-The meeting started at 11:10 (CEST).
 Conveyer: TO Secretary: TO
+
+The meeting started at 11:10 (CEST).
 
 1. Minutes of the previous meeting
 
