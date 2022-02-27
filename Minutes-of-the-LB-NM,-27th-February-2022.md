@@ -1,4 +1,5 @@
-Present: KP, LF, NB, HDM Minutes by TO.
+Present: KP, LF, NB, HDM, TO Minutes by TO.
+
 Conveyer: KP Secretary: TO
 
 The meeting started at 13:00 (CEST).
