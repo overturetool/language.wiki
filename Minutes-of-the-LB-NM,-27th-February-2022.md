@@ -3,13 +3,13 @@ Conveyer: KP Secretary: TO
 
 The meeting started at 13:00 (CEST).
 
-1. Minutes of the previous meeting
+#### 1. Minutes of the previous meeting
 
-2. Status of open actions
+#### 2. Status of open actions
 
-none
+  none
 
-3. Discussion of open RMs and issues raised
+#### 3. Discussion of open RMs and issues raised
 
 * [RC #49 Expression and Statement Clarifications](https://github.com/overturetool/language/issues/49)
 
@@ -20,17 +20,17 @@ none
 
    TO will ask the Overture core for comments. 
 
-The issues below are waiting for tool development side.
+  The issues below are waiting for tool development side.
 
 * [RC #44 Total Functions](https://github.com/overturetool/language/issues/44)
 * [Issue #46 VDM Annotations](https://github.com/overturetool/language/issues/46)
 
-4. Working Groups
+#### 4. Working Groups
 
 * [Discussion of OOs issues](https://github.com/overturetool/language/issues/34)
 * [Documenting the complete set of POs for VDM](https://github.com/overturetool/language/issues/33)
 
-5. Additional Github issues
+#### 5. Additional Github issues
 
 * [Issue #53 Missing PO on ordering predicates](https://github.com/overturetool/language/issues/53)
 
@@ -41,11 +41,11 @@ The issues below are waiting for tool development side.
    The LB keep discussing this issue.
    NB will retrieve email message(s) on this issue.
 
-6. Other Business
+#### 6. Other Business
 
    None
 
-7. Open actions
+#### 7. Open actions
 
 * NB to extend the comparison table and ask the Overture core for comments on RC#49.
 * TO to ask the Overture core for comments on RC#50. 
