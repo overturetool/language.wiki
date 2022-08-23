@@ -35,7 +35,7 @@ The LB will work towards a companion document that lists POs.
 
 NB implemented in VDMJ. Closed.
 
-# [RC #55 Treat anonymous functions as total instead of partial](https://github.com/overturetool/language/issues/55)
+* [RC #55 Treat anonymous functions as total instead of partial](https://github.com/overturetool/language/issues/55)
 
 NB implemented in Overture and VDMJ. Closed.
 
