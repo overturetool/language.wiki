@@ -1,6 +1,6 @@
 Present: AH, KP, NB, TO Minutes by TO.
 
-Conveyer: KP Secretary: TO
+Convener: KP Secretary: TO
 
 The meeting started at 11:00 (CET).
 
