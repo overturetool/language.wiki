@@ -44,5 +44,6 @@ None.
 
 NB. To progress the implementation of RM #49
 LF: To raise an issue on VDMJ, relating to issue #53.
+TO: Resend note to Core about #50.
 
 Meeting closed 11:55 - 55 minutes.
