@@ -1,4 +1,4 @@
-Present: TO, NB, KP, HM; Minutes by TO
+Present: TO, NB, KP, HM, LF, AH; Minutes by TO
 
 Convener: KP Secretary: TO
 
