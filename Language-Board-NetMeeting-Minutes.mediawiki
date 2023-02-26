@@ -1,6 +1,6 @@
 The VDM Language Board holds regular closed net meetings to discuss and progress open Requests for Modification (RMs) and other language related issues. The board meets roughly once a month The status of all RMs can be found [https://github.com/overturetool/language/issues here].
 
-== 2022 Language Board Members ==
+== 2023 Language Board Members ==
 
 * Nick Battle
 * Anne Haxthausen
@@ -9,14 +9,14 @@ The VDM Language Board holds regular closed net meetings to discuss and progress
 * Tomohiro Oda
 * Ken Pierce
 
-== Meeting Dates for 2022 ==
+== Meeting Dates for 2023 ==
 
 The following meeting dates are subject to change:
 
-* February 27 @ 1300 CEST
-* May 22 @ 1100 CEST
-* August 28 @ 1100 CEST
-* November 27 @ 1100 CET
+* February 26 @ 1300 CEST
+* May 21 @ 1100 CEST
+* August 27 @ 1100 CEST
+* November 26 @ 1100 CET
 
 == Standing Agenda ==
 #Review minutes of previous meeting
