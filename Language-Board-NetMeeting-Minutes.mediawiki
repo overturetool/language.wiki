@@ -28,6 +28,7 @@ The following meeting dates are subject to change:
 #Open actions
 
 == Meeting Minutes ==
+*[[Minutes of the LB NM, 3rd Sep 2023]]
 *[[Minutes of the LB NM, 21st May 2023]]
 *[[Minutes of the LB NM, 26th Mar 2023]]
 *[[Minutes of the LB NM, 27th Nov 2022]]
