@@ -40,5 +40,6 @@ The meeting started at 11:00 (CEST).
 7. Open actions
 
 * LF: To investigate the most appropriate type of sort to constraint `ord` clauses, and define the POs required. See [issue](https://github.com/overturetool/language/issues/50#issuecomment-1501595576)
+* NB: draft an Appendix for the LRM describing the behaviour of T! types, if enabled.
 
 Meeting closed 11:38 - 38 minutes.
