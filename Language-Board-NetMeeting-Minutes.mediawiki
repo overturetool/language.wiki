@@ -18,6 +18,13 @@ The following meeting dates are subject to change:
 * August 27 @ 1100 CEST
 * November 26 @ 1100 CET
 
+== Suggested Meeting Dates for 2024 ==
+
+* February 25 @ 1300 CET
+* May 26 @ 1100 CEST
+* August 25 @ 1100 CEST
+* November 24 @ 1100 CET
+
 == Standing Agenda ==
 #Review minutes of previous meeting
 #Status of open actions
